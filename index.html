@@ -1420,7 +1420,7 @@ footer a.floc .pin{flex:none;color:#c5a059}
   function track(ev,extra){window.dataLayer.push(Object.assign({event:ev},extra||{}));}
   document.addEventListener('click',function(e){var t=e.target.closest('[data-track],[data-purpose]');if(t)track('cta_click',{cta:t.getAttribute('data-track')||t.getAttribute('data-purpose'),text:t.textContent.trim()});});
 
-  var ENDPOINT='https://formsubmit.co/ajax/valuations@amolbora.ae';
+  var ENDPOINT='https://api.web3forms.com/submit', W3KEY='edfd5ded-2bc4-422c-8db1-a2b511ec97df';
   var f=document.getElementById('f'), ok=document.getElementById('ok');
   function v(id){return document.getElementById(id).value.trim();}
   var nameOk=function(s){return /^[\p{L}][\p{L} .'\-]{1,79}$/u.test(s)&&/\p{L}.*\p{L}/u.test(s);};
@@ -1478,10 +1478,10 @@ footer a.floc .pin{flex:none;color:#c5a059}
   async function post(data){
     var ctrl=new AbortController(), t=setTimeout(function(){ctrl.abort();},15000);
     try{
-      var r=await fetch(ENDPOINT,{method:'POST',signal:ctrl.signal,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.assign({_template:'table',Page:location.href},data))});
+      var r=await fetch(ENDPOINT,{method:'POST',signal:ctrl.signal,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.assign({access_key:W3KEY,from_name:'Amol Bora website',Page:location.href},data))});
       if(!r.ok) return false;
       var j=await r.json().catch(function(){return {};});
-      return j.success!==false&&j.success!=='false';
+      return j.success===true||j.success==='true';
     }catch(e){return false;}
     finally{clearTimeout(t);}
   }
@@ -1491,7 +1491,7 @@ footer a.floc .pin{flex:none;color:#c5a059}
     if(!check(true)) return;
     if(document.getElementById('hp').value) return;
     btn.disabled=true; say('Sending…');
-    var sent=await post({_subject:'Call / quote request – '+v('n'),_replyto:v('e'),'Request type':'Direct call / quote',Name:v('n'),Phone:v('p'),Email:v('e'),Company:v('c'),'Service interest':interest,Description:v('d')});
+    var sent=await post({subject:'Call / quote request – '+v('n'),replyto:v('e'),'Request type':'Direct call / quote',Name:v('n'),Phone:v('p'),Email:v('e'),Company:v('c'),'Service interest':interest,Description:v('d')});
     if(sent){track('generate_lead',{service:interest});say('Thank you, your request has been received. Your valuer will call you shortly with a fixed quote.');f.reset();touched={};}
     else say('Sorry, we could not send your request. Please try again, call +971 58 114 3194 or email '+TO+'.');
     check(false);
@@ -1533,7 +1533,7 @@ footer a.floc .pin{flex:none;color:#c5a059}
     pok.hidden=false;
     if(bad.pn||bad.pe){pok.textContent='Please enter your name and a valid company email.';return;}
     pok.textContent='Preparing your download…';
-    post({_subject:'Company profile download – '+n,_replyto:e,'Request type':'Company profile download',Name:n,Email:e});
+    post({subject:'Company profile download – '+n,replyto:e,'Request type':'Company profile download',Name:n,Email:e});
     track('profile_download');
     var res=false; try{res=await getProfile();}catch(x){}
     pok.textContent=res==='declined'?'Download cancelled. Press the button again whenever you are ready.':res?'Thank you. Your company profile download has started.':'Sorry, the download is unavailable. Please email '+TO+'.';
