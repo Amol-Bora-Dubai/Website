@@ -6,7 +6,8 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
-<meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<link rel="canonical" href="https://www.amolbora.ae/">
+<meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.hpf{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}</style>
 <title>Amol Bora &amp; Co.</title>
 <meta name="description" content="RERA-licensed property and business valuation in Dubai for Golden Visa, gifting, corporate tax, IFRS audit, litigation and M&A. Nearly 40 years of valuation experience.">
 <meta name="color-scheme" content="only light">
@@ -1285,7 +1286,7 @@ footer a.floc .pin{flex:none;color:#c5a059}
         <div><dt>Official email</dt><dd><a href="mailto:valuations@amolbora.ae" style="color:inherit;text-underline-offset:3px">valuations@amolbora.ae</a></dd></div>
       </dl>
     </aside>
-    <form id="f">
+    <form id="f"><input type="checkbox" name="botcheck" class="hpf" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label for="n">Full name *<input id="n" required autocomplete="name" maxlength="80" aria-describedby="n-err"><span class="err" id="n-err"></span></label>
       <label for="p">Phone number *<input id="p" type="tel" required autocomplete="tel" inputmode="tel" maxlength="20" placeholder="e.g. +971 50 123 4567" aria-describedby="p-err"><span class="err" id="p-err"></span></label>
       <label for="e">Email address *<input id="e" type="email" required autocomplete="email" maxlength="120" aria-describedby="e-err"><span class="err" id="e-err"></span></label>
@@ -1310,7 +1311,7 @@ footer a.floc .pin{flex:none;color:#c5a059}
 </dialog>
 
 <dialog id="pdlg" aria-labelledby="pdlg-t">
-  <form id="pf" novalidate>
+  <form id="pf" novalidate><input type="checkbox" name="botcheck" class="hpf" tabindex="-1" autocomplete="off" aria-hidden="true">
     <button class="x" type="button" aria-label="Close">&times;</button>
     <img src="logo.png" width="587" height="180" alt="" loading="lazy">
     <h2 id="pdlg-t">Download our company profile</h2>
@@ -1486,7 +1487,7 @@ footer a.floc .pin{flex:none;color:#c5a059}
   async function post(data){
     var ctrl=new AbortController(), t=setTimeout(function(){ctrl.abort();},15000);
     try{
-      var r=await fetch(ENDPOINT,{method:'POST',signal:ctrl.signal,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.assign({access_key:W3KEY,from_name:'Amol Bora website',Page:location.href},data))});
+      var r=await fetch(ENDPOINT,{method:'POST',signal:ctrl.signal,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.assign({access_key:W3KEY,from_name:'Amol Bora website',Page:location.href},document.querySelector('.hpf:checked')?{botcheck:true}:{},data))});
       if(!r.ok) return false;
       var j=await r.json().catch(function(){return {};});
       return j.success===true||j.success==='true';
