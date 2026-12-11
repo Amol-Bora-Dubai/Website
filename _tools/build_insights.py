@@ -1,0 +1,271 @@
+#!/usr/bin/env python3
+"""Builds the Insights section of www.amolbora.ae.
+
+Inputs (not published, because GitHub Pages skips folders that start with "_"):
+  _content/posts.json      list of posts (metadata)
+  _content/<slug>.html     the body of each post (plain HTML: h2, p, ul, table...)
+
+Outputs:
+  insights/<slug>.html     one page per post
+  insights/index.html      the Insights listing page
+  sitemap.xml              every page and post
+  index.html               the "Latest insights" strip between the INSIGHTS markers
+
+Run from the website's root folder:  python3 _tools/build_insights.py
+"""
+import html, json, os, re, sys
+from datetime import date
+
+SITE = "https://www.amolbora.ae"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+AUTHOR = "Amol Bora & Co. team"
+ORG = "Amol Bora Real Estate Valuation Services L.L.C."
+TYPES = {"News": "news", "Article": "article"}
+STATIC_PAGES = [("/", "monthly", "1.0"), ("/insights/", "daily", "0.9"),
+                ("/company-profile.pdf", "yearly", "0.6"),
+                ("/privacy.html", "yearly", "0.3"), ("/terms.html", "yearly", "0.3")]
+
+e = lambda s: html.escape(str(s), quote=True)
+
+
+def fail(msg):
+    sys.exit("ERROR: " + msg)
+
+
+def nice_date(d):
+    y, m, dd = map(int, d.split("-"))
+    return date(y, m, dd).strftime("%-d %B %Y")
+
+
+def load():
+    with open(os.path.join(ROOT, "_content", "posts.json"), encoding="utf-8") as f:
+        posts = json.load(f)
+    seen = set()
+    for p in posts:
+        for k in ("slug", "title", "type", "date", "summary"):
+            if not p.get(k):
+                fail(f"post {p.get('slug','?')} is missing '{k}'")
+        if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", p["slug"]):
+            fail(f"bad slug {p['slug']} (lowercase letters, numbers and hyphens only)")
+        if p["slug"] in seen:
+            fail(f"duplicate slug {p['slug']}")
+        seen.add(p["slug"])
+        if p["type"] not in TYPES:
+            fail(f"post {p['slug']}: type must be News or Article")
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", p["date"]):
+            fail(f"post {p['slug']}: date must be YYYY-MM-DD")
+        body_path = os.path.join(ROOT, "_content", p["slug"] + ".html")
+        if not os.path.exists(body_path):
+            fail(f"missing body file _content/{p['slug']}.html")
+        with open(body_path, encoding="utf-8") as f:
+            p["body"] = f.read().strip()
+        if re.search(r"<\s*(script|iframe|style|form)\b", p["body"], re.I):
+            fail(f"post {p['slug']}: body may not contain script, iframe, style or form tags")
+        words = len(re.sub(r"<[^>]+>", " ", p["body"]).split())
+        p["read_min"] = max(1, round(words / 220))
+        p.setdefault("sources", [])
+    posts.sort(key=lambda p: (p["date"], p.get("order", 0)), reverse=True)
+    return posts
+
+
+def head(title, desc, path, og_type="website", extra=""):
+    url = SITE + path
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (GTM-WT7T7FNR) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WT7T7FNR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+</script>
+<link rel="canonical" href="{url}">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#8b1e1e">
+<meta property="og:type" content="{og_type}">
+<meta property="og:site_name" content="Amol Bora &amp; Co.">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{SITE}/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{SITE}/hero.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Amol Bora Market Insights" href="{SITE}/insights/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/insights/insights.css">
+{extra}</head>
+<body>
+<nav class="band"><div class="wrap">
+  <a class="brand" href="/"><img src="/logo.png" width="587" height="180" alt="{e(ORG)}"></a>
+  <div class="links"><a class="back" href="/">&larr; Website</a>{'' if path == '/insights/' else '<a class="back" href="/insights/">Market Insights</a>'}<a class="cta" href="/#contact" data-track="insights_request">Request a valuation</a></div>
+</div></nav>
+"""
+
+
+FOOT = f"""<footer class="band"><div class="wrap">
+  <span>&copy; {date.today().year} {e(ORG)} &middot; <b>DLD licence no.</b> 1643876 &middot; <b>RERA registration no.</b> 63756 &middot; <b>RERA valuer card no.</b> 101337</span>
+  <span><a href="/privacy.html">Privacy Policy</a> &middot; <a href="/terms.html">Terms of Service</a></span>
+</div></footer>
+<script>
+window.dataLayer=window.dataLayer||[];
+document.addEventListener('click',function(e){{var t=e.target.closest('[data-track]');if(t)window.dataLayer.push({{event:'cta_click',cta:t.getAttribute('data-track'),text:t.textContent.trim()}});}});
+</script>
+</body>
+</html>
+"""
+
+
+def card(p):
+    t = TYPES[p["type"]]
+    return f"""<a class="card" href="/insights/{p['slug']}.html" data-type="{t}">
+  <div class="top"><span class="tag {t}">{e(p['type'])}</span><time datetime="{p['date']}">{nice_date(p['date'])}</time></div>
+  <div class="body"><h2>{e(p['title'])}</h2><p>{e(p['summary'])}</p><span class="more">Read more &rarr;</span></div>
+</a>"""
+
+
+def build_post(p, posts):
+    path = f"/insights/{p['slug']}.html"
+    desc = p.get("description") or p["summary"]
+    ld = {"@context": "https://schema.org", "@type": "NewsArticle" if p["type"] == "News" else "Article",
+          "headline": p["title"][:110], "description": desc, "datePublished": p["date"],
+          "dateModified": p.get("updated", p["date"]), "mainEntityOfPage": SITE + path,
+          "image": [SITE + "/hero.jpg"],
+          "author": {"@type": "Organization", "name": AUTHOR, "url": SITE},
+          "publisher": {"@type": "Organization", "name": ORG, "logo": {"@type": "ImageObject", "url": SITE + "/logo.png"}}}
+    extra = ('<meta property="article:published_time" content="%s">\n' % p["date"] +
+             '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n")
+    others = [o for o in posts if o["slug"] != p["slug"]][:4]
+    more = "".join(f'<li><a href="/insights/{o["slug"]}.html">{e(o["title"])}</a><span>{nice_date(o["date"])}</span></li>' for o in others)
+    srcs = ""
+    if p["sources"]:
+        items = "".join(f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener nofollow">{e(s["title"])}</a></li>' for s in p["sources"])
+        srcs = f'<div class="sources"><h2>Sources</h2><ol>{items}</ol></div>'
+    share_url = SITE + path
+    from urllib.parse import quote
+    share = (f'<div class="share"><a href="https://www.linkedin.com/sharing/share-offsite/?url={quote(share_url, safe="")}" target="_blank" rel="noopener" data-track="share_linkedin">Share on LinkedIn</a>'
+             f'<a href="https://wa.me/?text={quote(p["title"] + " " + share_url, safe="")}" target="_blank" rel="noopener" data-track="share_whatsapp">Share on WhatsApp</a></div>')
+    out = head(p["title"] + " | Amol Bora Market Insights", desc, path, "article", extra)
+    out += f"""<header class="ph band"><div class="wrap">
+  <span class="eyebrow">{e(p['type'])} &middot; Market Insights</span>
+  <h1>{e(p['title'])}</h1>
+  <p>{e(p['summary'])}</p>
+  <div class="meta"><span>By {e(AUTHOR)}</span><time datetime="{p['date']}">{nice_date(p['date'])}</time><span>{p['read_min']} min read</span></div>
+</div></header>
+<main class="post band"><div class="wrap">
+  <article>
+{p['body']}
+<div class="note"><p>This {('brief' if p['type']=='News' else 'article')} is general information, not financial, legal or investment advice. Figures come from the sources listed and may be revised. For a valuation you can rely on, speak to a RERA-registered valuer.</p></div>
+{srcs}
+{share}
+  </article>
+  <aside class="side">
+    <div class="box"><h3>Need a valuation?</h3><p>RICS and RERA-registered valuers in Business Bay, Dubai. Bank, Golden Visa, court and audit valuations.</p><a class="btn" href="/#contact" data-track="post_request">Request a valuation</a></div>
+    {'<div class="box"><h3>More market insights</h3><ul>' + more + '</ul></div>' if more else ''}
+  </aside>
+</div></main>
+"""
+    return out + FOOT
+
+
+def build_index(posts):
+    desc = "Dubai real estate news, market briefs and valuation guides from the RICS and RERA-registered valuers at Amol Bora Real Estate Valuation Services, Business Bay."
+    ld = {"@context": "https://schema.org", "@type": "Blog", "name": "Amol Bora Market Insights", "url": SITE + "/insights/",
+          "publisher": {"@type": "Organization", "name": ORG},
+          "blogPost": [{"@type": "BlogPosting", "headline": p["title"][:110], "datePublished": p["date"],
+                        "url": f"{SITE}/insights/{p['slug']}.html"} for p in posts[:20]]}
+    extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
+    out = head("Market Insights: Dubai Real Estate News & Valuation Guides | Amol Bora", desc, "/insights/", "website", extra)
+    cards = "\n".join(card(p) for p in posts) or '<p class="empty">New market insights are on the way.</p>'
+    out += f"""<header class="ph band"><div class="wrap">
+  <span class="eyebrow">Dubai real estate news &amp; valuation guides</span>
+  <h1>Market Insights</h1>
+  <p>Market briefs, rule changes and practical guides from our RICS and RERA-registered valuers, written for owners, buyers, banks and businesses in the UAE.</p>
+</div></header>
+<main class="band"><div class="wrap">
+  <div class="filters" role="group" aria-label="Filter market insights">
+    <button type="button" aria-pressed="true" data-f="all">All</button><button type="button" aria-pressed="false" data-f="news">News</button><button type="button" aria-pressed="false" data-f="article">Articles</button>
+  </div>
+  <div class="grid">
+{cards}
+  </div>
+</div></main>
+<script>
+document.querySelectorAll('.filters button').forEach(function(b){{b.addEventListener('click',function(){{var f=b.getAttribute('data-f');
+document.querySelectorAll('.filters button').forEach(function(x){{x.setAttribute('aria-pressed',x===b?'true':'false');}});
+document.querySelectorAll('.grid .card').forEach(function(c){{c.hidden=!(f==='all'||c.getAttribute('data-type')===f);}});}});}});
+</script>
+"""
+    return out + FOOT
+
+
+def build_sitemap(posts):
+    today = posts[0]["date"] if posts else date.today().isoformat()
+    rows = []
+    for path, freq, pri in STATIC_PAGES:
+        lm = today if path in ("/", "/insights/") else "2026-12-11"
+        rows.append(f"  <url>\n    <loc>{SITE}{path}</loc>\n    <lastmod>{lm}</lastmod>\n    <changefreq>{freq}</changefreq>\n    <priority>{pri}</priority>\n  </url>")
+    for p in posts:
+        rows.append(f"  <url>\n    <loc>{SITE}/insights/{p['slug']}.html</loc>\n    <lastmod>{p.get('updated', p['date'])}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>")
+    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(rows) + "\n</urlset>\n"
+
+
+def build_feed(posts):
+    from email.utils import format_datetime
+    from datetime import datetime, timezone, timedelta
+    items = []
+    for p in posts[:30]:
+        y, m, d = map(int, p["date"].split("-"))
+        pub = format_datetime(datetime(y, m, d, 8, 0, tzinfo=timezone(timedelta(hours=4))))
+        link = f"{SITE}/insights/{p['slug']}.html"
+        items.append(f"<item><title>{e(p['title'])}</title><link>{link}</link><guid>{link}</guid><pubDate>{pub}</pubDate><category>{e(p['type'])}</category><description>{e(p['summary'])}</description></item>")
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Amol Bora Market Insights</title>'
+            f"<link>{SITE}/insights/</link><description>Dubai real estate news and valuation insights</description><language>en</language>"
+            + "".join(items) + "</channel></rss>\n")
+
+
+def update_home(posts):
+    path = os.path.join(ROOT, "index.html")
+    with open(path, encoding="utf-8") as f:
+        s = f.read()
+    a, b = "<!--INSIGHTS:START-->", "<!--INSIGHTS:END-->"
+    if a not in s or b not in s:
+        print("note: index.html has no INSIGHTS markers; home page strip not updated")
+        return
+    cards = "".join(
+        f'<a class="ins-card" href="/insights/{p["slug"]}.html" data-track="home_insight"><span class="ins-tag">{e(p["type"])} &middot; {nice_date(p["date"])}</span><b>{e(p["title"])}</b><span class="ins-sum">{e(p["summary"])}</span></a>'
+        for p in posts[:3])
+    i, j = s.index(a) + len(a), s.index(b)
+    s = s[:i] + cards + s[j:]
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(s)
+
+
+def write(rel, text):
+    full = os.path.join(ROOT, rel)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w", encoding="utf-8") as f:
+        f.write(text)
+
+
+def main():
+    posts = load()
+    for p in posts:
+        write(f"insights/{p['slug']}.html", build_post(p, posts))
+    write("insights/index.html", build_index(posts))
+    write("insights/feed.xml", build_feed(posts))
+    write("sitemap.xml", build_sitemap(posts))
+    update_home(posts)
+    print(f"built {len(posts)} post(s); latest: {SITE}/insights/{posts[0]['slug']}.html" if posts else "built 0 posts")
+
+
+if __name__ == "__main__":
+    main()
