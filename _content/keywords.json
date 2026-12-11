@@ -1,0 +1,133 @@
+{
+  "note": "Target keywords for www.amolbora.ae. Volumes from Google Keyword Planner, United Arab Emirates, Dec 2025 - Nov 2026 (ranges, as shown for accounts without active ad spend). News keywords are used by the Mon/Wed/Fri briefs; the rest are Article keywords. 'done' lists slugs already written for each.",
+  "keywords": [
+    {
+      "keyword": "dubai real estate news",
+      "monthly_searches_uae": "1K-10K",
+      "competition": "Low",
+      "intent": "news",
+      "priority": 1,
+      "article": "News briefs: use naturally in the lead paragraph and description of market briefs.",
+      "done": []
+    },
+    {
+      "keyword": "dubai property market",
+      "monthly_searches_uae": "1K-10K",
+      "competition": "Medium",
+      "intent": "news",
+      "priority": 1,
+      "article": "News briefs: use naturally in the lead paragraph and description of market briefs.",
+      "done": [
+        "dubai-property-market-brief-11-december-2026"
+      ]
+    },
+    {
+      "keyword": "dubai property prices",
+      "monthly_searches_uae": "100-1K",
+      "competition": "Medium",
+      "intent": "news",
+      "priority": 2,
+      "article": "News briefs about monthly sales and prices: use in title/description when the brief covers prices. Also suitable for one Article: 'Dubai property prices: how to read the numbers and what they mean for your property's value'.",
+      "done": []
+    },
+    {
+      "keyword": "property valuation dubai",
+      "monthly_searches_uae": "100-1K",
+      "competition": "High",
+      "intent": "service",
+      "priority": 1,
+      "article": "Property valuation in Dubai: how it works, who can do it, methods and what it costs",
+      "done": []
+    },
+    {
+      "keyword": "property valuation companies in dubai",
+      "monthly_searches_uae": "100-1K",
+      "competition": "High",
+      "intent": "commercial",
+      "priority": 1,
+      "article": "How to choose a property valuation company in Dubai: RERA registration, RICS, bank panels, turnaround and red flags (also covers 'real estate valuation companies in dubai' and 'rera approved valuers')",
+      "done": []
+    },
+    {
+      "keyword": "property value in dubai",
+      "monthly_searches_uae": "100-1K",
+      "competition": "High",
+      "intent": "informational",
+      "priority": 1,
+      "article": "How to check your property's value in Dubai: free online estimates (DLD data, DubaiREST) vs a formal valuation, and when you need which",
+      "done": []
+    },
+    {
+      "keyword": "business valuation dubai",
+      "monthly_searches_uae": "100-1K",
+      "competition": "Low",
+      "intent": "service",
+      "priority": 1,
+      "article": "Business valuation in Dubai: methods, when you need one (M&A, shareholder exit, corporate tax, IFRS, disputes) and what the report contains",
+      "done": []
+    },
+    {
+      "keyword": "property valuation for golden visa",
+      "monthly_searches_uae": "10-100",
+      "competition": "High",
+      "intent": "service",
+      "priority": 2,
+      "article": "Golden Visa property valuation: meeting the AED 2 million rule, mortgaged and off-plan property, and the certificate GDRFA accepts (also covers 'golden visa property valuation')",
+      "done": []
+    },
+    {
+      "keyword": "property valuation certificate dubai",
+      "monthly_searches_uae": "10-100",
+      "competition": "High",
+      "intent": "service",
+      "priority": 2,
+      "article": "Property valuation certificate in Dubai: DLD certificate vs RERA valuer report, how to get one and how to verify it (also covers 'valuation certificate dubai', 'dld valuation')",
+      "done": []
+    },
+    {
+      "keyword": "rics valuation dubai",
+      "monthly_searches_uae": "10-100 (rising)",
+      "competition": "High",
+      "intent": "commercial",
+      "priority": 2,
+      "article": "What a RICS Red Book valuation is, and when you need one in Dubai (also covers 'rera valuation')",
+      "done": []
+    },
+    {
+      "keyword": "reserve fund study dubai",
+      "monthly_searches_uae": "10-100",
+      "competition": "Low",
+      "intent": "service",
+      "priority": 3,
+      "article": "Reserve fund studies in Dubai: what owners' associations need to know",
+      "done": []
+    },
+    {
+      "keyword": "villa valuation dubai",
+      "monthly_searches_uae": "10-100",
+      "competition": "High",
+      "intent": "service",
+      "priority": 3,
+      "article": "Villa and apartment valuation in Dubai: what valuers look at (also covers 'apartment valuation dubai')",
+      "done": []
+    },
+    {
+      "keyword": "land valuation dubai",
+      "monthly_searches_uae": "10-100",
+      "competition": "Low",
+      "intent": "service",
+      "priority": 3,
+      "article": "Land valuation in Dubai: residual method, plot ratios and DLD land valuation fees",
+      "done": []
+    },
+    {
+      "keyword": "mortgage valuation dubai",
+      "monthly_searches_uae": "no data",
+      "competition": "-",
+      "intent": "service",
+      "priority": 3,
+      "article": "Mortgage valuation in Dubai: why the bank's value can be lower than your price, and what to do about it",
+      "done": []
+    }
+  ]
+}
