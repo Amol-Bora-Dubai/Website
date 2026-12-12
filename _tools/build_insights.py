@@ -22,6 +22,10 @@ AUTHOR = "Amol Bora & Co. team"
 ORG = "Amol Bora Real Estate Valuation Services L.L.C."
 TYPES = {"News": "news", "Article": "article"}
 STATIC_PAGES = [("/", "monthly", "1.0"), ("/insights/", "daily", "0.9"),
+                ("/property-valuation-dubai/", "monthly", "0.9"), ("/golden-visa-valuation/", "monthly", "0.8"),
+                ("/gifting-inheritance-valuation/", "monthly", "0.8"), ("/reserve-fund-study/", "monthly", "0.8"),
+                ("/corporate-tax-valuation/", "monthly", "0.8"), ("/portfolio-valuation/", "monthly", "0.8"),
+                ("/business-valuation/", "monthly", "0.8"),
                 ("/company-profile.pdf", "yearly", "0.6"),
                 ("/privacy.html", "yearly", "0.3"), ("/terms.html", "yearly", "0.3")]
 
