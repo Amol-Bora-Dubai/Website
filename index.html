@@ -896,9 +896,9 @@ header.hero .led{font-size:clamp(.96rem,1.25vw,1.1rem)!important}
 @media(prefers-reduced-motion:reduce){.abq-btn::after{animation:none;display:none}.abq-tip{transition:none}}
 @media print{.abq{display:none}}
 
-/* leadership: four cards in one row on laptops */
-@media(min-width:1100px){#team .team{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
-@media(min-width:700px) and (max-width:1099px){#team .team{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+/* leadership: three team cards in one row on laptops; on tablets two, with the third centred below */
+@media(min-width:960px){#team .team{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(min-width:700px) and (max-width:959px){#team .team{grid-template-columns:repeat(2,minmax(0,1fr))!important}#team .team>.lead-card:nth-child(3){grid-column:1/-1;justify-self:center;width:calc((100% - .7rem)/2)}}
 
 /* nine service tiles: three per row on laptops, last tile full width on phones */
 @media(min-width:701px){.cubes>.cube{flex:0 0 calc((100% - 2*var(--g))/3)!important;max-width:calc((100% - 2*var(--g))/3)!important}}
@@ -1201,14 +1201,6 @@ footer a.floc .pin{flex:none;color:#c5a059}
         <h3>Advait Hisaria</h3>
         <p class="role">Partner (Valuations) <a class="li-ic" href="https://www.linkedin.com/in/advait-hisaria-966880139/" target="_blank" rel="noopener" aria-label="Advait Hisaria on LinkedIn" title="Advait Hisaria on LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></p>
         <p>Leads property valuation assignments and the quality review of every report before it is issued.</p>
-      </div>
-    </div>
-    <div class="lead-card">
-      <img class="av" src="team/nadia.jpg" width="320" height="320" alt="Nadia Shalabi" loading="lazy">
-      <div>
-        <h3>Nadia Shalabi</h3>
-        <p class="role">Sales Director <a class="li-ic" href="https://www.linkedin.com/in/nadia-shalabi-a5bb84152/" target="_blank" rel="noopener" aria-label="Nadia Shalabi on LinkedIn" title="Nadia Shalabi on LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></p>
-        <p>Champions our clients, leading sales and key accounts with a focus on long-term trust.</p>
       </div>
     </div>
     <div class="lead-card">
