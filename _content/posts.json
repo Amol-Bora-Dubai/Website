@@ -1,5 +1,68 @@
 [
   {
+    "slug": "business-valuation-dubai-guide",
+    "title": "Business valuation in Dubai: methods, uses and the report",
+    "type": "Article",
+    "date": "2026-12-13",
+    "summary": "How businesses and shares are valued in Dubai: the three methods, when a valuation is needed (sales, exits, in-kind contributions, corporate tax, IFRS) and what the report should contain.",
+    "description": "Business valuation in Dubai explained: income, market and cost methods, when you need one (M&A, exits, corporate tax, IFRS) and what a sound report contains.",
+    "keyword": "business valuation dubai",
+    "sources": [
+      {
+        "title": "International Valuation Standards Council – International Valuation Standards, effective 31 January 2025",
+        "url": "https://cbvinstitute.com/wp-content/uploads/2024/02/IVS-effective-31-January-2025-English.pdf"
+      },
+      {
+        "title": "UAE Ministry of Finance – Corporate Tax taxable income threshold (Cabinet Decision No. 116 of 2022)",
+        "url": "https://mof.gov.ae/en/news/ministry-of-finance-confirms-applicable-taxable-income-threshold-for-corporate-tax-abu-dhabi-uae/"
+      },
+      {
+        "title": "UAE Government portal (u.ae) – Corporate Tax",
+        "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax"
+      },
+      {
+        "title": "Chambers and Partners – Transfer Pricing 2026: UAE law and practice",
+        "url": "https://chambers.com/practice-guides/guides/transfer-pricing-2026/uae/law-and-practice"
+      },
+      {
+        "title": "Grant Thornton – Transfer pricing: United Arab Emirates",
+        "url": "https://www.grantthornton.global/en/insights/articles/transfer-pricing---UnitedArabEmirates/"
+      },
+      {
+        "title": "PwC Worldwide Tax Summaries – United Arab Emirates: group taxation",
+        "url": "https://taxsummaries.pwc.com/united-arab-emirates/corporate/group-taxation"
+      },
+      {
+        "title": "Norton Rose Fulbright – Key amendments to the UAE Commercial Companies Law and their practical impact",
+        "url": "https://www.nortonrosefulbright.com/en/knowledge/publications/b1b71a5e/key-amendments-to-the-uae-commercial-companies-law-and-their-practical-impact"
+      },
+      {
+        "title": "Greenberg Traurig – UAE Commercial Companies Law amendments: corporate structuring and M&A considerations",
+        "url": "https://www.gtlaw.com/en/insights/2026/02/uae-commercial-companies-law-amendments-practical-corporate-structuring-and-manda-considerations"
+      },
+      {
+        "title": "Greenberg Traurig – UAE's new valuation framework for in-kind contributions (Ministerial Decision No. 117/2026)",
+        "url": "https://www.gtlaw.com/-/media/files/insights/alerts/2026/7/gt-alert_uaes-new-valuation-framework-for-in-kind-contributions-in-corporate-transactions.pdf?rev=0ff779ec68bd4d25b171d81b9bfa2a89"
+      },
+      {
+        "title": "The Consulting Journal – UAE Commercial Companies Law changes in 2026",
+        "url": "https://www.theconsultingjournal.com/articles/uae-commercial-companies-law-changes-2026"
+      },
+      {
+        "title": "IFRS Foundation – IFRS 3 Business Combinations",
+        "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-3-business-combinations/"
+      },
+      {
+        "title": "IFRS Foundation – IAS 36 Impairment of Assets",
+        "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets/"
+      },
+      {
+        "title": "IFRS Foundation – IFRS 13 Fair Value Measurement",
+        "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-13-fair-value-measurement/"
+      }
+    ]
+  },
+  {
     "slug": "dubai-property-market-brief-11-december-2026",
     "title": "Dubai property brief: rates rise, November sales steady and DLD's new tools",
     "type": "News",

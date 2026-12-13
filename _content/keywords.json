@@ -64,7 +64,9 @@
       "intent": "service",
       "priority": 1,
       "article": "Business valuation in Dubai: methods, when you need one (M&A, shareholder exit, corporate tax, IFRS, disputes) and what the report contains",
-      "done": []
+      "done": [
+        "business-valuation-dubai-guide"
+      ]
     },
     {
       "keyword": "property valuation for golden visa",
