@@ -252,7 +252,7 @@ footer .lg a{color:var(--muted)}
   body{padding-bottom:58px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
-</style>
+.tile{position:relative}.tile a.go::after{content:"";position:absolute;inset:0;z-index:1}.tile:has(a.go){cursor:pointer}.tile a.go:focus-visible{outline:2px solid var(--gold-l);outline-offset:3px}</style>
 </head>
 <body>
 <header class="top band"><div class="wrap">
@@ -327,11 +327,10 @@ footer .lg a{color:var(--muted)}
 <section class="sec band" id="services"><div class="wrap">
   <div class="head">
     <span class="eyebrow">Services</span>
-    <h2>What do you need valued?</h2>
+    <h2>Our other valuation services</h2>
     <p>Each report is written for the person who will rely on it: the DLD, your bank, the FTA, your auditor, the court or your board.</p>
   </div>
   <div class="svc" id="svc"></div>
-  <p class="more">Also: <b>mortgage and loan against property</b> reports, <b>plant and machinery</b>, <b>reinstatement cost studies</b> for insurance and <b>litigation and dispute support</b>.</p>
 </div></section>
 
 <section class="sec band types"><div class="wrap">
@@ -413,14 +412,17 @@ footer .lg a{color:var(--muted)}
 <script>
 {
   const SVC=[
-    ['reserve-fund-study-dubai','Reserve fund study','Long-term repair and replacement plans that help owners’ associations set a fair reserve fund.','Reserve fund study','Engineers inspecting rooftop plant for a reserve fund study in Dubai'],
-    ['golden-visa-valuation-dubai','Golden Visa valuation','DLD-accepted certificates, uploaded to the DLD portal within 15–20 min.','Golden Visa','A family holding their Golden Visa property valuation in a Dubai Marina apartment'],
-    ['gifting-inheritance-probate-valuation','Gifting, inheritance &amp; probate','Certificates for gifting, family transfers, estates and probate.','Gifting, inheritance or probate','A family passing on a property in Dubai'],
-    ['corporate-tax-ifrs-audit-valuation','Corporate Tax, IFRS &amp; audit','Arm’s length and fair value reports that stand up to the FTA and your auditor.','Corporate tax, IFRS or audit','Finance and audit teams reviewing a valuation in Dubai'],
-    ['portfolio-valuation-dubai','Portfolio valuations','Several properties valued together, to one standard and one deadline.','Portfolio valuation','Aerial view of Dubai towers'],
-    ['business-equity-ma-valuation','Business valuation','Enterprise value, shares, goodwill and purchase price allocation, for M&amp;A, share transfers and reporting.','Business, equity or M&A','Business owners agreeing a deal backed by a business valuation in Dubai']
+    ["golden-visa-valuation-dubai", "Golden Visa valuation", "DLD-accepted certificates, uploaded to the DLD portal within 15–20 min.", "/golden-visa-valuation/", "A family holding their Golden Visa property valuation in a Dubai Marina apartment"],
+    ["business-equity-ma-valuation", "Business valuation", "Enterprise value, shares, goodwill and purchase price allocation, for M&amp;A, share transfers and reporting.", "/business-valuation/", "Business owners agreeing a deal backed by a business valuation in Dubai"],
+    ["mortgage-loan-against-property-valuation", "Mortgage &amp; loan against property", "Bank-ready collateral reports for home loans, refinancing and loan-book revaluation.", "/mortgage-valuation/", "Clients reviewing a mortgage valuation report with a valuer in Dubai"],
+    ["gifting-inheritance-probate-valuation", "Gifting, inheritance &amp; probate", "Certificates for gifting, family transfers, estates and probate.", "/gifting-inheritance-valuation/", "A family passing on a property in Dubai"],
+    ["corporate-tax-ifrs-audit-valuation", "Corporate Tax, IFRS &amp; audit", "Arm’s length and fair value reports that stand up to the FTA and your auditor.", "/corporate-tax-valuation/", "Finance and audit teams reviewing a valuation in Dubai"],
+    ["litigation-dispute-support-valuation", "Litigation &amp; dispute support", "Clear, evidence-based reports for arbitration and disputes.", "/litigation-valuation/", "Lawyers and a valuer reviewing evidence for a property dispute in Dubai"],
+    ["portfolio-valuation-dubai", "Portfolio valuations", "Several properties valued together, to one standard and one deadline.", "/portfolio-valuation/", "Aerial view of Dubai towers"],
+    ["reinstatement-valuation-study", "Reinstatement valuation study", "The cost to rebuild, for insurance cover and lender requirements.", "/reinstatement-valuation/", "Valuers on site in Downtown Dubai measuring a building for a reinstatement cost study"],
+    ["plant-machinery-valuation", "Plant &amp; machinery valuation", "Machinery, equipment and industrial plant valued for lenders, insurers, audit and sale.", "/plant-machinery-valuation/", "Valuers inspecting industrial machinery for a plant and machinery valuation in Dubai"]
   ];
-  document.getElementById('svc').innerHTML=SVC.map(s=>`<article class="tile"><div class="ph"><img src="/svc2/${s[0]}-640.jpg" width="640" height="360" alt="${s[4]}" loading="lazy" decoding="async"></div><div class="tx"><h3>${s[1]}</h3><p>${s[2]}</p><a href="#quote" data-purpose="${s[3]}">Request this valuation</a></div></article>`).join('');
+  document.getElementById('svc').innerHTML=SVC.map(s=>`<article class="tile"><div class="ph"><img src="/svc2/${s[0]}-640.jpg" width="640" height="360" alt="${s[4]}" loading="lazy" decoding="async"></div><div class="tx"><h3>${s[1]}</h3><p>${s[2]}</p><a class="go" href="${s[3]}" data-track="lp_service_${s[3].replace(/\//g,'')}">Learn more</a></div></article>`).join('');
 
   const LOGOS=[['standard-chartered','Standard Chartered',1,371],['edelweiss-bank','Edelweiss Bank',1,622],['aditya-birla-finance','Aditya Birla Finance',1,667],['oriental-insurance','The Oriental Insurance Co. Ltd',0,137],['indian-oil','Indian Oil Corporation Ltd.',0,101],['high-court-mumbai','High Court Mumbai',0,96],['national-insurance','National Insurance Co. Ltd',0,132],['new-india-assurance','New India Assurance Co. Ltd',0,117]];
   const lg=(hide)=>LOGOS.map(l=>`<img${l[2]?' class="wide"':''} src="/logos/${l[0]}.jpg" alt="${hide?'':l[1]}"${hide?' aria-hidden="true"':''} width="${l[3]}" height="140" loading="lazy" decoding="async">`).join('');
