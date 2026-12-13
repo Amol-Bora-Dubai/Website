@@ -26,6 +26,8 @@ STATIC_PAGES = [("/", "monthly", "1.0"), ("/insights/", "daily", "0.9"),
                 ("/gifting-inheritance-valuation/", "monthly", "0.8"), ("/reserve-fund-study/", "monthly", "0.8"),
                 ("/corporate-tax-valuation/", "monthly", "0.8"), ("/portfolio-valuation/", "monthly", "0.8"),
                 ("/business-valuation/", "monthly", "0.8"),
+                ("/mortgage-valuation/", "monthly", "0.8"), ("/reinstatement-valuation/", "monthly", "0.8"),
+                ("/litigation-valuation/", "monthly", "0.8"), ("/plant-machinery-valuation/", "monthly", "0.8"),
                 ("/company-profile.pdf", "yearly", "0.6"),
                 ("/privacy.html", "yearly", "0.3"), ("/terms.html", "yearly", "0.3")]
 
