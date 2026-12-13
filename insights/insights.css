@@ -78,3 +78,5 @@ footer a{color:#64748b}
 @media(max-width:900px){main.post .wrap{grid-template-columns:1fr}aside.side{position:static}}
 @media(max-width:560px){nav .brand img{height:40px}nav .back{display:none}}
 @media print{nav,aside.side,.share{display:none}main.post .wrap{display:block}header.ph{background:#fff;color:#000}}
+
+[hidden]{display:none!important}
