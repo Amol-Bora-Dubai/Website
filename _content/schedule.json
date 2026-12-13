@@ -131,9 +131,10 @@
   "date": "2026-12-30",
   "day": "Wed",
   "week": 3,
-  "slot": "Golden Visa",
+  "slot": "World & comparison",
   "type": "Article",
-  "topic": "Getting the DLD valuation certificate"
+  "topic": "Global interest rates and Dubai property: how the dollar peg links them",
+  "replaces": "Golden Visa"
  },
  {
   "date": "2026-12-31",
@@ -213,7 +214,7 @@
   "week": 4,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Renewal and family sponsorship"
+  "topic": "Getting the DLD valuation certificate"
  },
  {
   "date": "2027-01-10",
@@ -237,7 +238,7 @@
   "week": 5,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Jointly owned property for the Golden Visa"
+  "topic": "Renewal and family sponsorship"
  },
  {
   "date": "2027-01-13",
@@ -301,7 +302,7 @@
   "week": 6,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Combining several properties to reach the threshold"
+  "topic": "Jointly owned property for the Golden Visa"
  },
  {
   "date": "2027-01-21",
@@ -355,9 +356,10 @@
   "date": "2027-01-27",
   "day": "Wed",
   "week": 7,
-  "slot": "Golden Visa",
+  "slot": "World & comparison",
   "type": "Article",
-  "topic": "Purchase price vs valuation: which figure counts"
+  "topic": "Dubai vs Abu Dhabi real estate: markets, rules and valuations compared",
+  "replaces": "Golden Visa"
  },
  {
   "date": "2027-01-28",
@@ -437,7 +439,7 @@
   "week": 8,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Golden Visa documents checklist for property investors"
+  "topic": "Combining several properties to reach the threshold"
  },
  {
   "date": "2027-02-07",
@@ -461,7 +463,7 @@
   "week": 9,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Selling or remortgaging after you get the visa"
+  "topic": "Purchase price vs valuation: which figure counts"
  },
  {
   "date": "2027-02-10",
@@ -525,7 +527,7 @@
   "week": 10,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "When a valuation comes in below the threshold"
+  "topic": "Golden Visa documents checklist for property investors"
  },
  {
   "date": "2027-02-18",
@@ -579,9 +581,10 @@
   "date": "2027-02-24",
   "day": "Wed",
   "week": 11,
-  "slot": "Golden Visa",
+  "slot": "World & comparison",
   "type": "Article",
-  "topic": "Golden Visa for retirees through property"
+  "topic": "Dubai vs London: what international buyers compare",
+  "replaces": "Golden Visa"
  },
  {
   "date": "2027-02-25",
@@ -661,7 +664,7 @@
   "week": 12,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Do land and plots qualify for the Golden Visa?"
+  "topic": "Selling or remortgaging after you get the visa"
  },
  {
   "date": "2027-03-07",
@@ -685,7 +688,7 @@
   "week": 13,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Commercial property and the Golden Visa"
+  "topic": "When a valuation comes in below the threshold"
  },
  {
   "date": "2027-03-10",
@@ -749,7 +752,7 @@
   "week": 14,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Ready vs off-plan property: timelines to apply"
+  "topic": "Golden Visa for retirees through property"
  },
  {
   "date": "2027-03-18",
@@ -805,7 +808,7 @@
   "week": 15,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Valuing a villa for the Golden Visa"
+  "topic": "Do land and plots qualify for the Golden Visa?"
  },
  {
   "date": "2027-03-25",
@@ -859,9 +862,10 @@
   "date": "2027-03-31",
   "day": "Wed",
   "week": 16,
-  "slot": "Business valuation",
+  "slot": "World & comparison",
   "type": "Article",
-  "topic": "Valuing a technology or e-commerce company"
+  "topic": "Oil prices and UAE real estate: how closely are they linked?",
+  "replaces": "Business valuation"
  },
  {
   "date": "2027-04-01",
@@ -885,7 +889,7 @@
   "week": 16,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Valuing an apartment for the Golden Visa"
+  "topic": "Commercial property and the Golden Visa"
  },
  {
   "date": "2027-04-04",
@@ -909,7 +913,7 @@
   "week": 17,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Golden Visa costs beyond the property price"
+  "topic": "Ready vs off-plan property: timelines to apply"
  },
  {
   "date": "2027-04-07",
@@ -917,7 +921,7 @@
   "week": 17,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Intangible assets: brands, customer lists and licences"
+  "topic": "Valuing a technology or e-commerce company"
  },
  {
   "date": "2027-04-08",
@@ -973,7 +977,7 @@
   "week": 18,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Common reasons property-based applications are delayed"
+  "topic": "Valuing a villa for the Golden Visa"
  },
  {
   "date": "2027-04-15",
@@ -997,7 +1001,7 @@
   "week": 18,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Business valuation for bank financing"
+  "topic": "Intangible assets: brands, customer lists and licences"
  },
  {
   "date": "2027-04-18",
@@ -1029,7 +1033,7 @@
   "week": 19,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Title deeds, Oqood and the Golden Visa"
+  "topic": "Valuing an apartment for the Golden Visa"
  },
  {
   "date": "2027-04-22",
@@ -1083,9 +1087,10 @@
   "date": "2027-04-28",
   "day": "Wed",
   "week": 20,
-  "slot": "Business valuation",
+  "slot": "World & comparison",
   "type": "Article",
-  "topic": "Valuing a company that owns property"
+  "topic": "Dubai vs Singapore and Hong Kong for property investors",
+  "replaces": "Business valuation"
  },
  {
   "date": "2027-04-29",
@@ -1109,7 +1114,7 @@
   "week": 20,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Inherited or gifted property and the Golden Visa"
+  "topic": "Golden Visa costs beyond the property price"
  },
  {
   "date": "2027-05-02",
@@ -1133,7 +1138,7 @@
   "week": 21,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Property owned through a company and the Golden Visa"
+  "topic": "Common reasons property-based applications are delayed"
  },
  {
   "date": "2027-05-05",
@@ -1141,7 +1146,7 @@
   "week": 21,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Normalising earnings: owner pay and one-off items"
+  "topic": "Business valuation for bank financing"
  },
  {
   "date": "2027-05-06",
@@ -1197,7 +1202,7 @@
   "week": 22,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Freehold areas and Golden Visa eligibility"
+  "topic": "Title deeds, Oqood and the Golden Visa"
  },
  {
   "date": "2027-05-13",
@@ -1221,7 +1226,7 @@
   "week": 22,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Working capital and net debt in deal pricing"
+  "topic": "Valuing a company that owns property"
  },
  {
   "date": "2027-05-16",
@@ -1253,7 +1258,7 @@
   "week": 23,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Cash purchase vs mortgage for the Golden Visa"
+  "topic": "Inherited or gifted property and the Golden Visa"
  },
  {
   "date": "2027-05-20",
@@ -1309,7 +1314,7 @@
   "week": 24,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Valuation for shareholder disputes and arbitration"
+  "topic": "Normalising earnings: owner pay and one-off items"
  },
  {
   "date": "2027-05-27",
@@ -1331,9 +1336,10 @@
   "date": "2027-05-29",
   "day": "Sat",
   "week": 24,
-  "slot": "Golden Visa",
+  "slot": "World & comparison",
   "type": "Article",
-  "topic": "Valuation dates and validity for applications"
+  "topic": "Global events and safe-haven demand: how world news reaches Dubai property",
+  "replaces": "Golden Visa"
  },
  {
   "date": "2027-05-30",
@@ -1357,7 +1363,7 @@
   "week": 25,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Applying for the Golden Visa while living abroad"
+  "topic": "Property owned through a company and the Golden Visa"
  },
  {
   "date": "2027-06-02",
@@ -1365,7 +1371,7 @@
   "week": 25,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Employee share schemes and share valuation"
+  "topic": "Working capital and net debt in deal pricing"
  },
  {
   "date": "2027-06-03",
@@ -1421,7 +1427,7 @@
   "week": 26,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Switching property after getting the visa"
+  "topic": "Freehold areas and Golden Visa eligibility"
  },
  {
   "date": "2027-06-10",
@@ -1445,7 +1451,7 @@
   "week": 26,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Valuing shares for gifting or inheritance"
+  "topic": "Valuation for shareholder disputes and arbitration"
  },
  {
   "date": "2027-06-13",
@@ -1477,7 +1483,7 @@
   "week": 27,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Golden Visa vs shorter property investor visas"
+  "topic": "Cash purchase vs mortgage for the Golden Visa"
  },
  {
   "date": "2027-06-17",
@@ -1533,7 +1539,7 @@
   "week": 28,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Earn-outs and deferred consideration"
+  "topic": "Employee share schemes and share valuation"
  },
  {
   "date": "2027-06-24",
@@ -1557,7 +1563,7 @@
   "week": 28,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Property bought at auction and the Golden Visa"
+  "topic": "Valuation dates and validity for applications"
  },
  {
   "date": "2027-06-27",
@@ -1579,9 +1585,10 @@
   "date": "2027-06-29",
   "day": "Tue",
   "week": 29,
-  "slot": "Golden Visa",
+  "slot": "World & comparison",
   "type": "Article",
-  "topic": "Sponsoring parents and children on a property Golden Visa"
+  "topic": "Dubai vs Mumbai: how Indian buyers compare the two markets",
+  "replaces": "Golden Visa"
  },
  {
   "date": "2027-06-30",
@@ -1589,7 +1596,7 @@
   "week": 29,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Due diligence vs valuation: what each does"
+  "topic": "Valuing shares for gifting or inheritance"
  },
  {
   "date": "2027-07-01",
@@ -1645,7 +1652,7 @@
   "week": 30,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Co-owners, divorce and the Golden Visa"
+  "topic": "Applying for the Golden Visa while living abroad"
  },
  {
   "date": "2027-07-08",
@@ -1669,7 +1676,7 @@
   "week": 30,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Valuing a healthcare clinic"
+  "topic": "Earn-outs and deferred consideration"
  },
  {
   "date": "2027-07-11",
@@ -1701,7 +1708,7 @@
   "week": 31,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Townhouses and the Golden Visa: valuation points"
+  "topic": "Switching property after getting the visa"
  },
  {
   "date": "2027-07-15",
@@ -1757,7 +1764,7 @@
   "week": 32,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Valuing a contracting or construction company"
+  "topic": "Due diligence vs valuation: what each does"
  },
  {
   "date": "2027-07-22",
@@ -1781,7 +1788,7 @@
   "week": 32,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "High-value apartments and penthouses: valuation points"
+  "topic": "Golden Visa vs shorter property investor visas"
  },
  {
   "date": "2027-07-25",
@@ -1803,9 +1810,10 @@
   "date": "2027-07-27",
   "day": "Tue",
   "week": 33,
-  "slot": "Golden Visa",
+  "slot": "World & comparison",
   "type": "Article",
-  "topic": "Established communities vs new areas: valuing for the Golden Visa"
+  "topic": "Dubai vs Riyadh and the wider GCC property markets",
+  "replaces": "Golden Visa"
  },
  {
   "date": "2027-07-28",
@@ -1813,7 +1821,7 @@
   "week": 33,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Valuing an operating hotel business"
+  "topic": "Valuing a healthcare clinic"
  },
  {
   "date": "2027-07-29",
@@ -1869,7 +1877,7 @@
   "week": 34,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Hotel apartments and serviced residences for the Golden Visa"
+  "topic": "Property bought at auction and the Golden Visa"
  },
  {
   "date": "2027-08-05",
@@ -1893,7 +1901,7 @@
   "week": 34,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "In-kind contributions to company capital"
+  "topic": "Valuing a contracting or construction company"
  },
  {
   "date": "2027-08-08",
@@ -1925,7 +1933,7 @@
   "week": 35,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "How DLD arrives at a property's value"
+  "topic": "Sponsoring parents and children on a property Golden Visa"
  },
  {
   "date": "2027-08-12",
@@ -1981,7 +1989,7 @@
   "week": 36,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Share classes and preferred shares"
+  "topic": "Valuing an operating hotel business"
  },
  {
   "date": "2027-08-19",
@@ -2005,7 +2013,7 @@
   "week": 36,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Can a bank valuation be used for the Golden Visa?"
+  "topic": "Co-owners, divorce and the Golden Visa"
  },
  {
   "date": "2027-08-22",
@@ -2029,7 +2037,7 @@
   "week": 37,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Property on a developer payment plan and the Golden Visa"
+  "topic": "Townhouses and the Golden Visa: valuation points"
  },
  {
   "date": "2027-08-25",
@@ -2037,7 +2045,7 @@
   "week": 37,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Valuing a business that is loss-making or in distress"
+  "topic": "In-kind contributions to company capital"
  },
  {
   "date": "2027-08-26",
@@ -2051,9 +2059,10 @@
   "date": "2027-08-27",
   "day": "Fri",
   "week": 37,
-  "slot": "Legal insights",
+  "slot": "World & comparison",
   "type": "Article",
-  "topic": "How service charge disputes are decided"
+  "topic": "Currency swings and foreign buyer demand in Dubai",
+  "replaces": "Legal insights"
  },
  {
   "date": "2027-08-28",
@@ -2093,7 +2102,7 @@
   "week": 38,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Leasehold property and Golden Visa eligibility"
+  "topic": "High-value apartments and penthouses: valuation points"
  },
  {
   "date": "2027-09-02",
@@ -2117,7 +2126,7 @@
   "week": 38,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Valuation in liquidation"
+  "topic": "Share classes and preferred shares"
  },
  {
   "date": "2027-09-05",
@@ -2141,7 +2150,7 @@
   "week": 39,
   "slot": "Legal insights",
   "type": "Article",
-  "topic": "Tenants' rights when a property is sold"
+  "topic": "How service charge disputes are decided"
  },
  {
   "date": "2027-09-08",
@@ -2149,7 +2158,7 @@
   "week": 39,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Tenanted property and the Golden Visa"
+  "topic": "Established communities vs new areas: valuing for the Golden Visa"
  },
  {
   "date": "2027-09-09",
@@ -2205,7 +2214,7 @@
   "week": 40,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Business restructuring and valuation under corporate tax"
+  "topic": "Valuing a business that is loss-making or in distress"
  },
  {
   "date": "2027-09-16",
@@ -2229,7 +2238,7 @@
   "week": 40,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Annual checklist for Golden Visa property owners"
+  "topic": "Hotel apartments and serviced residences for the Golden Visa"
  },
  {
   "date": "2027-09-19",
@@ -2237,7 +2246,7 @@
   "week": 40,
   "slot": "Legal insights",
   "type": "Article",
-  "topic": "Subletting rules in Dubai"
+  "topic": "Tenants' rights when a property is sold"
  },
  {
   "date": "2027-09-20",
@@ -2253,7 +2262,7 @@
   "week": 41,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Golden Visa property myths and facts"
+  "topic": "How DLD arrives at a property's value"
  },
  {
   "date": "2027-09-22",
@@ -2261,7 +2270,7 @@
   "week": 41,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Goodwill impairment testing (IAS 36)"
+  "topic": "Valuation in liquidation"
  },
  {
   "date": "2027-09-23",
@@ -2277,7 +2286,7 @@
   "week": 41,
   "slot": "Legal insights",
   "type": "Article",
-  "topic": "Inheritance disputes among heirs"
+  "topic": "Subletting rules in Dubai"
  },
  {
   "date": "2027-09-25",
@@ -2315,9 +2324,10 @@
   "date": "2027-09-29",
   "day": "Wed",
   "week": 42,
-  "slot": "Golden Visa",
+  "slot": "World & comparison",
   "type": "Article",
-  "topic": "Renewing when property values have fallen"
+  "topic": "Dubai vs Sharjah, Ajman and Ras Al Khaimah: prices and rules compared",
+  "replaces": "Golden Visa"
  },
  {
   "date": "2027-09-30",
@@ -2341,7 +2351,7 @@
   "week": 42,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Fairness opinions vs valuations"
+  "topic": "Business restructuring and valuation under corporate tax"
  },
  {
   "date": "2027-10-03",
@@ -2365,7 +2375,7 @@
   "week": 43,
   "slot": "Legal insights",
   "type": "Article",
-  "topic": "Avoiding property fraud: checks before you buy"
+  "topic": "Inheritance disputes among heirs"
  },
  {
   "date": "2027-10-06",
@@ -2373,7 +2383,7 @@
   "week": 43,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Golden Visa application step by step"
+  "topic": "Can a bank valuation be used for the Golden Visa?"
  },
  {
   "date": "2027-10-07",
@@ -2429,7 +2439,7 @@
   "week": 44,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Value drivers: preparing a business for sale"
+  "topic": "Goodwill impairment testing (IAS 36)"
  },
  {
   "date": "2027-10-14",
@@ -2453,7 +2463,7 @@
   "week": 44,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Free zone company owners holding property"
+  "topic": "Property on a developer payment plan and the Golden Visa"
  },
  {
   "date": "2027-10-17",
@@ -2461,7 +2471,7 @@
   "week": 44,
   "slot": "Legal insights",
   "type": "Article",
-  "topic": "Valuers as expert witnesses"
+  "topic": "Avoiding property fraud: checks before you buy"
  },
  {
   "date": "2027-10-18",
@@ -2477,7 +2487,7 @@
   "week": 45,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Proof of mortgage repayment for the Golden Visa"
+  "topic": "Leasehold property and Golden Visa eligibility"
  },
  {
   "date": "2027-10-20",
@@ -2485,7 +2495,7 @@
   "week": 45,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Valuing a franchise business"
+  "topic": "Fairness opinions vs valuations"
  },
  {
   "date": "2027-10-21",
@@ -2501,7 +2511,7 @@
   "week": 45,
   "slot": "Legal insights",
   "type": "Article",
-  "topic": "Property damage and insurance claim disputes"
+  "topic": "Valuers as expert witnesses"
  },
  {
   "date": "2027-10-23",
@@ -2539,9 +2549,10 @@
   "date": "2027-10-27",
   "day": "Wed",
   "week": 46,
-  "slot": "Golden Visa",
+  "slot": "World & comparison",
   "type": "Article",
-  "topic": "Golden Visa for first-time buyers in Dubai"
+  "topic": "Global construction costs and inflation: the effect on UAE property",
+  "replaces": "Golden Visa"
  },
  {
   "date": "2027-10-28",
@@ -2565,7 +2576,7 @@
   "week": 46,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Valuing a holding company"
+  "topic": "Value drivers: preparing a business for sale"
  },
  {
   "date": "2027-10-31",
@@ -2589,7 +2600,7 @@
   "week": 47,
   "slot": "Legal insights",
   "type": "Article",
-  "topic": "Mortgage release and clearing the title"
+  "topic": "Property damage and insurance claim disputes"
  },
  {
   "date": "2027-11-03",
@@ -2597,7 +2608,7 @@
   "week": 47,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Property in other emirates and the Golden Visa"
+  "topic": "Tenanted property and the Golden Visa"
  },
  {
   "date": "2027-11-04",
@@ -2653,7 +2664,7 @@
   "week": 48,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Valuation dates and later events"
+  "topic": "Valuing a franchise business"
  },
  {
   "date": "2027-11-11",
@@ -2677,7 +2688,7 @@
   "week": 48,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Golden Visa and outstanding service charges"
+  "topic": "Annual checklist for Golden Visa property owners"
  },
  {
   "date": "2027-11-14",
@@ -2685,7 +2696,7 @@
   "week": 48,
   "slot": "Legal insights",
   "type": "Article",
-  "topic": "Off-plan resale and assignment rules"
+  "topic": "Mortgage release and clearing the title"
  },
  {
   "date": "2027-11-15",
@@ -2701,7 +2712,7 @@
   "week": 49,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Property held through foundations or trusts"
+  "topic": "Golden Visa property myths and facts"
  },
  {
   "date": "2027-11-17",
@@ -2709,7 +2720,7 @@
   "week": 49,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Business valuation report checklist"
+  "topic": "Valuing a holding company"
  },
  {
   "date": "2027-11-18",
@@ -2725,7 +2736,7 @@
   "week": 49,
   "slot": "Legal insights",
   "type": "Article",
-  "topic": "Where foreigners can own property in Dubai"
+  "topic": "Off-plan resale and assignment rules"
  },
  {
   "date": "2027-11-20",
@@ -2763,9 +2774,10 @@
   "date": "2027-11-24",
   "day": "Wed",
   "week": 50,
-  "slot": "Golden Visa",
+  "slot": "World & comparison",
   "type": "Article",
-  "topic": "Golden Visa for couples buying together"
+  "topic": "Dubai prime property vs other global luxury markets",
+  "replaces": "Golden Visa"
  },
  {
   "date": "2027-11-25",
@@ -2789,7 +2801,7 @@
   "week": 50,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Choosing a business valuer in Dubai"
+  "topic": "Valuation dates and later events"
  },
  {
   "date": "2027-11-28",
@@ -2813,7 +2825,7 @@
   "week": 51,
   "slot": "Legal insights",
   "type": "Article",
-  "topic": "Landlords' maintenance obligations"
+  "topic": "Where foreigners can own property in Dubai"
  },
  {
   "date": "2027-12-01",
@@ -2821,7 +2833,7 @@
   "week": 51,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Golden Visa when a property is under construction delay"
+  "topic": "Renewing when property values have fallen"
  },
  {
   "date": "2027-12-02",
@@ -2877,7 +2889,7 @@
   "week": 52,
   "slot": "Business valuation",
   "type": "Article",
-  "topic": "Valuing a property brokerage or management company"
+  "topic": "Business valuation report checklist"
  },
  {
   "date": "2027-12-09",
@@ -2901,7 +2913,7 @@
   "week": 52,
   "slot": "Golden Visa",
   "type": "Article",
-  "topic": "Golden Visa property rules: what changed this year"
+  "topic": "Golden Visa application step by step"
  },
  {
   "date": "2027-12-12",
@@ -2909,7 +2921,7 @@
   "week": 52,
   "slot": "Legal insights",
   "type": "Article",
-  "topic": "Rental security deposits"
+  "topic": "Landlords' maintenance obligations"
  },
  {
   "date": "2027-12-13",
