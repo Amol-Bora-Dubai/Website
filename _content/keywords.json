@@ -9,7 +9,9 @@
       "priority": 1,
       "article": "News briefs: use naturally in the lead paragraph and description of market briefs.",
       "done": [
-        "dubai-property-market-brief-4-september-2026"
+        "dubai-property-market-brief-4-september-2026",
+        "dubai-property-market-brief-3-october-2026",
+        "dubai-property-market-brief-19-november-2026"
       ]
     },
     {
@@ -20,7 +22,9 @@
       "priority": 1,
       "article": "News briefs: use naturally in the lead paragraph and description of market briefs.",
       "done": [
-        "dubai-property-market-brief-11-december-2026"
+        "dubai-property-market-brief-11-december-2026",
+        "dubai-property-market-brief-19-september-2026",
+        "dubai-property-market-brief-4-november-2026"
       ]
     },
     {
@@ -31,7 +35,8 @@
       "priority": 2,
       "article": "News briefs about monthly sales and prices: use in title/description when the brief covers prices. Also suitable for one Article: 'Dubai property prices: how to read the numbers and what they mean for your property's value'.",
       "done": [
-        "dubai-property-market-brief-15-august-2026"
+        "dubai-property-market-brief-15-august-2026",
+        "dubai-property-market-brief-17-october-2026"
       ]
     },
     {
@@ -108,7 +113,9 @@
       "intent": "service",
       "priority": 3,
       "article": "Reserve fund studies in Dubai: what owners' associations need to know",
-      "done": []
+      "done": [
+        "reserve-fund-study-dubai-guide"
+      ]
     },
     {
       "keyword": "villa valuation dubai",
@@ -135,7 +142,9 @@
       "intent": "service",
       "priority": 3,
       "article": "Mortgage valuation in Dubai: why the bank's value can be lower than your price, and what to do about it",
-      "done": []
+      "done": [
+        "mortgage-valuation-dubai-guide"
+      ]
     },
     {
       "keyword": "gifting property in dubai",
@@ -158,6 +167,102 @@
       "article": "Service charges in Dubai: Law No. 6 of 2019, RERA approval, Mollak, unpaid charges, effect on value",
       "done": [
         "service-charges-dubai-owners-guide"
+      ]
+    },
+    {
+      "keyword": "golden visa off-plan property",
+      "monthly_searches_uae": "not checked",
+      "competition": "unknown",
+      "intent": "informational",
+      "priority": 3,
+      "service": "golden-visa",
+      "article": "Golden Visa with off-plan property in Dubai: what counts",
+      "done": [
+        "golden-visa-off-plan-property-dubai"
+      ]
+    },
+    {
+      "keyword": "corporate tax property valuation uae",
+      "monthly_searches_uae": "not checked",
+      "competition": "unknown",
+      "intent": "informational",
+      "priority": 3,
+      "service": "corporate-tax",
+      "article": "Corporate tax and property valuation in the UAE: when you need one",
+      "done": [
+        "corporate-tax-property-valuation-uae"
+      ]
+    },
+    {
+      "keyword": "off-plan cancellation dubai",
+      "monthly_searches_uae": "not checked",
+      "competition": "unknown",
+      "intent": "informational",
+      "priority": 3,
+      "service": "legal",
+      "article": "Off-plan cancellation in Dubai: what developers can keep",
+      "done": [
+        "off-plan-cancellation-dubai-guide"
+      ]
+    },
+    {
+      "keyword": "property inheritance dubai",
+      "monthly_searches_uae": "not checked",
+      "competition": "unknown",
+      "intent": "informational",
+      "priority": 3,
+      "service": "gifting",
+      "article": "Property inheritance in Dubai: wills, heirs and valuation",
+      "done": [
+        "property-inheritance-dubai-guide"
+      ]
+    },
+    {
+      "keyword": "golden visa family sponsorship dubai",
+      "monthly_searches_uae": "not checked",
+      "competition": "unknown",
+      "intent": "informational",
+      "priority": 3,
+      "service": "golden-visa",
+      "article": "Golden Visa family sponsorship in Dubai: documents and fees",
+      "done": [
+        "golden-visa-family-sponsorship-dubai"
+      ]
+    },
+    {
+      "keyword": "court expert valuation dubai",
+      "monthly_searches_uae": "not checked",
+      "competition": "unknown",
+      "intent": "informational",
+      "priority": 3,
+      "service": "legal",
+      "article": "Court expert valuations in the UAE: how they work",
+      "done": [
+        "court-expert-valuation-uae-guide"
+      ]
+    },
+    {
+      "keyword": "portfolio valuation dubai",
+      "monthly_searches_uae": "not checked",
+      "competition": "unknown",
+      "intent": "informational",
+      "priority": 3,
+      "service": "portfolio",
+      "article": "Portfolio valuation in Dubai: when and how to value together",
+      "done": [
+        "portfolio-valuation-dubai-guide"
+      ]
+    },
+    {
+      "keyword": "reinstatement cost valuation dubai",
+      "monthly_searches_uae": "not checked",
+      "competition": "unknown",
+      "intent": "informational",
+      "priority": 3,
+      "service": "reinstatement",
+      "article": "Reinstatement cost valuation in Dubai: insuring the rebuild",
+      "done": [
+        "reinstatement-cost-valuation-dubai"
       ]
     }
   ]
