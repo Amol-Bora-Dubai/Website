@@ -1,0 +1,2922 @@
+[
+ {
+  "date": "2026-12-14",
+  "day": "Mon",
+  "week": 1,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2026-12-15",
+  "day": "Tue",
+  "week": 1,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Golden Visa property route and the AED 2m threshold"
+ },
+ {
+  "date": "2026-12-16",
+  "day": "Wed",
+  "week": 1,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuing shares for a shareholder exit"
+ },
+ {
+  "date": "2026-12-17",
+  "day": "Thu",
+  "week": 1,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2026-12-18",
+  "day": "Fri",
+  "week": 1,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Owners' associations and service charges"
+ },
+ {
+  "date": "2026-12-19",
+  "day": "Sat",
+  "week": 1,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Gifting property to family: DLD process and fees"
+ },
+ {
+  "date": "2026-12-20",
+  "day": "Sun",
+  "week": 1,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "When the bank valuation is lower than the price"
+ },
+ {
+  "date": "2026-12-21",
+  "day": "Mon",
+  "week": 2,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2026-12-22",
+  "day": "Tue",
+  "week": 2,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Corporate tax and property: when market value is needed"
+ },
+ {
+  "date": "2026-12-23",
+  "day": "Wed",
+  "week": 2,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Off-plan and mortgaged property for the Golden Visa"
+ },
+ {
+  "date": "2026-12-24",
+  "day": "Thu",
+  "week": 2,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2026-12-25",
+  "day": "Fri",
+  "week": 2,
+  "slot": "Reserve fund",
+  "type": "Article",
+  "topic": "Reserve fund studies and service charges"
+ },
+ {
+  "date": "2026-12-26",
+  "day": "Sat",
+  "week": 2,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Goodwill and purchase price allocation"
+ },
+ {
+  "date": "2026-12-27",
+  "day": "Sun",
+  "week": 2,
+  "slot": "Portfolio",
+  "type": "Article",
+  "topic": "Portfolio revaluations for landlords"
+ },
+ {
+  "date": "2026-12-28",
+  "day": "Mon",
+  "week": 3,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2026-12-29",
+  "day": "Tue",
+  "week": 3,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Off-plan cancellations and escrow"
+ },
+ {
+  "date": "2026-12-30",
+  "day": "Wed",
+  "week": 3,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Getting the DLD valuation certificate"
+ },
+ {
+  "date": "2026-12-31",
+  "day": "Thu",
+  "week": 3,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly brief + 2026 year in review"
+ },
+ {
+  "date": "2027-01-01",
+  "day": "Fri",
+  "week": 3,
+  "slot": "Reinstatement",
+  "type": "Article",
+  "topic": "Reinstatement cost and building insurance"
+ },
+ {
+  "date": "2027-01-02",
+  "day": "Sat",
+  "week": 3,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Inheritance, probate and wills for Dubai property"
+ },
+ {
+  "date": "2027-01-03",
+  "day": "Sun",
+  "week": 3,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Loan-to-value rules and refinancing"
+ },
+ {
+  "date": "2027-01-04",
+  "day": "Mon",
+  "week": 4,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief + last month's sales and prices + quarterly review"
+ },
+ {
+  "date": "2027-01-05",
+  "day": "Tue",
+  "week": 4,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Fair value under IFRS 13 / IAS 40"
+ },
+ {
+  "date": "2027-01-06",
+  "day": "Wed",
+  "week": 4,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Free zone companies and M&A"
+ },
+ {
+  "date": "2027-01-07",
+  "day": "Thu",
+  "week": 4,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-01-08",
+  "day": "Fri",
+  "week": 4,
+  "slot": "Plant & machinery",
+  "type": "Article",
+  "topic": "Valuing machinery for bank loans"
+ },
+ {
+  "date": "2027-01-09",
+  "day": "Sat",
+  "week": 4,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Renewal and family sponsorship"
+ },
+ {
+  "date": "2027-01-10",
+  "day": "Sun",
+  "week": 4,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Rental disputes and the Rental Dispute Centre"
+ },
+ {
+  "date": "2027-01-11",
+  "day": "Mon",
+  "week": 5,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-01-12",
+  "day": "Tue",
+  "week": 5,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Jointly owned property for the Golden Visa"
+ },
+ {
+  "date": "2027-01-13",
+  "day": "Wed",
+  "week": 5,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Startups and buy/sell agreements"
+ },
+ {
+  "date": "2027-01-14",
+  "day": "Thu",
+  "week": 5,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-01-15",
+  "day": "Fri",
+  "week": 5,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Court-appointed expert valuations"
+ },
+ {
+  "date": "2027-01-16",
+  "day": "Sat",
+  "week": 5,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Transfers between relatives"
+ },
+ {
+  "date": "2027-01-17",
+  "day": "Sun",
+  "week": 5,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Equity release"
+ },
+ {
+  "date": "2027-01-18",
+  "day": "Mon",
+  "week": 6,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-01-19",
+  "day": "Tue",
+  "week": 6,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Related-party property transfers"
+ },
+ {
+  "date": "2027-01-20",
+  "day": "Wed",
+  "week": 6,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Combining several properties to reach the threshold"
+ },
+ {
+  "date": "2027-01-21",
+  "day": "Thu",
+  "week": 6,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-01-22",
+  "day": "Fri",
+  "week": 6,
+  "slot": "Reserve fund",
+  "type": "Article",
+  "topic": "What a reserve fund study covers"
+ },
+ {
+  "date": "2027-01-23",
+  "day": "Sat",
+  "week": 6,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Discounted cash flow explained for SME owners"
+ },
+ {
+  "date": "2027-01-24",
+  "day": "Sun",
+  "week": 6,
+  "slot": "Portfolio",
+  "type": "Article",
+  "topic": "Valuations for family offices and funds"
+ },
+ {
+  "date": "2027-01-25",
+  "day": "Mon",
+  "week": 7,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-01-26",
+  "day": "Tue",
+  "week": 7,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Rent increases and the rental index"
+ },
+ {
+  "date": "2027-01-27",
+  "day": "Wed",
+  "week": 7,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Purchase price vs valuation: which figure counts"
+ },
+ {
+  "date": "2027-01-28",
+  "day": "Thu",
+  "week": 7,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-01-29",
+  "day": "Fri",
+  "week": 7,
+  "slot": "Reinstatement",
+  "type": "Article",
+  "topic": "Reinstatement cost vs market value"
+ },
+ {
+  "date": "2027-01-30",
+  "day": "Sat",
+  "week": 7,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Gifting to children vs selling to them"
+ },
+ {
+  "date": "2027-01-31",
+  "day": "Sun",
+  "week": 7,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "How bank valuations work in Dubai"
+ },
+ {
+  "date": "2027-02-01",
+  "day": "Mon",
+  "week": 8,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+ },
+ {
+  "date": "2027-02-02",
+  "day": "Tue",
+  "week": 8,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Investment property: cost model vs fair value model"
+ },
+ {
+  "date": "2027-02-03",
+  "day": "Wed",
+  "week": 8,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuation multiples in the UAE: uses and limits"
+ },
+ {
+  "date": "2027-02-04",
+  "day": "Thu",
+  "week": 8,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-02-05",
+  "day": "Fri",
+  "week": 8,
+  "slot": "Plant & machinery",
+  "type": "Article",
+  "topic": "Forced sale value vs market value for machinery"
+ },
+ {
+  "date": "2027-02-06",
+  "day": "Sat",
+  "week": 8,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Golden Visa documents checklist for property investors"
+ },
+ {
+  "date": "2027-02-07",
+  "day": "Sun",
+  "week": 8,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Ejari registration explained"
+ },
+ {
+  "date": "2027-02-08",
+  "day": "Mon",
+  "week": 9,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-02-09",
+  "day": "Tue",
+  "week": 9,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Selling or remortgaging after you get the visa"
+ },
+ {
+  "date": "2027-02-10",
+  "day": "Wed",
+  "week": 9,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Minority discounts and control premiums"
+ },
+ {
+  "date": "2027-02-11",
+  "day": "Thu",
+  "week": 9,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-02-12",
+  "day": "Fri",
+  "week": 9,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Eviction notices and the 12-month rule"
+ },
+ {
+  "date": "2027-02-13",
+  "day": "Sat",
+  "week": 9,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Registering a will that covers Dubai property"
+ },
+ {
+  "date": "2027-02-14",
+  "day": "Sun",
+  "week": 9,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Mortgages for off-plan property"
+ },
+ {
+  "date": "2027-02-15",
+  "day": "Mon",
+  "week": 10,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-02-16",
+  "day": "Tue",
+  "week": 10,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Impairment of property under IAS 36"
+ },
+ {
+  "date": "2027-02-17",
+  "day": "Wed",
+  "week": 10,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "When a valuation comes in below the threshold"
+ },
+ {
+  "date": "2027-02-18",
+  "day": "Thu",
+  "week": 10,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-02-19",
+  "day": "Fri",
+  "week": 10,
+  "slot": "Reserve fund",
+  "type": "Article",
+  "topic": "Component lives and replacement costs"
+ },
+ {
+  "date": "2027-02-20",
+  "day": "Sat",
+  "week": 10,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuing a family business for succession"
+ },
+ {
+  "date": "2027-02-21",
+  "day": "Sun",
+  "week": 10,
+  "slot": "Portfolio",
+  "type": "Article",
+  "topic": "How often to revalue a property portfolio"
+ },
+ {
+  "date": "2027-02-22",
+  "day": "Mon",
+  "week": 11,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-02-23",
+  "day": "Tue",
+  "week": 11,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Title deeds, Oqood and property registration"
+ },
+ {
+  "date": "2027-02-24",
+  "day": "Wed",
+  "week": 11,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Golden Visa for retirees through property"
+ },
+ {
+  "date": "2027-02-25",
+  "day": "Thu",
+  "week": 11,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-02-26",
+  "day": "Fri",
+  "week": 11,
+  "slot": "Reinstatement",
+  "type": "Article",
+  "topic": "Underinsurance and the average clause"
+ },
+ {
+  "date": "2027-02-27",
+  "day": "Sat",
+  "week": 11,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "What happens to Dubai property without a will"
+ },
+ {
+  "date": "2027-02-28",
+  "day": "Sun",
+  "week": 11,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Buy-out mortgages: switching banks"
+ },
+ {
+  "date": "2027-03-01",
+  "day": "Mon",
+  "week": 12,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+ },
+ {
+  "date": "2027-03-02",
+  "day": "Tue",
+  "week": 12,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Corporate tax on rental income: individuals vs companies"
+ },
+ {
+  "date": "2027-03-03",
+  "day": "Wed",
+  "week": 12,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuing a restaurant or F&B business"
+ },
+ {
+  "date": "2027-03-04",
+  "day": "Thu",
+  "week": 12,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-03-05",
+  "day": "Fri",
+  "week": 12,
+  "slot": "Plant & machinery",
+  "type": "Article",
+  "topic": "Valuing a factory"
+ },
+ {
+  "date": "2027-03-06",
+  "day": "Sat",
+  "week": 12,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Do land and plots qualify for the Golden Visa?"
+ },
+ {
+  "date": "2027-03-07",
+  "day": "Sun",
+  "week": 12,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Joint ownership and partition disputes"
+ },
+ {
+  "date": "2027-03-08",
+  "day": "Mon",
+  "week": 13,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-03-09",
+  "day": "Tue",
+  "week": 13,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Commercial property and the Golden Visa"
+ },
+ {
+  "date": "2027-03-10",
+  "day": "Wed",
+  "week": 13,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuing a trading company"
+ },
+ {
+  "date": "2027-03-11",
+  "day": "Thu",
+  "week": 13,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-03-12",
+  "day": "Fri",
+  "week": 13,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Developer delays and buyers' rights"
+ },
+ {
+  "date": "2027-03-13",
+  "day": "Sat",
+  "week": 13,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Valuation for inheritance and estate distribution"
+ },
+ {
+  "date": "2027-03-14",
+  "day": "Sun",
+  "week": 13,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Mortgage valuation for villas"
+ },
+ {
+  "date": "2027-03-15",
+  "day": "Mon",
+  "week": 14,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-03-16",
+  "day": "Tue",
+  "week": 14,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Qualifying group relief and property transfers"
+ },
+ {
+  "date": "2027-03-17",
+  "day": "Wed",
+  "week": 14,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Ready vs off-plan property: timelines to apply"
+ },
+ {
+  "date": "2027-03-18",
+  "day": "Thu",
+  "week": 14,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-03-19",
+  "day": "Fri",
+  "week": 14,
+  "slot": "Reserve fund",
+  "type": "Article",
+  "topic": "RERA requirements for reserve funds"
+ },
+ {
+  "date": "2027-03-20",
+  "day": "Sat",
+  "week": 14,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuing a professional services firm"
+ },
+ {
+  "date": "2027-03-21",
+  "day": "Sun",
+  "week": 14,
+  "slot": "Portfolio",
+  "type": "Article",
+  "topic": "Desktop vs full inspection valuations for portfolios"
+ },
+ {
+  "date": "2027-03-22",
+  "day": "Mon",
+  "week": 15,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-03-23",
+  "day": "Tue",
+  "week": 15,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Snagging and handover disputes"
+ },
+ {
+  "date": "2027-03-24",
+  "day": "Wed",
+  "week": 15,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Valuing a villa for the Golden Visa"
+ },
+ {
+  "date": "2027-03-25",
+  "day": "Thu",
+  "week": 15,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-03-26",
+  "day": "Fri",
+  "week": 15,
+  "slot": "Reinstatement",
+  "type": "Article",
+  "topic": "Reinstatement valuations for owners' associations"
+ },
+ {
+  "date": "2027-03-27",
+  "day": "Sat",
+  "week": 15,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Adding a family member to the title deed"
+ },
+ {
+  "date": "2027-03-28",
+  "day": "Sun",
+  "week": 15,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Mortgage valuation for apartments"
+ },
+ {
+  "date": "2027-03-29",
+  "day": "Mon",
+  "week": 16,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-03-30",
+  "day": "Tue",
+  "week": 16,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Business restructuring relief and property"
+ },
+ {
+  "date": "2027-03-31",
+  "day": "Wed",
+  "week": 16,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuing a technology or e-commerce company"
+ },
+ {
+  "date": "2027-04-01",
+  "day": "Thu",
+  "week": 16,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief + last month's sales and prices + quarterly review"
+ },
+ {
+  "date": "2027-04-02",
+  "day": "Fri",
+  "week": 16,
+  "slot": "Plant & machinery",
+  "type": "Article",
+  "topic": "Valuing equipment for insurance"
+ },
+ {
+  "date": "2027-04-03",
+  "day": "Sat",
+  "week": 16,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Valuing an apartment for the Golden Visa"
+ },
+ {
+  "date": "2027-04-04",
+  "day": "Sun",
+  "week": 16,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Mortgage default and property auctions"
+ },
+ {
+  "date": "2027-04-05",
+  "day": "Mon",
+  "week": 17,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-04-06",
+  "day": "Tue",
+  "week": 17,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Golden Visa costs beyond the property price"
+ },
+ {
+  "date": "2027-04-07",
+  "day": "Wed",
+  "week": 17,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Intangible assets: brands, customer lists and licences"
+ },
+ {
+  "date": "2027-04-08",
+  "day": "Thu",
+  "week": 17,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-04-09",
+  "day": "Fri",
+  "week": 17,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Powers of attorney for property transactions"
+ },
+ {
+  "date": "2027-04-10",
+  "day": "Sat",
+  "week": 17,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Gifting a mortgaged property"
+ },
+ {
+  "date": "2027-04-11",
+  "day": "Sun",
+  "week": 17,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Mortgages for non-residents"
+ },
+ {
+  "date": "2027-04-12",
+  "day": "Mon",
+  "week": 18,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-04-13",
+  "day": "Tue",
+  "week": 18,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Transitional rules: opening balances and property gains"
+ },
+ {
+  "date": "2027-04-14",
+  "day": "Wed",
+  "week": 18,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Common reasons property-based applications are delayed"
+ },
+ {
+  "date": "2027-04-15",
+  "day": "Thu",
+  "week": 18,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-04-16",
+  "day": "Fri",
+  "week": 18,
+  "slot": "Reserve fund",
+  "type": "Article",
+  "topic": "Reading a reserve fund study as an owner"
+ },
+ {
+  "date": "2027-04-17",
+  "day": "Sat",
+  "week": 18,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Business valuation for bank financing"
+ },
+ {
+  "date": "2027-04-18",
+  "day": "Sun",
+  "week": 18,
+  "slot": "Portfolio",
+  "type": "Article",
+  "topic": "Rental yields and capitalisation rates"
+ },
+ {
+  "date": "2027-04-19",
+  "day": "Mon",
+  "week": 19,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-04-20",
+  "day": "Tue",
+  "week": 19,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Jointly owned property law basics"
+ },
+ {
+  "date": "2027-04-21",
+  "day": "Wed",
+  "week": 19,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Title deeds, Oqood and the Golden Visa"
+ },
+ {
+  "date": "2027-04-22",
+  "day": "Thu",
+  "week": 19,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-04-23",
+  "day": "Fri",
+  "week": 19,
+  "slot": "Reinstatement",
+  "type": "Article",
+  "topic": "Reinstatement cost for villas"
+ },
+ {
+  "date": "2027-04-24",
+  "day": "Sat",
+  "week": 19,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Inheriting Dubai property as a non-resident"
+ },
+ {
+  "date": "2027-04-25",
+  "day": "Sun",
+  "week": 19,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Fixed vs variable rates and EIBOR"
+ },
+ {
+  "date": "2027-04-26",
+  "day": "Mon",
+  "week": 20,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-04-27",
+  "day": "Tue",
+  "week": 20,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Property held by free zone companies"
+ },
+ {
+  "date": "2027-04-28",
+  "day": "Wed",
+  "week": 20,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuing a company that owns property"
+ },
+ {
+  "date": "2027-04-29",
+  "day": "Thu",
+  "week": 20,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-04-30",
+  "day": "Fri",
+  "week": 20,
+  "slot": "Plant & machinery",
+  "type": "Article",
+  "topic": "Plant and machinery in M&A"
+ },
+ {
+  "date": "2027-05-01",
+  "day": "Sat",
+  "week": 20,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Inherited or gifted property and the Golden Visa"
+ },
+ {
+  "date": "2027-05-02",
+  "day": "Sun",
+  "week": 20,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Holiday home rules for short-term rentals"
+ },
+ {
+  "date": "2027-05-03",
+  "day": "Mon",
+  "week": 21,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+ },
+ {
+  "date": "2027-05-04",
+  "day": "Tue",
+  "week": 21,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Property owned through a company and the Golden Visa"
+ },
+ {
+  "date": "2027-05-05",
+  "day": "Wed",
+  "week": 21,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Normalising earnings: owner pay and one-off items"
+ },
+ {
+  "date": "2027-05-06",
+  "day": "Thu",
+  "week": 21,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-05-07",
+  "day": "Fri",
+  "week": 21,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Buying property through a company"
+ },
+ {
+  "date": "2027-05-08",
+  "day": "Sat",
+  "week": 21,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Gifting property to a spouse"
+ },
+ {
+  "date": "2027-05-09",
+  "day": "Sun",
+  "week": 21,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Mortgage fees and costs"
+ },
+ {
+  "date": "2027-05-10",
+  "day": "Mon",
+  "week": 22,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-05-11",
+  "day": "Tue",
+  "week": 22,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Depreciation vs revaluation for tax"
+ },
+ {
+  "date": "2027-05-12",
+  "day": "Wed",
+  "week": 22,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Freehold areas and Golden Visa eligibility"
+ },
+ {
+  "date": "2027-05-13",
+  "day": "Thu",
+  "week": 22,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-05-14",
+  "day": "Fri",
+  "week": 22,
+  "slot": "Reserve fund",
+  "type": "Article",
+  "topic": "When to update a reserve fund study"
+ },
+ {
+  "date": "2027-05-15",
+  "day": "Sat",
+  "week": 22,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Working capital and net debt in deal pricing"
+ },
+ {
+  "date": "2027-05-16",
+  "day": "Sun",
+  "week": 22,
+  "slot": "Portfolio",
+  "type": "Article",
+  "topic": "Portfolio valuation for refinancing"
+ },
+ {
+  "date": "2027-05-17",
+  "day": "Mon",
+  "week": 23,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-05-18",
+  "day": "Tue",
+  "week": 23,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Property in divorce"
+ },
+ {
+  "date": "2027-05-19",
+  "day": "Wed",
+  "week": 23,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Cash purchase vs mortgage for the Golden Visa"
+ },
+ {
+  "date": "2027-05-20",
+  "day": "Thu",
+  "week": 23,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-05-21",
+  "day": "Fri",
+  "week": 23,
+  "slot": "Reinstatement",
+  "type": "Article",
+  "topic": "Reinstatement cost for commercial buildings"
+ },
+ {
+  "date": "2027-05-22",
+  "day": "Sat",
+  "week": 23,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Holding companies in family estate planning"
+ },
+ {
+  "date": "2027-05-23",
+  "day": "Sun",
+  "week": 23,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Developer sale vs resale: mortgage differences"
+ },
+ {
+  "date": "2027-05-24",
+  "day": "Mon",
+  "week": 24,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-05-25",
+  "day": "Tue",
+  "week": 24,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "IFRS 16 leases and valuations"
+ },
+ {
+  "date": "2027-05-26",
+  "day": "Wed",
+  "week": 24,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuation for shareholder disputes and arbitration"
+ },
+ {
+  "date": "2027-05-27",
+  "day": "Thu",
+  "week": 24,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-05-28",
+  "day": "Fri",
+  "week": 24,
+  "slot": "Plant & machinery",
+  "type": "Article",
+  "topic": "Valuing vehicles and fleets"
+ },
+ {
+  "date": "2027-05-29",
+  "day": "Sat",
+  "week": 24,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Valuation dates and validity for applications"
+ },
+ {
+  "date": "2027-05-30",
+  "day": "Sun",
+  "week": 24,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Wills for non-Muslims and the DIFC Wills Service"
+ },
+ {
+  "date": "2027-05-31",
+  "day": "Mon",
+  "week": 25,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-06-01",
+  "day": "Tue",
+  "week": 25,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Applying for the Golden Visa while living abroad"
+ },
+ {
+  "date": "2027-06-02",
+  "day": "Wed",
+  "week": 25,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Employee share schemes and share valuation"
+ },
+ {
+  "date": "2027-06-03",
+  "day": "Thu",
+  "week": 25,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+ },
+ {
+  "date": "2027-06-04",
+  "day": "Fri",
+  "week": 25,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Usufruct and musataha rights"
+ },
+ {
+  "date": "2027-06-05",
+  "day": "Sat",
+  "week": 25,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Foundations and trusts for property succession"
+ },
+ {
+  "date": "2027-06-06",
+  "day": "Sun",
+  "week": 25,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Mortgages for commercial property"
+ },
+ {
+  "date": "2027-06-07",
+  "day": "Mon",
+  "week": 26,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-06-08",
+  "day": "Tue",
+  "week": 26,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Revaluing property, plant and equipment (IAS 16)"
+ },
+ {
+  "date": "2027-06-09",
+  "day": "Wed",
+  "week": 26,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Switching property after getting the visa"
+ },
+ {
+  "date": "2027-06-10",
+  "day": "Thu",
+  "week": 26,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-06-11",
+  "day": "Fri",
+  "week": 26,
+  "slot": "Reserve fund",
+  "type": "Article",
+  "topic": "Lifts, MEP and facades: the big-ticket items"
+ },
+ {
+  "date": "2027-06-12",
+  "day": "Sat",
+  "week": 26,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuing shares for gifting or inheritance"
+ },
+ {
+  "date": "2027-06-13",
+  "day": "Sun",
+  "week": 26,
+  "slot": "Portfolio",
+  "type": "Article",
+  "topic": "Valuing a whole building"
+ },
+ {
+  "date": "2027-06-14",
+  "day": "Mon",
+  "week": 27,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-06-15",
+  "day": "Tue",
+  "week": 27,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Leasehold vs freehold in Dubai"
+ },
+ {
+  "date": "2027-06-16",
+  "day": "Wed",
+  "week": 27,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Golden Visa vs shorter property investor visas"
+ },
+ {
+  "date": "2027-06-17",
+  "day": "Thu",
+  "week": 27,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-06-18",
+  "day": "Fri",
+  "week": 27,
+  "slot": "Reinstatement",
+  "type": "Article",
+  "topic": "Construction cost inflation and indexing"
+ },
+ {
+  "date": "2027-06-19",
+  "day": "Sat",
+  "week": 27,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Valuation for buying out co-heirs"
+ },
+ {
+  "date": "2027-06-20",
+  "day": "Sun",
+  "week": 27,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Mortgage pre-approval explained"
+ },
+ {
+  "date": "2027-06-21",
+  "day": "Mon",
+  "week": 28,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-06-22",
+  "day": "Tue",
+  "week": 28,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Valuations for audit: what auditors ask"
+ },
+ {
+  "date": "2027-06-23",
+  "day": "Wed",
+  "week": 28,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Earn-outs and deferred consideration"
+ },
+ {
+  "date": "2027-06-24",
+  "day": "Thu",
+  "week": 28,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-06-25",
+  "day": "Fri",
+  "week": 28,
+  "slot": "Plant & machinery",
+  "type": "Article",
+  "topic": "Valuing construction equipment"
+ },
+ {
+  "date": "2027-06-26",
+  "day": "Sat",
+  "week": 28,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Property bought at auction and the Golden Visa"
+ },
+ {
+  "date": "2027-06-27",
+  "day": "Sun",
+  "week": 28,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Building defects and decennial liability"
+ },
+ {
+  "date": "2027-06-28",
+  "day": "Mon",
+  "week": 29,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-06-29",
+  "day": "Tue",
+  "week": 29,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Sponsoring parents and children on a property Golden Visa"
+ },
+ {
+  "date": "2027-06-30",
+  "day": "Wed",
+  "week": 29,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Due diligence vs valuation: what each does"
+ },
+ {
+  "date": "2027-07-01",
+  "day": "Thu",
+  "week": 29,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief + last month's sales and prices + quarterly review"
+ },
+ {
+  "date": "2027-07-02",
+  "day": "Fri",
+  "week": 29,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Brokerage commissions and RERA rules"
+ },
+ {
+  "date": "2027-07-03",
+  "day": "Sat",
+  "week": 29,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Inheriting off-plan property"
+ },
+ {
+  "date": "2027-07-04",
+  "day": "Sun",
+  "week": 29,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Challenging a bank valuation"
+ },
+ {
+  "date": "2027-07-05",
+  "day": "Mon",
+  "week": 30,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-07-06",
+  "day": "Tue",
+  "week": 30,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Transfer pricing documentation and property"
+ },
+ {
+  "date": "2027-07-07",
+  "day": "Wed",
+  "week": 30,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Co-owners, divorce and the Golden Visa"
+ },
+ {
+  "date": "2027-07-08",
+  "day": "Thu",
+  "week": 30,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-07-09",
+  "day": "Fri",
+  "week": 30,
+  "slot": "Reserve fund",
+  "type": "Article",
+  "topic": "Reserve funds for villa communities"
+ },
+ {
+  "date": "2027-07-10",
+  "day": "Sat",
+  "week": 30,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuing a healthcare clinic"
+ },
+ {
+  "date": "2027-07-11",
+  "day": "Sun",
+  "week": 30,
+  "slot": "Portfolio",
+  "type": "Article",
+  "topic": "Mixed-use portfolios"
+ },
+ {
+  "date": "2027-07-12",
+  "day": "Mon",
+  "week": 31,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-07-13",
+  "day": "Tue",
+  "week": 31,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Sale and purchase agreements: key clauses"
+ },
+ {
+  "date": "2027-07-14",
+  "day": "Wed",
+  "week": 31,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Townhouses and the Golden Visa: valuation points"
+ },
+ {
+  "date": "2027-07-15",
+  "day": "Thu",
+  "week": 31,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-07-16",
+  "day": "Fri",
+  "week": 31,
+  "slot": "Reinstatement",
+  "type": "Article",
+  "topic": "How often to update a reinstatement valuation"
+ },
+ {
+  "date": "2027-07-17",
+  "day": "Sat",
+  "week": 31,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Documents needed for a gift transfer"
+ },
+ {
+  "date": "2027-07-18",
+  "day": "Sun",
+  "week": 31,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Mortgages for the self-employed"
+ },
+ {
+  "date": "2027-07-19",
+  "day": "Mon",
+  "week": 32,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-07-20",
+  "day": "Tue",
+  "week": 32,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Tax groups and intra-group property"
+ },
+ {
+  "date": "2027-07-21",
+  "day": "Wed",
+  "week": 32,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuing a contracting or construction company"
+ },
+ {
+  "date": "2027-07-22",
+  "day": "Thu",
+  "week": 32,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-07-23",
+  "day": "Fri",
+  "week": 32,
+  "slot": "Plant & machinery",
+  "type": "Article",
+  "topic": "Machinery valuation for IFRS"
+ },
+ {
+  "date": "2027-07-24",
+  "day": "Sat",
+  "week": 32,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "High-value apartments and penthouses: valuation points"
+ },
+ {
+  "date": "2027-07-25",
+  "day": "Sun",
+  "week": 32,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Form F and the memorandum of understanding"
+ },
+ {
+  "date": "2027-07-26",
+  "day": "Mon",
+  "week": 33,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-07-27",
+  "day": "Tue",
+  "week": 33,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Established communities vs new areas: valuing for the Golden Visa"
+ },
+ {
+  "date": "2027-07-28",
+  "day": "Wed",
+  "week": 33,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuing an operating hotel business"
+ },
+ {
+  "date": "2027-07-29",
+  "day": "Thu",
+  "week": 33,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-07-30",
+  "day": "Fri",
+  "week": 33,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Commercial lease disputes"
+ },
+ {
+  "date": "2027-07-31",
+  "day": "Sat",
+  "week": 33,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "The valuation date for inherited property"
+ },
+ {
+  "date": "2027-08-01",
+  "day": "Sun",
+  "week": 33,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Islamic home finance"
+ },
+ {
+  "date": "2027-08-02",
+  "day": "Mon",
+  "week": 34,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+ },
+ {
+  "date": "2027-08-03",
+  "day": "Tue",
+  "week": 34,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Developers' inventory under IAS 2"
+ },
+ {
+  "date": "2027-08-04",
+  "day": "Wed",
+  "week": 34,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Hotel apartments and serviced residences for the Golden Visa"
+ },
+ {
+  "date": "2027-08-05",
+  "day": "Thu",
+  "week": 34,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-08-06",
+  "day": "Fri",
+  "week": 34,
+  "slot": "Reserve fund",
+  "type": "Article",
+  "topic": "Underfunded reserves and what follows"
+ },
+ {
+  "date": "2027-08-07",
+  "day": "Sat",
+  "week": 34,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "In-kind contributions to company capital"
+ },
+ {
+  "date": "2027-08-08",
+  "day": "Sun",
+  "week": 34,
+  "slot": "Portfolio",
+  "type": "Article",
+  "topic": "The data a portfolio owner should keep"
+ },
+ {
+  "date": "2027-08-09",
+  "day": "Mon",
+  "week": 35,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-08-10",
+  "day": "Tue",
+  "week": 35,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Arbitration in property disputes"
+ },
+ {
+  "date": "2027-08-11",
+  "day": "Wed",
+  "week": 35,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "How DLD arrives at a property's value"
+ },
+ {
+  "date": "2027-08-12",
+  "day": "Thu",
+  "week": 35,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-08-13",
+  "day": "Fri",
+  "week": 35,
+  "slot": "Reinstatement",
+  "type": "Article",
+  "topic": "Demolition and debris removal costs"
+ },
+ {
+  "date": "2027-08-14",
+  "day": "Sat",
+  "week": 35,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Why a date-of-death valuation matters to heirs abroad"
+ },
+ {
+  "date": "2027-08-15",
+  "day": "Sun",
+  "week": 35,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Finance for land and construction"
+ },
+ {
+  "date": "2027-08-16",
+  "day": "Mon",
+  "week": 36,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-08-17",
+  "day": "Tue",
+  "week": 36,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Currency and valuation dates"
+ },
+ {
+  "date": "2027-08-18",
+  "day": "Wed",
+  "week": 36,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Share classes and preferred shares"
+ },
+ {
+  "date": "2027-08-19",
+  "day": "Thu",
+  "week": 36,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-08-20",
+  "day": "Fri",
+  "week": 36,
+  "slot": "Plant & machinery",
+  "type": "Article",
+  "topic": "Asset registers and physical verification"
+ },
+ {
+  "date": "2027-08-21",
+  "day": "Sat",
+  "week": 36,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Can a bank valuation be used for the Golden Visa?"
+ },
+ {
+  "date": "2027-08-22",
+  "day": "Sun",
+  "week": 36,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Compensation for compulsory acquisition"
+ },
+ {
+  "date": "2027-08-23",
+  "day": "Mon",
+  "week": 37,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-08-24",
+  "day": "Tue",
+  "week": 37,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Property on a developer payment plan and the Golden Visa"
+ },
+ {
+  "date": "2027-08-25",
+  "day": "Wed",
+  "week": 37,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuing a business that is loss-making or in distress"
+ },
+ {
+  "date": "2027-08-26",
+  "day": "Thu",
+  "week": 37,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-08-27",
+  "day": "Fri",
+  "week": 37,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "How service charge disputes are decided"
+ },
+ {
+  "date": "2027-08-28",
+  "day": "Sat",
+  "week": 37,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Gifting commercial property"
+ },
+ {
+  "date": "2027-08-29",
+  "day": "Sun",
+  "week": 37,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Paying off a mortgage early"
+ },
+ {
+  "date": "2027-08-30",
+  "day": "Mon",
+  "week": 38,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-08-31",
+  "day": "Tue",
+  "week": 38,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Level 3 fair value inputs explained"
+ },
+ {
+  "date": "2027-09-01",
+  "day": "Wed",
+  "week": 38,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Leasehold property and Golden Visa eligibility"
+ },
+ {
+  "date": "2027-09-02",
+  "day": "Thu",
+  "week": 38,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+ },
+ {
+  "date": "2027-09-03",
+  "day": "Fri",
+  "week": 38,
+  "slot": "Reserve fund",
+  "type": "Article",
+  "topic": "Reserve funds and property values"
+ },
+ {
+  "date": "2027-09-04",
+  "day": "Sat",
+  "week": 38,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuation in liquidation"
+ },
+ {
+  "date": "2027-09-05",
+  "day": "Sun",
+  "week": 38,
+  "slot": "Portfolio",
+  "type": "Article",
+  "topic": "Portfolio valuation before a sale"
+ },
+ {
+  "date": "2027-09-06",
+  "day": "Mon",
+  "week": 39,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-09-07",
+  "day": "Tue",
+  "week": 39,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Tenants' rights when a property is sold"
+ },
+ {
+  "date": "2027-09-08",
+  "day": "Wed",
+  "week": 39,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Tenanted property and the Golden Visa"
+ },
+ {
+  "date": "2027-09-09",
+  "day": "Thu",
+  "week": 39,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-09-10",
+  "day": "Fri",
+  "week": 39,
+  "slot": "Reinstatement",
+  "type": "Article",
+  "topic": "Professional fees in reinstatement cost"
+ },
+ {
+  "date": "2027-09-11",
+  "day": "Sat",
+  "week": 39,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Selling inherited property"
+ },
+ {
+  "date": "2027-09-12",
+  "day": "Sun",
+  "week": 39,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Mortgaging a jointly owned property"
+ },
+ {
+  "date": "2027-09-13",
+  "day": "Mon",
+  "week": 40,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-09-14",
+  "day": "Tue",
+  "week": 40,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Market value, fair value and value in use"
+ },
+ {
+  "date": "2027-09-15",
+  "day": "Wed",
+  "week": 40,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Business restructuring and valuation under corporate tax"
+ },
+ {
+  "date": "2027-09-16",
+  "day": "Thu",
+  "week": 40,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-09-17",
+  "day": "Fri",
+  "week": 40,
+  "slot": "Plant & machinery",
+  "type": "Article",
+  "topic": "Valuing medical equipment"
+ },
+ {
+  "date": "2027-09-18",
+  "day": "Sat",
+  "week": 40,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Annual checklist for Golden Visa property owners"
+ },
+ {
+  "date": "2027-09-19",
+  "day": "Sun",
+  "week": 40,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Subletting rules in Dubai"
+ },
+ {
+  "date": "2027-09-20",
+  "day": "Mon",
+  "week": 41,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-09-21",
+  "day": "Tue",
+  "week": 41,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Golden Visa property myths and facts"
+ },
+ {
+  "date": "2027-09-22",
+  "day": "Wed",
+  "week": 41,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Goodwill impairment testing (IAS 36)"
+ },
+ {
+  "date": "2027-09-23",
+  "day": "Thu",
+  "week": 41,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-09-24",
+  "day": "Fri",
+  "week": 41,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Inheritance disputes among heirs"
+ },
+ {
+  "date": "2027-09-25",
+  "day": "Sat",
+  "week": 41,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Inherited property: keep, rent or sell?"
+ },
+ {
+  "date": "2027-09-26",
+  "day": "Sun",
+  "week": 41,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Mortgages and the Golden Visa"
+ },
+ {
+  "date": "2027-09-27",
+  "day": "Mon",
+  "week": 42,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-09-28",
+  "day": "Tue",
+  "week": 42,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Contributing property to company capital"
+ },
+ {
+  "date": "2027-09-29",
+  "day": "Wed",
+  "week": 42,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Renewing when property values have fallen"
+ },
+ {
+  "date": "2027-09-30",
+  "day": "Thu",
+  "week": 42,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-10-01",
+  "day": "Fri",
+  "week": 42,
+  "slot": "Reserve fund",
+  "type": "Article",
+  "topic": "Owners' association budgets"
+ },
+ {
+  "date": "2027-10-02",
+  "day": "Sat",
+  "week": 42,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Fairness opinions vs valuations"
+ },
+ {
+  "date": "2027-10-03",
+  "day": "Sun",
+  "week": 42,
+  "slot": "Portfolio",
+  "type": "Article",
+  "topic": "Measuring portfolio returns"
+ },
+ {
+  "date": "2027-10-04",
+  "day": "Mon",
+  "week": 43,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief + last month's sales and prices + quarterly review"
+ },
+ {
+  "date": "2027-10-05",
+  "day": "Tue",
+  "week": 43,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Avoiding property fraud: checks before you buy"
+ },
+ {
+  "date": "2027-10-06",
+  "day": "Wed",
+  "week": 43,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Golden Visa application step by step"
+ },
+ {
+  "date": "2027-10-07",
+  "day": "Thu",
+  "week": 43,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-10-08",
+  "day": "Fri",
+  "week": 43,
+  "slot": "Reinstatement",
+  "type": "Article",
+  "topic": "Reinstatement cost for high-rise towers"
+ },
+ {
+  "date": "2027-10-09",
+  "day": "Sat",
+  "week": 43,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Gifting shares in a property-owning company"
+ },
+ {
+  "date": "2027-10-10",
+  "day": "Sun",
+  "week": 43,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "How interest rates affect property values"
+ },
+ {
+  "date": "2027-10-11",
+  "day": "Mon",
+  "week": 44,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-10-12",
+  "day": "Tue",
+  "week": 44,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Year-end valuation timeline"
+ },
+ {
+  "date": "2027-10-13",
+  "day": "Wed",
+  "week": 44,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Value drivers: preparing a business for sale"
+ },
+ {
+  "date": "2027-10-14",
+  "day": "Thu",
+  "week": 44,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-10-15",
+  "day": "Fri",
+  "week": 44,
+  "slot": "Plant & machinery",
+  "type": "Article",
+  "topic": "Valuing commercial kitchen equipment"
+ },
+ {
+  "date": "2027-10-16",
+  "day": "Sat",
+  "week": 44,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Free zone company owners holding property"
+ },
+ {
+  "date": "2027-10-17",
+  "day": "Sun",
+  "week": 44,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Valuers as expert witnesses"
+ },
+ {
+  "date": "2027-10-18",
+  "day": "Mon",
+  "week": 45,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-10-19",
+  "day": "Tue",
+  "week": 45,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Proof of mortgage repayment for the Golden Visa"
+ },
+ {
+  "date": "2027-10-20",
+  "day": "Wed",
+  "week": 45,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuing a franchise business"
+ },
+ {
+  "date": "2027-10-21",
+  "day": "Thu",
+  "week": 45,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-10-22",
+  "day": "Fri",
+  "week": 45,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Property damage and insurance claim disputes"
+ },
+ {
+  "date": "2027-10-23",
+  "day": "Sat",
+  "week": 45,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Succession planning for property portfolios"
+ },
+ {
+  "date": "2027-10-24",
+  "day": "Sun",
+  "week": 45,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Remortgaging a rented property"
+ },
+ {
+  "date": "2027-10-25",
+  "day": "Mon",
+  "week": 46,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-10-26",
+  "day": "Tue",
+  "week": 46,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "VAT on commercial property and value"
+ },
+ {
+  "date": "2027-10-27",
+  "day": "Wed",
+  "week": 46,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Golden Visa for first-time buyers in Dubai"
+ },
+ {
+  "date": "2027-10-28",
+  "day": "Thu",
+  "week": 46,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-10-29",
+  "day": "Fri",
+  "week": 46,
+  "slot": "Reserve fund",
+  "type": "Article",
+  "topic": "Reserve funds for older buildings"
+ },
+ {
+  "date": "2027-10-30",
+  "day": "Sat",
+  "week": 46,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuing a holding company"
+ },
+ {
+  "date": "2027-10-31",
+  "day": "Sun",
+  "week": 46,
+  "slot": "Portfolio",
+  "type": "Article",
+  "topic": "Portfolios across several emirates"
+ },
+ {
+  "date": "2027-11-01",
+  "day": "Mon",
+  "week": 47,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+ },
+ {
+  "date": "2027-11-02",
+  "day": "Tue",
+  "week": 47,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Mortgage release and clearing the title"
+ },
+ {
+  "date": "2027-11-03",
+  "day": "Wed",
+  "week": 47,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Property in other emirates and the Golden Visa"
+ },
+ {
+  "date": "2027-11-04",
+  "day": "Thu",
+  "week": 47,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-11-05",
+  "day": "Fri",
+  "week": 47,
+  "slot": "Reinstatement",
+  "type": "Article",
+  "topic": "Insurance claims after fire or flood"
+ },
+ {
+  "date": "2027-11-06",
+  "day": "Sat",
+  "week": 47,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Gifting land and plots"
+ },
+ {
+  "date": "2027-11-07",
+  "day": "Sun",
+  "week": 47,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Debt burden ratio rules"
+ },
+ {
+  "date": "2027-11-08",
+  "day": "Mon",
+  "week": 48,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-11-09",
+  "day": "Tue",
+  "week": 48,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Deferred tax on revaluations"
+ },
+ {
+  "date": "2027-11-10",
+  "day": "Wed",
+  "week": 48,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuation dates and later events"
+ },
+ {
+  "date": "2027-11-11",
+  "day": "Thu",
+  "week": 48,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-11-12",
+  "day": "Fri",
+  "week": 48,
+  "slot": "Plant & machinery",
+  "type": "Article",
+  "topic": "Machinery in liquidation"
+ },
+ {
+  "date": "2027-11-13",
+  "day": "Sat",
+  "week": 48,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Golden Visa and outstanding service charges"
+ },
+ {
+  "date": "2027-11-14",
+  "day": "Sun",
+  "week": 48,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Off-plan resale and assignment rules"
+ },
+ {
+  "date": "2027-11-15",
+  "day": "Mon",
+  "week": 49,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-11-16",
+  "day": "Tue",
+  "week": 49,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Property held through foundations or trusts"
+ },
+ {
+  "date": "2027-11-17",
+  "day": "Wed",
+  "week": 49,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Business valuation report checklist"
+ },
+ {
+  "date": "2027-11-18",
+  "day": "Thu",
+  "week": 49,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-11-19",
+  "day": "Fri",
+  "week": 49,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Where foreigners can own property in Dubai"
+ },
+ {
+  "date": "2027-11-20",
+  "day": "Sat",
+  "week": 49,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Minors inheriting property and guardianship"
+ },
+ {
+  "date": "2027-11-21",
+  "day": "Sun",
+  "week": 49,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Mortgaging a gifted or inherited property"
+ },
+ {
+  "date": "2027-11-22",
+  "day": "Mon",
+  "week": 50,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-11-23",
+  "day": "Tue",
+  "week": 50,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Real estate funds and NAV reporting"
+ },
+ {
+  "date": "2027-11-24",
+  "day": "Wed",
+  "week": 50,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Golden Visa for couples buying together"
+ },
+ {
+  "date": "2027-11-25",
+  "day": "Thu",
+  "week": 50,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-11-26",
+  "day": "Fri",
+  "week": 50,
+  "slot": "Reserve fund",
+  "type": "Article",
+  "topic": "Planning major works in a building"
+ },
+ {
+  "date": "2027-11-27",
+  "day": "Sat",
+  "week": 50,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Choosing a business valuer in Dubai"
+ },
+ {
+  "date": "2027-11-28",
+  "day": "Sun",
+  "week": 50,
+  "slot": "Portfolio",
+  "type": "Article",
+  "topic": "Portfolio valuations for lenders and insurers"
+ },
+ {
+  "date": "2027-11-29",
+  "day": "Mon",
+  "week": 51,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-11-30",
+  "day": "Tue",
+  "week": 51,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Landlords' maintenance obligations"
+ },
+ {
+  "date": "2027-12-01",
+  "day": "Wed",
+  "week": 51,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Golden Visa when a property is under construction delay"
+ },
+ {
+  "date": "2027-12-02",
+  "day": "Thu",
+  "week": 51,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+ },
+ {
+  "date": "2027-12-03",
+  "day": "Fri",
+  "week": 51,
+  "slot": "Reinstatement",
+  "type": "Article",
+  "topic": "Reinstatement cost for warehouses and industrial units"
+ },
+ {
+  "date": "2027-12-04",
+  "day": "Sat",
+  "week": 51,
+  "slot": "Gifting & inheritance",
+  "type": "Article",
+  "topic": "Common mistakes in family property transfers"
+ },
+ {
+  "date": "2027-12-05",
+  "day": "Sun",
+  "week": 51,
+  "slot": "Mortgage",
+  "type": "Article",
+  "topic": "Mortgage checklist for first-time buyers"
+ },
+ {
+  "date": "2027-12-06",
+  "day": "Mon",
+  "week": 52,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-12-07",
+  "day": "Tue",
+  "week": 52,
+  "slot": "Corporate tax / IFRS",
+  "type": "Article",
+  "topic": "Small business relief and property owners"
+ },
+ {
+  "date": "2027-12-08",
+  "day": "Wed",
+  "week": 52,
+  "slot": "Business valuation",
+  "type": "Article",
+  "topic": "Valuing a property brokerage or management company"
+ },
+ {
+  "date": "2027-12-09",
+  "day": "Thu",
+  "week": 52,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ },
+ {
+  "date": "2027-12-10",
+  "day": "Fri",
+  "week": 52,
+  "slot": "Plant & machinery",
+  "type": "Article",
+  "topic": "Machinery and corporate tax"
+ },
+ {
+  "date": "2027-12-11",
+  "day": "Sat",
+  "week": 52,
+  "slot": "Golden Visa",
+  "type": "Article",
+  "topic": "Golden Visa property rules: what changed this year"
+ },
+ {
+  "date": "2027-12-12",
+  "day": "Sun",
+  "week": 52,
+  "slot": "Legal insights",
+  "type": "Article",
+  "topic": "Rental security deposits"
+ },
+ {
+  "date": "2027-12-13",
+  "day": "Mon",
+  "week": 53,
+  "slot": "News",
+  "type": "News",
+  "topic": "Weekly Dubai property market brief"
+ }
+]

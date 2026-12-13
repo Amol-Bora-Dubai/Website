@@ -1,0 +1,366 @@
+date,day,week,slot,type,topic
+2026-12-14,Mon,1,News,News,Weekly Dubai property market brief
+2026-12-15,Tue,1,Golden Visa,Article,Golden Visa property route and the AED 2m threshold
+2026-12-16,Wed,1,Business valuation,Article,Valuing shares for a shareholder exit
+2026-12-17,Thu,1,News,News,Weekly Dubai property market brief
+2026-12-18,Fri,1,Legal insights,Article,Owners' associations and service charges
+2026-12-19,Sat,1,Gifting & inheritance,Article,Gifting property to family: DLD process and fees
+2026-12-20,Sun,1,Mortgage,Article,When the bank valuation is lower than the price
+2026-12-21,Mon,2,News,News,Weekly Dubai property market brief
+2026-12-22,Tue,2,Corporate tax / IFRS,Article,Corporate tax and property: when market value is needed
+2026-12-23,Wed,2,Golden Visa,Article,Off-plan and mortgaged property for the Golden Visa
+2026-12-24,Thu,2,News,News,Weekly Dubai property market brief
+2026-12-25,Fri,2,Reserve fund,Article,Reserve fund studies and service charges
+2026-12-26,Sat,2,Business valuation,Article,Goodwill and purchase price allocation
+2026-12-27,Sun,2,Portfolio,Article,Portfolio revaluations for landlords
+2026-12-28,Mon,3,News,News,Weekly Dubai property market brief
+2026-12-29,Tue,3,Legal insights,Article,Off-plan cancellations and escrow
+2026-12-30,Wed,3,Golden Visa,Article,Getting the DLD valuation certificate
+2026-12-31,Thu,3,News,News,Weekly brief + 2026 year in review
+2027-01-01,Fri,3,Reinstatement,Article,Reinstatement cost and building insurance
+2027-01-02,Sat,3,Gifting & inheritance,Article,"Inheritance, probate and wills for Dubai property"
+2027-01-03,Sun,3,Mortgage,Article,Loan-to-value rules and refinancing
+2027-01-04,Mon,4,News,News,Weekly Dubai property market brief + last month's sales and prices + quarterly review
+2027-01-05,Tue,4,Corporate tax / IFRS,Article,Fair value under IFRS 13 / IAS 40
+2027-01-06,Wed,4,Business valuation,Article,Free zone companies and M&A
+2027-01-07,Thu,4,News,News,Weekly Dubai property market brief
+2027-01-08,Fri,4,Plant & machinery,Article,Valuing machinery for bank loans
+2027-01-09,Sat,4,Golden Visa,Article,Renewal and family sponsorship
+2027-01-10,Sun,4,Legal insights,Article,Rental disputes and the Rental Dispute Centre
+2027-01-11,Mon,5,News,News,Weekly Dubai property market brief
+2027-01-12,Tue,5,Golden Visa,Article,Jointly owned property for the Golden Visa
+2027-01-13,Wed,5,Business valuation,Article,Startups and buy/sell agreements
+2027-01-14,Thu,5,News,News,Weekly Dubai property market brief
+2027-01-15,Fri,5,Legal insights,Article,Court-appointed expert valuations
+2027-01-16,Sat,5,Gifting & inheritance,Article,Transfers between relatives
+2027-01-17,Sun,5,Mortgage,Article,Equity release
+2027-01-18,Mon,6,News,News,Weekly Dubai property market brief
+2027-01-19,Tue,6,Corporate tax / IFRS,Article,Related-party property transfers
+2027-01-20,Wed,6,Golden Visa,Article,Combining several properties to reach the threshold
+2027-01-21,Thu,6,News,News,Weekly Dubai property market brief
+2027-01-22,Fri,6,Reserve fund,Article,What a reserve fund study covers
+2027-01-23,Sat,6,Business valuation,Article,Discounted cash flow explained for SME owners
+2027-01-24,Sun,6,Portfolio,Article,Valuations for family offices and funds
+2027-01-25,Mon,7,News,News,Weekly Dubai property market brief
+2027-01-26,Tue,7,Legal insights,Article,Rent increases and the rental index
+2027-01-27,Wed,7,Golden Visa,Article,Purchase price vs valuation: which figure counts
+2027-01-28,Thu,7,News,News,Weekly Dubai property market brief
+2027-01-29,Fri,7,Reinstatement,Article,Reinstatement cost vs market value
+2027-01-30,Sat,7,Gifting & inheritance,Article,Gifting to children vs selling to them
+2027-01-31,Sun,7,Mortgage,Article,How bank valuations work in Dubai
+2027-02-01,Mon,8,News,News,Weekly Dubai property market brief + last month's sales and prices
+2027-02-02,Tue,8,Corporate tax / IFRS,Article,Investment property: cost model vs fair value model
+2027-02-03,Wed,8,Business valuation,Article,Valuation multiples in the UAE: uses and limits
+2027-02-04,Thu,8,News,News,Weekly Dubai property market brief
+2027-02-05,Fri,8,Plant & machinery,Article,Forced sale value vs market value for machinery
+2027-02-06,Sat,8,Golden Visa,Article,Golden Visa documents checklist for property investors
+2027-02-07,Sun,8,Legal insights,Article,Ejari registration explained
+2027-02-08,Mon,9,News,News,Weekly Dubai property market brief
+2027-02-09,Tue,9,Golden Visa,Article,Selling or remortgaging after you get the visa
+2027-02-10,Wed,9,Business valuation,Article,Minority discounts and control premiums
+2027-02-11,Thu,9,News,News,Weekly Dubai property market brief
+2027-02-12,Fri,9,Legal insights,Article,Eviction notices and the 12-month rule
+2027-02-13,Sat,9,Gifting & inheritance,Article,Registering a will that covers Dubai property
+2027-02-14,Sun,9,Mortgage,Article,Mortgages for off-plan property
+2027-02-15,Mon,10,News,News,Weekly Dubai property market brief
+2027-02-16,Tue,10,Corporate tax / IFRS,Article,Impairment of property under IAS 36
+2027-02-17,Wed,10,Golden Visa,Article,When a valuation comes in below the threshold
+2027-02-18,Thu,10,News,News,Weekly Dubai property market brief
+2027-02-19,Fri,10,Reserve fund,Article,Component lives and replacement costs
+2027-02-20,Sat,10,Business valuation,Article,Valuing a family business for succession
+2027-02-21,Sun,10,Portfolio,Article,How often to revalue a property portfolio
+2027-02-22,Mon,11,News,News,Weekly Dubai property market brief
+2027-02-23,Tue,11,Legal insights,Article,"Title deeds, Oqood and property registration"
+2027-02-24,Wed,11,Golden Visa,Article,Golden Visa for retirees through property
+2027-02-25,Thu,11,News,News,Weekly Dubai property market brief
+2027-02-26,Fri,11,Reinstatement,Article,Underinsurance and the average clause
+2027-02-27,Sat,11,Gifting & inheritance,Article,What happens to Dubai property without a will
+2027-02-28,Sun,11,Mortgage,Article,Buy-out mortgages: switching banks
+2027-03-01,Mon,12,News,News,Weekly Dubai property market brief + last month's sales and prices
+2027-03-02,Tue,12,Corporate tax / IFRS,Article,Corporate tax on rental income: individuals vs companies
+2027-03-03,Wed,12,Business valuation,Article,Valuing a restaurant or F&B business
+2027-03-04,Thu,12,News,News,Weekly Dubai property market brief
+2027-03-05,Fri,12,Plant & machinery,Article,Valuing a factory
+2027-03-06,Sat,12,Golden Visa,Article,Do land and plots qualify for the Golden Visa?
+2027-03-07,Sun,12,Legal insights,Article,Joint ownership and partition disputes
+2027-03-08,Mon,13,News,News,Weekly Dubai property market brief
+2027-03-09,Tue,13,Golden Visa,Article,Commercial property and the Golden Visa
+2027-03-10,Wed,13,Business valuation,Article,Valuing a trading company
+2027-03-11,Thu,13,News,News,Weekly Dubai property market brief
+2027-03-12,Fri,13,Legal insights,Article,Developer delays and buyers' rights
+2027-03-13,Sat,13,Gifting & inheritance,Article,Valuation for inheritance and estate distribution
+2027-03-14,Sun,13,Mortgage,Article,Mortgage valuation for villas
+2027-03-15,Mon,14,News,News,Weekly Dubai property market brief
+2027-03-16,Tue,14,Corporate tax / IFRS,Article,Qualifying group relief and property transfers
+2027-03-17,Wed,14,Golden Visa,Article,Ready vs off-plan property: timelines to apply
+2027-03-18,Thu,14,News,News,Weekly Dubai property market brief
+2027-03-19,Fri,14,Reserve fund,Article,RERA requirements for reserve funds
+2027-03-20,Sat,14,Business valuation,Article,Valuing a professional services firm
+2027-03-21,Sun,14,Portfolio,Article,Desktop vs full inspection valuations for portfolios
+2027-03-22,Mon,15,News,News,Weekly Dubai property market brief
+2027-03-23,Tue,15,Legal insights,Article,Snagging and handover disputes
+2027-03-24,Wed,15,Golden Visa,Article,Valuing a villa for the Golden Visa
+2027-03-25,Thu,15,News,News,Weekly Dubai property market brief
+2027-03-26,Fri,15,Reinstatement,Article,Reinstatement valuations for owners' associations
+2027-03-27,Sat,15,Gifting & inheritance,Article,Adding a family member to the title deed
+2027-03-28,Sun,15,Mortgage,Article,Mortgage valuation for apartments
+2027-03-29,Mon,16,News,News,Weekly Dubai property market brief
+2027-03-30,Tue,16,Corporate tax / IFRS,Article,Business restructuring relief and property
+2027-03-31,Wed,16,Business valuation,Article,Valuing a technology or e-commerce company
+2027-04-01,Thu,16,News,News,Weekly Dubai property market brief + last month's sales and prices + quarterly review
+2027-04-02,Fri,16,Plant & machinery,Article,Valuing equipment for insurance
+2027-04-03,Sat,16,Golden Visa,Article,Valuing an apartment for the Golden Visa
+2027-04-04,Sun,16,Legal insights,Article,Mortgage default and property auctions
+2027-04-05,Mon,17,News,News,Weekly Dubai property market brief
+2027-04-06,Tue,17,Golden Visa,Article,Golden Visa costs beyond the property price
+2027-04-07,Wed,17,Business valuation,Article,"Intangible assets: brands, customer lists and licences"
+2027-04-08,Thu,17,News,News,Weekly Dubai property market brief
+2027-04-09,Fri,17,Legal insights,Article,Powers of attorney for property transactions
+2027-04-10,Sat,17,Gifting & inheritance,Article,Gifting a mortgaged property
+2027-04-11,Sun,17,Mortgage,Article,Mortgages for non-residents
+2027-04-12,Mon,18,News,News,Weekly Dubai property market brief
+2027-04-13,Tue,18,Corporate tax / IFRS,Article,Transitional rules: opening balances and property gains
+2027-04-14,Wed,18,Golden Visa,Article,Common reasons property-based applications are delayed
+2027-04-15,Thu,18,News,News,Weekly Dubai property market brief
+2027-04-16,Fri,18,Reserve fund,Article,Reading a reserve fund study as an owner
+2027-04-17,Sat,18,Business valuation,Article,Business valuation for bank financing
+2027-04-18,Sun,18,Portfolio,Article,Rental yields and capitalisation rates
+2027-04-19,Mon,19,News,News,Weekly Dubai property market brief
+2027-04-20,Tue,19,Legal insights,Article,Jointly owned property law basics
+2027-04-21,Wed,19,Golden Visa,Article,"Title deeds, Oqood and the Golden Visa"
+2027-04-22,Thu,19,News,News,Weekly Dubai property market brief
+2027-04-23,Fri,19,Reinstatement,Article,Reinstatement cost for villas
+2027-04-24,Sat,19,Gifting & inheritance,Article,Inheriting Dubai property as a non-resident
+2027-04-25,Sun,19,Mortgage,Article,Fixed vs variable rates and EIBOR
+2027-04-26,Mon,20,News,News,Weekly Dubai property market brief
+2027-04-27,Tue,20,Corporate tax / IFRS,Article,Property held by free zone companies
+2027-04-28,Wed,20,Business valuation,Article,Valuing a company that owns property
+2027-04-29,Thu,20,News,News,Weekly Dubai property market brief
+2027-04-30,Fri,20,Plant & machinery,Article,Plant and machinery in M&A
+2027-05-01,Sat,20,Golden Visa,Article,Inherited or gifted property and the Golden Visa
+2027-05-02,Sun,20,Legal insights,Article,Holiday home rules for short-term rentals
+2027-05-03,Mon,21,News,News,Weekly Dubai property market brief + last month's sales and prices
+2027-05-04,Tue,21,Golden Visa,Article,Property owned through a company and the Golden Visa
+2027-05-05,Wed,21,Business valuation,Article,Normalising earnings: owner pay and one-off items
+2027-05-06,Thu,21,News,News,Weekly Dubai property market brief
+2027-05-07,Fri,21,Legal insights,Article,Buying property through a company
+2027-05-08,Sat,21,Gifting & inheritance,Article,Gifting property to a spouse
+2027-05-09,Sun,21,Mortgage,Article,Mortgage fees and costs
+2027-05-10,Mon,22,News,News,Weekly Dubai property market brief
+2027-05-11,Tue,22,Corporate tax / IFRS,Article,Depreciation vs revaluation for tax
+2027-05-12,Wed,22,Golden Visa,Article,Freehold areas and Golden Visa eligibility
+2027-05-13,Thu,22,News,News,Weekly Dubai property market brief
+2027-05-14,Fri,22,Reserve fund,Article,When to update a reserve fund study
+2027-05-15,Sat,22,Business valuation,Article,Working capital and net debt in deal pricing
+2027-05-16,Sun,22,Portfolio,Article,Portfolio valuation for refinancing
+2027-05-17,Mon,23,News,News,Weekly Dubai property market brief
+2027-05-18,Tue,23,Legal insights,Article,Property in divorce
+2027-05-19,Wed,23,Golden Visa,Article,Cash purchase vs mortgage for the Golden Visa
+2027-05-20,Thu,23,News,News,Weekly Dubai property market brief
+2027-05-21,Fri,23,Reinstatement,Article,Reinstatement cost for commercial buildings
+2027-05-22,Sat,23,Gifting & inheritance,Article,Holding companies in family estate planning
+2027-05-23,Sun,23,Mortgage,Article,Developer sale vs resale: mortgage differences
+2027-05-24,Mon,24,News,News,Weekly Dubai property market brief
+2027-05-25,Tue,24,Corporate tax / IFRS,Article,IFRS 16 leases and valuations
+2027-05-26,Wed,24,Business valuation,Article,Valuation for shareholder disputes and arbitration
+2027-05-27,Thu,24,News,News,Weekly Dubai property market brief
+2027-05-28,Fri,24,Plant & machinery,Article,Valuing vehicles and fleets
+2027-05-29,Sat,24,Golden Visa,Article,Valuation dates and validity for applications
+2027-05-30,Sun,24,Legal insights,Article,Wills for non-Muslims and the DIFC Wills Service
+2027-05-31,Mon,25,News,News,Weekly Dubai property market brief
+2027-06-01,Tue,25,Golden Visa,Article,Applying for the Golden Visa while living abroad
+2027-06-02,Wed,25,Business valuation,Article,Employee share schemes and share valuation
+2027-06-03,Thu,25,News,News,Weekly Dubai property market brief + last month's sales and prices
+2027-06-04,Fri,25,Legal insights,Article,Usufruct and musataha rights
+2027-06-05,Sat,25,Gifting & inheritance,Article,Foundations and trusts for property succession
+2027-06-06,Sun,25,Mortgage,Article,Mortgages for commercial property
+2027-06-07,Mon,26,News,News,Weekly Dubai property market brief
+2027-06-08,Tue,26,Corporate tax / IFRS,Article,"Revaluing property, plant and equipment (IAS 16)"
+2027-06-09,Wed,26,Golden Visa,Article,Switching property after getting the visa
+2027-06-10,Thu,26,News,News,Weekly Dubai property market brief
+2027-06-11,Fri,26,Reserve fund,Article,"Lifts, MEP and facades: the big-ticket items"
+2027-06-12,Sat,26,Business valuation,Article,Valuing shares for gifting or inheritance
+2027-06-13,Sun,26,Portfolio,Article,Valuing a whole building
+2027-06-14,Mon,27,News,News,Weekly Dubai property market brief
+2027-06-15,Tue,27,Legal insights,Article,Leasehold vs freehold in Dubai
+2027-06-16,Wed,27,Golden Visa,Article,Golden Visa vs shorter property investor visas
+2027-06-17,Thu,27,News,News,Weekly Dubai property market brief
+2027-06-18,Fri,27,Reinstatement,Article,Construction cost inflation and indexing
+2027-06-19,Sat,27,Gifting & inheritance,Article,Valuation for buying out co-heirs
+2027-06-20,Sun,27,Mortgage,Article,Mortgage pre-approval explained
+2027-06-21,Mon,28,News,News,Weekly Dubai property market brief
+2027-06-22,Tue,28,Corporate tax / IFRS,Article,Valuations for audit: what auditors ask
+2027-06-23,Wed,28,Business valuation,Article,Earn-outs and deferred consideration
+2027-06-24,Thu,28,News,News,Weekly Dubai property market brief
+2027-06-25,Fri,28,Plant & machinery,Article,Valuing construction equipment
+2027-06-26,Sat,28,Golden Visa,Article,Property bought at auction and the Golden Visa
+2027-06-27,Sun,28,Legal insights,Article,Building defects and decennial liability
+2027-06-28,Mon,29,News,News,Weekly Dubai property market brief
+2027-06-29,Tue,29,Golden Visa,Article,Sponsoring parents and children on a property Golden Visa
+2027-06-30,Wed,29,Business valuation,Article,Due diligence vs valuation: what each does
+2027-07-01,Thu,29,News,News,Weekly Dubai property market brief + last month's sales and prices + quarterly review
+2027-07-02,Fri,29,Legal insights,Article,Brokerage commissions and RERA rules
+2027-07-03,Sat,29,Gifting & inheritance,Article,Inheriting off-plan property
+2027-07-04,Sun,29,Mortgage,Article,Challenging a bank valuation
+2027-07-05,Mon,30,News,News,Weekly Dubai property market brief
+2027-07-06,Tue,30,Corporate tax / IFRS,Article,Transfer pricing documentation and property
+2027-07-07,Wed,30,Golden Visa,Article,"Co-owners, divorce and the Golden Visa"
+2027-07-08,Thu,30,News,News,Weekly Dubai property market brief
+2027-07-09,Fri,30,Reserve fund,Article,Reserve funds for villa communities
+2027-07-10,Sat,30,Business valuation,Article,Valuing a healthcare clinic
+2027-07-11,Sun,30,Portfolio,Article,Mixed-use portfolios
+2027-07-12,Mon,31,News,News,Weekly Dubai property market brief
+2027-07-13,Tue,31,Legal insights,Article,Sale and purchase agreements: key clauses
+2027-07-14,Wed,31,Golden Visa,Article,Townhouses and the Golden Visa: valuation points
+2027-07-15,Thu,31,News,News,Weekly Dubai property market brief
+2027-07-16,Fri,31,Reinstatement,Article,How often to update a reinstatement valuation
+2027-07-17,Sat,31,Gifting & inheritance,Article,Documents needed for a gift transfer
+2027-07-18,Sun,31,Mortgage,Article,Mortgages for the self-employed
+2027-07-19,Mon,32,News,News,Weekly Dubai property market brief
+2027-07-20,Tue,32,Corporate tax / IFRS,Article,Tax groups and intra-group property
+2027-07-21,Wed,32,Business valuation,Article,Valuing a contracting or construction company
+2027-07-22,Thu,32,News,News,Weekly Dubai property market brief
+2027-07-23,Fri,32,Plant & machinery,Article,Machinery valuation for IFRS
+2027-07-24,Sat,32,Golden Visa,Article,High-value apartments and penthouses: valuation points
+2027-07-25,Sun,32,Legal insights,Article,Form F and the memorandum of understanding
+2027-07-26,Mon,33,News,News,Weekly Dubai property market brief
+2027-07-27,Tue,33,Golden Visa,Article,Established communities vs new areas: valuing for the Golden Visa
+2027-07-28,Wed,33,Business valuation,Article,Valuing an operating hotel business
+2027-07-29,Thu,33,News,News,Weekly Dubai property market brief
+2027-07-30,Fri,33,Legal insights,Article,Commercial lease disputes
+2027-07-31,Sat,33,Gifting & inheritance,Article,The valuation date for inherited property
+2027-08-01,Sun,33,Mortgage,Article,Islamic home finance
+2027-08-02,Mon,34,News,News,Weekly Dubai property market brief + last month's sales and prices
+2027-08-03,Tue,34,Corporate tax / IFRS,Article,Developers' inventory under IAS 2
+2027-08-04,Wed,34,Golden Visa,Article,Hotel apartments and serviced residences for the Golden Visa
+2027-08-05,Thu,34,News,News,Weekly Dubai property market brief
+2027-08-06,Fri,34,Reserve fund,Article,Underfunded reserves and what follows
+2027-08-07,Sat,34,Business valuation,Article,In-kind contributions to company capital
+2027-08-08,Sun,34,Portfolio,Article,The data a portfolio owner should keep
+2027-08-09,Mon,35,News,News,Weekly Dubai property market brief
+2027-08-10,Tue,35,Legal insights,Article,Arbitration in property disputes
+2027-08-11,Wed,35,Golden Visa,Article,How DLD arrives at a property's value
+2027-08-12,Thu,35,News,News,Weekly Dubai property market brief
+2027-08-13,Fri,35,Reinstatement,Article,Demolition and debris removal costs
+2027-08-14,Sat,35,Gifting & inheritance,Article,Why a date-of-death valuation matters to heirs abroad
+2027-08-15,Sun,35,Mortgage,Article,Finance for land and construction
+2027-08-16,Mon,36,News,News,Weekly Dubai property market brief
+2027-08-17,Tue,36,Corporate tax / IFRS,Article,Currency and valuation dates
+2027-08-18,Wed,36,Business valuation,Article,Share classes and preferred shares
+2027-08-19,Thu,36,News,News,Weekly Dubai property market brief
+2027-08-20,Fri,36,Plant & machinery,Article,Asset registers and physical verification
+2027-08-21,Sat,36,Golden Visa,Article,Can a bank valuation be used for the Golden Visa?
+2027-08-22,Sun,36,Legal insights,Article,Compensation for compulsory acquisition
+2027-08-23,Mon,37,News,News,Weekly Dubai property market brief
+2027-08-24,Tue,37,Golden Visa,Article,Property on a developer payment plan and the Golden Visa
+2027-08-25,Wed,37,Business valuation,Article,Valuing a business that is loss-making or in distress
+2027-08-26,Thu,37,News,News,Weekly Dubai property market brief
+2027-08-27,Fri,37,Legal insights,Article,How service charge disputes are decided
+2027-08-28,Sat,37,Gifting & inheritance,Article,Gifting commercial property
+2027-08-29,Sun,37,Mortgage,Article,Paying off a mortgage early
+2027-08-30,Mon,38,News,News,Weekly Dubai property market brief
+2027-08-31,Tue,38,Corporate tax / IFRS,Article,Level 3 fair value inputs explained
+2027-09-01,Wed,38,Golden Visa,Article,Leasehold property and Golden Visa eligibility
+2027-09-02,Thu,38,News,News,Weekly Dubai property market brief + last month's sales and prices
+2027-09-03,Fri,38,Reserve fund,Article,Reserve funds and property values
+2027-09-04,Sat,38,Business valuation,Article,Valuation in liquidation
+2027-09-05,Sun,38,Portfolio,Article,Portfolio valuation before a sale
+2027-09-06,Mon,39,News,News,Weekly Dubai property market brief
+2027-09-07,Tue,39,Legal insights,Article,Tenants' rights when a property is sold
+2027-09-08,Wed,39,Golden Visa,Article,Tenanted property and the Golden Visa
+2027-09-09,Thu,39,News,News,Weekly Dubai property market brief
+2027-09-10,Fri,39,Reinstatement,Article,Professional fees in reinstatement cost
+2027-09-11,Sat,39,Gifting & inheritance,Article,Selling inherited property
+2027-09-12,Sun,39,Mortgage,Article,Mortgaging a jointly owned property
+2027-09-13,Mon,40,News,News,Weekly Dubai property market brief
+2027-09-14,Tue,40,Corporate tax / IFRS,Article,"Market value, fair value and value in use"
+2027-09-15,Wed,40,Business valuation,Article,Business restructuring and valuation under corporate tax
+2027-09-16,Thu,40,News,News,Weekly Dubai property market brief
+2027-09-17,Fri,40,Plant & machinery,Article,Valuing medical equipment
+2027-09-18,Sat,40,Golden Visa,Article,Annual checklist for Golden Visa property owners
+2027-09-19,Sun,40,Legal insights,Article,Subletting rules in Dubai
+2027-09-20,Mon,41,News,News,Weekly Dubai property market brief
+2027-09-21,Tue,41,Golden Visa,Article,Golden Visa property myths and facts
+2027-09-22,Wed,41,Business valuation,Article,Goodwill impairment testing (IAS 36)
+2027-09-23,Thu,41,News,News,Weekly Dubai property market brief
+2027-09-24,Fri,41,Legal insights,Article,Inheritance disputes among heirs
+2027-09-25,Sat,41,Gifting & inheritance,Article,"Inherited property: keep, rent or sell?"
+2027-09-26,Sun,41,Mortgage,Article,Mortgages and the Golden Visa
+2027-09-27,Mon,42,News,News,Weekly Dubai property market brief
+2027-09-28,Tue,42,Corporate tax / IFRS,Article,Contributing property to company capital
+2027-09-29,Wed,42,Golden Visa,Article,Renewing when property values have fallen
+2027-09-30,Thu,42,News,News,Weekly Dubai property market brief
+2027-10-01,Fri,42,Reserve fund,Article,Owners' association budgets
+2027-10-02,Sat,42,Business valuation,Article,Fairness opinions vs valuations
+2027-10-03,Sun,42,Portfolio,Article,Measuring portfolio returns
+2027-10-04,Mon,43,News,News,Weekly Dubai property market brief + last month's sales and prices + quarterly review
+2027-10-05,Tue,43,Legal insights,Article,Avoiding property fraud: checks before you buy
+2027-10-06,Wed,43,Golden Visa,Article,Golden Visa application step by step
+2027-10-07,Thu,43,News,News,Weekly Dubai property market brief
+2027-10-08,Fri,43,Reinstatement,Article,Reinstatement cost for high-rise towers
+2027-10-09,Sat,43,Gifting & inheritance,Article,Gifting shares in a property-owning company
+2027-10-10,Sun,43,Mortgage,Article,How interest rates affect property values
+2027-10-11,Mon,44,News,News,Weekly Dubai property market brief
+2027-10-12,Tue,44,Corporate tax / IFRS,Article,Year-end valuation timeline
+2027-10-13,Wed,44,Business valuation,Article,Value drivers: preparing a business for sale
+2027-10-14,Thu,44,News,News,Weekly Dubai property market brief
+2027-10-15,Fri,44,Plant & machinery,Article,Valuing commercial kitchen equipment
+2027-10-16,Sat,44,Golden Visa,Article,Free zone company owners holding property
+2027-10-17,Sun,44,Legal insights,Article,Valuers as expert witnesses
+2027-10-18,Mon,45,News,News,Weekly Dubai property market brief
+2027-10-19,Tue,45,Golden Visa,Article,Proof of mortgage repayment for the Golden Visa
+2027-10-20,Wed,45,Business valuation,Article,Valuing a franchise business
+2027-10-21,Thu,45,News,News,Weekly Dubai property market brief
+2027-10-22,Fri,45,Legal insights,Article,Property damage and insurance claim disputes
+2027-10-23,Sat,45,Gifting & inheritance,Article,Succession planning for property portfolios
+2027-10-24,Sun,45,Mortgage,Article,Remortgaging a rented property
+2027-10-25,Mon,46,News,News,Weekly Dubai property market brief
+2027-10-26,Tue,46,Corporate tax / IFRS,Article,VAT on commercial property and value
+2027-10-27,Wed,46,Golden Visa,Article,Golden Visa for first-time buyers in Dubai
+2027-10-28,Thu,46,News,News,Weekly Dubai property market brief
+2027-10-29,Fri,46,Reserve fund,Article,Reserve funds for older buildings
+2027-10-30,Sat,46,Business valuation,Article,Valuing a holding company
+2027-10-31,Sun,46,Portfolio,Article,Portfolios across several emirates
+2027-11-01,Mon,47,News,News,Weekly Dubai property market brief + last month's sales and prices
+2027-11-02,Tue,47,Legal insights,Article,Mortgage release and clearing the title
+2027-11-03,Wed,47,Golden Visa,Article,Property in other emirates and the Golden Visa
+2027-11-04,Thu,47,News,News,Weekly Dubai property market brief
+2027-11-05,Fri,47,Reinstatement,Article,Insurance claims after fire or flood
+2027-11-06,Sat,47,Gifting & inheritance,Article,Gifting land and plots
+2027-11-07,Sun,47,Mortgage,Article,Debt burden ratio rules
+2027-11-08,Mon,48,News,News,Weekly Dubai property market brief
+2027-11-09,Tue,48,Corporate tax / IFRS,Article,Deferred tax on revaluations
+2027-11-10,Wed,48,Business valuation,Article,Valuation dates and later events
+2027-11-11,Thu,48,News,News,Weekly Dubai property market brief
+2027-11-12,Fri,48,Plant & machinery,Article,Machinery in liquidation
+2027-11-13,Sat,48,Golden Visa,Article,Golden Visa and outstanding service charges
+2027-11-14,Sun,48,Legal insights,Article,Off-plan resale and assignment rules
+2027-11-15,Mon,49,News,News,Weekly Dubai property market brief
+2027-11-16,Tue,49,Golden Visa,Article,Property held through foundations or trusts
+2027-11-17,Wed,49,Business valuation,Article,Business valuation report checklist
+2027-11-18,Thu,49,News,News,Weekly Dubai property market brief
+2027-11-19,Fri,49,Legal insights,Article,Where foreigners can own property in Dubai
+2027-11-20,Sat,49,Gifting & inheritance,Article,Minors inheriting property and guardianship
+2027-11-21,Sun,49,Mortgage,Article,Mortgaging a gifted or inherited property
+2027-11-22,Mon,50,News,News,Weekly Dubai property market brief
+2027-11-23,Tue,50,Corporate tax / IFRS,Article,Real estate funds and NAV reporting
+2027-11-24,Wed,50,Golden Visa,Article,Golden Visa for couples buying together
+2027-11-25,Thu,50,News,News,Weekly Dubai property market brief
+2027-11-26,Fri,50,Reserve fund,Article,Planning major works in a building
+2027-11-27,Sat,50,Business valuation,Article,Choosing a business valuer in Dubai
+2027-11-28,Sun,50,Portfolio,Article,Portfolio valuations for lenders and insurers
+2027-11-29,Mon,51,News,News,Weekly Dubai property market brief
+2027-11-30,Tue,51,Legal insights,Article,Landlords' maintenance obligations
+2027-12-01,Wed,51,Golden Visa,Article,Golden Visa when a property is under construction delay
+2027-12-02,Thu,51,News,News,Weekly Dubai property market brief + last month's sales and prices
+2027-12-03,Fri,51,Reinstatement,Article,Reinstatement cost for warehouses and industrial units
+2027-12-04,Sat,51,Gifting & inheritance,Article,Common mistakes in family property transfers
+2027-12-05,Sun,51,Mortgage,Article,Mortgage checklist for first-time buyers
+2027-12-06,Mon,52,News,News,Weekly Dubai property market brief
+2027-12-07,Tue,52,Corporate tax / IFRS,Article,Small business relief and property owners
+2027-12-08,Wed,52,Business valuation,Article,Valuing a property brokerage or management company
+2027-12-09,Thu,52,News,News,Weekly Dubai property market brief
+2027-12-10,Fri,52,Plant & machinery,Article,Machinery and corporate tax
+2027-12-11,Sat,52,Golden Visa,Article,Golden Visa property rules: what changed this year
+2027-12-12,Sun,52,Legal insights,Article,Rental security deposits
+2027-12-13,Mon,53,News,News,Weekly Dubai property market brief
