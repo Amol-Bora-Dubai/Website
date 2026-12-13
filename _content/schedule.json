@@ -174,7 +174,7 @@
   "week": 4,
   "slot": "News",
   "type": "News",
-  "topic": "Weekly Dubai property market brief + last month's sales and prices + quarterly review"
+  "topic": "Weekly Dubai property market brief"
  },
  {
   "date": "2027-01-05",
@@ -399,7 +399,7 @@
   "week": 8,
   "slot": "News",
   "type": "News",
-  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+  "topic": "Weekly Dubai property market brief"
  },
  {
   "date": "2027-02-02",
@@ -624,7 +624,7 @@
   "week": 12,
   "slot": "News",
   "type": "News",
-  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+  "topic": "Weekly Dubai property market brief"
  },
  {
   "date": "2027-03-02",
@@ -873,7 +873,7 @@
   "week": 16,
   "slot": "News",
   "type": "News",
-  "topic": "Weekly Dubai property market brief + last month's sales and prices + quarterly review"
+  "topic": "Weekly Dubai property market brief"
  },
  {
   "date": "2027-04-02",
@@ -1130,7 +1130,7 @@
   "week": 21,
   "slot": "News",
   "type": "News",
-  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+  "topic": "Weekly Dubai property market brief"
  },
  {
   "date": "2027-05-04",
@@ -1379,7 +1379,7 @@
   "week": 25,
   "slot": "News",
   "type": "News",
-  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+  "topic": "Weekly Dubai property market brief"
  },
  {
   "date": "2027-06-04",
@@ -1604,7 +1604,7 @@
   "week": 29,
   "slot": "News",
   "type": "News",
-  "topic": "Weekly Dubai property market brief + last month's sales and prices + quarterly review"
+  "topic": "Weekly Dubai property market brief"
  },
  {
   "date": "2027-07-02",
@@ -1861,7 +1861,7 @@
   "week": 34,
   "slot": "News",
   "type": "News",
-  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+  "topic": "Weekly Dubai property market brief"
  },
  {
   "date": "2027-08-03",
@@ -2110,7 +2110,7 @@
   "week": 38,
   "slot": "News",
   "type": "News",
-  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+  "topic": "Weekly Dubai property market brief"
  },
  {
   "date": "2027-09-03",
@@ -2367,7 +2367,7 @@
   "week": 43,
   "slot": "News",
   "type": "News",
-  "topic": "Weekly Dubai property market brief + last month's sales and prices + quarterly review"
+  "topic": "Weekly Dubai property market brief"
  },
  {
   "date": "2027-10-05",
@@ -2592,7 +2592,7 @@
   "week": 47,
   "slot": "News",
   "type": "News",
-  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+  "topic": "Weekly Dubai property market brief"
  },
  {
   "date": "2027-11-02",
@@ -2841,7 +2841,7 @@
   "week": 51,
   "slot": "News",
   "type": "News",
-  "topic": "Weekly Dubai property market brief + last month's sales and prices"
+  "topic": "Weekly Dubai property market brief"
  },
  {
   "date": "2027-12-03",
