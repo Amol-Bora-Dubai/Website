@@ -1585,9 +1585,20 @@ footer a.floc .pin{flex:none;color:#c5a059}
   var links=[].slice.call(document.querySelectorAll('nav a.l[href^="#"]'));
   var map={services:'services',why:'why',process:'why',about:'about',team:'about',faq:'faq',partners:'partners',insights:'insights',contact:'contact'};
   var secs=[].slice.call(document.querySelectorAll('header[id],section[id]'));
+  /* keep the address bar in step with the section being read (no new history entries) */
+  var scrolled=false,shown=location.hash.slice(1);
+  function setHash(id){
+    if(!scrolled)return;
+    if(id==='home')id='';
+    if(id===shown)return;
+    shown=id;
+    try{history.replaceState(history.state,'',location.pathname+location.search+(id?'#'+id:''));}catch(e){}
+  }
+  addEventListener('scroll',function(){scrolled=true;},{passive:true,once:true});
   function spy(){
     var line=window.innerHeight*0.3,cur='';
     secs.forEach(function(s){if(s.getBoundingClientRect().top<=line)cur=s.id;});
+    setHash(cur);
     if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)cur='contact';
     var t=map[cur]||'';
     links.forEach(function(a){var on=a.getAttribute('href')==='#'+t;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});
