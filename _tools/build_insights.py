@@ -148,6 +148,7 @@ def build_post(p, posts):
           "author": {"@type": "Organization", "name": AUTHOR, "url": SITE},
           "publisher": {"@type": "Organization", "name": ORG, "logo": {"@type": "ImageObject", "url": SITE + "/logo.png"}}}
     extra = ('<meta property="article:published_time" content="%s">\n' % p["date"] +
+             ('<meta property="article:modified_time" content="%s">\n' % p["updated"] if p.get("updated") and p["updated"] != p["date"] else "") +
              '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n")
     others = [o for o in posts if o["slug"] != p["slug"]][:4]
     more = "".join(f'<li><a href="/insights/{o["slug"]}.html">{e(o["title"])}</a><span>{nice_date(o["date"])}</span></li>' for o in others)
@@ -164,7 +165,7 @@ def build_post(p, posts):
   <span class="eyebrow">{e(p['type'])} &middot; Market Insights</span>
   <h1>{e(p['title'])}</h1>
   <p>{e(p['summary'])}</p>
-  <div class="meta"><span>By {e(AUTHOR)}</span><time datetime="{p['date']}">{nice_date(p['date'])}</time><span>{p['read_min']} min read</span></div>
+  <div class="meta"><span>By {e(AUTHOR)}</span><time datetime="{p['date']}">{nice_date(p['date'])}</time>{(f'<span>Updated <time datetime="{p["updated"]}">{nice_date(p["updated"])}</time></span>' if p.get("updated") and p["updated"] != p["date"] else "")}<span>{p['read_min']} min read</span></div>
 </div></header>
 <main class="post band"><div class="wrap">
   <article>

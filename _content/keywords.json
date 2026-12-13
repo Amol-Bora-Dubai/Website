@@ -8,7 +8,9 @@
       "intent": "news",
       "priority": 1,
       "article": "News briefs: use naturally in the lead paragraph and description of market briefs.",
-      "done": []
+      "done": [
+        "dubai-property-market-brief-4-september-2026"
+      ]
     },
     {
       "keyword": "dubai property market",
@@ -28,7 +30,9 @@
       "intent": "news",
       "priority": 2,
       "article": "News briefs about monthly sales and prices: use in title/description when the brief covers prices. Also suitable for one Article: 'Dubai property prices: how to read the numbers and what they mean for your property's value'.",
-      "done": []
+      "done": [
+        "dubai-property-market-brief-15-august-2026"
+      ]
     },
     {
       "keyword": "property valuation dubai",
@@ -75,7 +79,9 @@
       "intent": "service",
       "priority": 2,
       "article": "Golden Visa property valuation: meeting the AED 2 million rule, mortgaged and off-plan property, and the certificate GDRFA accepts (also covers 'golden visa property valuation')",
-      "done": []
+      "done": [
+        "golden-visa-property-valuation-dubai"
+      ]
     },
     {
       "keyword": "property valuation certificate dubai",
@@ -138,7 +144,21 @@
       "intent": "informational",
       "priority": 2,
       "article": "Gifting property in Dubai: how family transfers work at the DLD, the valuation needed, fees and documents (also covers inheritance transfers)",
-      "done": []
+      "done": [
+        "gifting-property-in-dubai"
+      ]
+    },
+    {
+      "keyword": "service charges dubai",
+      "monthly_searches_uae": "not checked",
+      "competition": "unknown",
+      "intent": "informational",
+      "priority": 3,
+      "service": "legal",
+      "article": "Service charges in Dubai: Law No. 6 of 2019, RERA approval, Mollak, unpaid charges, effect on value",
+      "done": [
+        "service-charges-dubai-owners-guide"
+      ]
     }
   ]
 }
