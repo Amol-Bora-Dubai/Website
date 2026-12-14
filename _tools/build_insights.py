@@ -119,7 +119,7 @@ def head(title, desc, path, og_type="website", extra=""):
 
 FOOT = f"""<footer class="band"><div class="wrap">
   <span>&copy; {date.today().year} {e(ORG)} &middot; <b>DLD licence no.</b> 1643876 &middot; <b>RERA registration no.</b> 63756 &middot; <b>RERA valuer card no.</b> 101337</span>
-  <span><a href="/privacy.html">Privacy Policy</a> &middot; <a href="/terms.html">Terms of Service</a></span>
+  <span><a href="/privacy.html">Privacy Policy</a> &middot; <a href="/terms.html">Terms of Service</a> &middot; <a href="https://amolbora.com/" target="_blank" rel="noopener" data-track="footer_india">India website ↗</a></span>
 </div></footer>
 <script>
 window.dataLayer=window.dataLayer||[];
