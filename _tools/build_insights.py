@@ -263,6 +263,58 @@ def write(rel, text):
         f.write(text)
 
 
+# Service landing pages show only posts about their own service (by the post's "service" key).
+LANDING = {"golden-visa-valuation": "golden-visa", "business-valuation": "business",
+           "gifting-inheritance-valuation": "gifting", "mortgage-valuation": "mortgage", "corporate-tax-valuation": "corporate-tax",
+           "portfolio-valuation": "portfolio", "litigation-valuation": "legal", "reserve-fund-study": "reserve-fund",
+           "reinstatement-valuation": "reinstatement", "plant-machinery-valuation": "plant-machinery"}
+LANDING_TITLES = {"market": "Dubai property market news", "golden-visa": "Golden Visa insights", "business": "Business valuation insights",
+                  "gifting": "Gifting and inheritance insights", "mortgage": "Mortgage valuation insights",
+                  "corporate-tax": "Corporate tax and IFRS insights", "portfolio": "Portfolio valuation insights",
+                  "legal": "Property law and dispute insights", "reserve-fund": "Reserve fund insights",
+                  "reinstatement": "Reinstatement and insurance insights", "plant-machinery": "Plant and machinery insights"}
+
+
+SLOT_KEYS = {"golden visa": "golden-visa", "business valuation": "business", "legal insights": "legal", "legal": "legal",
+             "gifting & inheritance": "gifting", "gifting and inheritance": "gifting", "mortgage": "mortgage",
+             "corporate tax / ifrs": "corporate-tax", "corporate tax": "corporate-tax", "portfolio": "portfolio",
+             "reserve fund": "reserve-fund", "reinstatement": "reinstatement", "plant & machinery": "plant-machinery",
+             "plant and machinery": "plant-machinery"}
+
+
+def post_service(p):
+    s = (p.get("service") or "").strip().lower()
+    s = SLOT_KEYS.get(s, s)
+    if s in LANDING_TITLES:
+        return s
+    return "market" if p.get("type") == "News" else ""
+
+
+def update_landing_pages(posts):
+    a, b = "<!--LP-INSIGHTS:START-->", "<!--LP-INSIGHTS:END-->"
+    for folder, svc in LANDING.items():
+        path = os.path.join(ROOT, folder, "index.html")
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding="utf-8") as f:
+            s = f.read()
+        if a not in s or b not in s:
+            continue
+        mine = [p for p in posts if post_service(p) == svc][:3]
+        block = ""
+        if mine:
+            cards = "".join(
+                f'<a class="lpc" href="/insights/{p["slug"]}.html" data-track="lp_insight"><span class="tag">{e(p["type"])} &middot; {nice_date(p["date"])}</span><b>{e(p["title"])}</b><span class="sum">{e(p["summary"])}</span></a>'
+                for p in mine)
+            block = (f'<section class="sec band lpi" aria-label="Market insights"><div class="wrap"><div class="head"><span class="eyebrow">Market insights</span>'
+                     f'<h2>{e(LANDING_TITLES[svc])}</h2></div><div class="grid">{cards}</div>'
+                     f'<div class="all"><a href="/insights/" data-track="lp_insights_all">All market insights &rarr;</a></div></div></section>')
+        i, j = s.index(a) + len(a), s.index(b)
+        s = s[:i] + block + s[j:]
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(s)
+
+
 def main():
     posts = load()
     for p in posts:
@@ -271,6 +323,7 @@ def main():
     write("insights/feed.xml", build_feed(posts))
     write("sitemap.xml", build_sitemap(posts))
     update_home(posts)
+    update_landing_pages(posts)
     print(f"built {len(posts)} post(s); latest: {SITE}/insights/{posts[0]['slug']}.html" if posts else "built 0 posts")
 
 

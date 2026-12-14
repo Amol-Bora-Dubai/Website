@@ -252,7 +252,7 @@ footer .lg a{color:var(--muted)}
   body{padding-bottom:58px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
-.tile{position:relative}.tile a.go::after{content:"";position:absolute;inset:0;z-index:1}.tile:has(a.go){cursor:pointer}.tile a.go:focus-visible{outline:2px solid var(--gold-l);outline-offset:3px}</style>
+.tile{position:relative}.tile a.go::after{content:"";position:absolute;inset:0;z-index:1}.tile:has(a.go){cursor:pointer}.tile a.go:focus-visible{outline:2px solid var(--gold-l);outline-offset:3px}.lpi{background:var(--cream);border-block:1px solid var(--line)}.lpi .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.lpi .lpc{display:flex;flex-direction:column;gap:.5rem;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:6px;padding:1.1rem 1.2rem 1.3rem;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}.lpi .lpc:hover{box-shadow:0 10px 28px rgba(15,23,42,.12);transform:translateY(-2px)}.lpi .tag{font:700 .66rem/1.4 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink)}.lpi .lpc b{font:700 1.02rem/1.35 var(--f-head);color:var(--ink)}.lpi .sum{font-size:.9rem;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.lpi .all{display:flex;justify-content:center;margin-top:1.4rem}.lpi .all a{font:italic 600 .82rem/1 var(--f-body);text-transform:uppercase;letter-spacing:.06em;color:var(--maroon);text-decoration:none;border:1px solid var(--line);background:#fff;padding:.7rem 1.1rem;border-radius:4px}.lpi .all a:hover{border-color:var(--maroon)}@media(max-width:900px){.lpi .grid{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <header class="top band"><div class="wrap">
@@ -277,11 +277,9 @@ footer .lg a{color:var(--muted)}
       <label for="n">Full name *<input id="n" required autocomplete="name" maxlength="80" aria-describedby="n-err"><span class="err" id="n-err"></span></label>
       <label for="p">Phone / WhatsApp *<input id="p" type="tel" required autocomplete="tel" inputmode="tel" maxlength="20" placeholder="+971 50 123 4567" aria-describedby="p-err"><span class="err" id="p-err"></span></label>
       <label class="full" for="e">Email *<input id="e" type="email" required autocomplete="email" maxlength="120" placeholder="name@email.com" aria-describedby="e-err"><span class="err" id="e-err"></span></label>
-      <label for="pu">Purpose of valuation *<select id="pu" required aria-describedby="pu-err">
-        <option value="">Select</option><option selected>Golden Visa</option><option>Mortgage or bank loan</option><option>Gifting, inheritance or probate</option><option>Corporate tax, IFRS or audit</option><option>Litigation or dispute</option><option>Business, equity or M&amp;A</option><option>Portfolio valuation</option><option>Reinstatement (insurance)</option><option>Reserve fund study</option><option>Plant &amp; machinery</option><option>Buying or selling</option><option>Other</option>
-      </select><span class="err" id="pu-err"></span></label>
+      <label for="pu">Purpose of valuation *<select id="pu" required aria-describedby="pu-err"><option value="">Select</option><option selected>Golden Visa</option><option>Other</option></select><span class="err" id="pu-err"></span></label>
       <label for="t">Property / asset type *<select id="t" required aria-describedby="t-err">
-        <option value="">Select</option><option>Apartment</option><option>Villa or townhouse</option><option>Office or retail</option><option>Land or plot</option><option>Whole building</option><option>Warehouse or industrial</option><option>Business or shares</option><option>Plant or machinery</option><option>Several properties</option><option>Other</option>
+        <option value="">Select</option><option>Apartment</option><option>Villa or townhouse</option><option>Office or retail</option><option>Land or plot</option><option>Whole building</option><option>Warehouse or industrial</option><option>Several properties</option><option>Other</option>
       </select><span class="err" id="t-err"></span></label>
       <label class="full" for="d"><span><span id="d-lbl">Location and details</span> <span class="opt">(optional)</span></span><textarea id="d" maxlength="1200" placeholder="e.g. 2-bed apartment in JVC, needed by 15 January"></textarea></label>
       <label class="full upl" for="td"><span>Title deed <span class="opt">(optional · PDF or photo, max 5 MB)</span></span><input id="td" type="file" accept=".pdf,.jpg,.jpeg,.png,.heic,application/pdf,image/*" aria-describedby="td-err"><span class="err" id="td-err"></span></label>
@@ -324,25 +322,7 @@ footer .lg a{color:var(--muted)}
   <div class="marquee"><div class="track" id="track"></div></div>
 </div></section>
 
-<section class="sec band" id="services"><div class="wrap">
-  <div class="head">
-    <span class="eyebrow">Services</span>
-    <h2>Our other valuation services</h2>
-    <p>Each report is written for the person who will rely on it: the DLD, your bank, the FTA, your auditor, the court or your board.</p>
-  </div>
-  <div class="svc" id="svc"></div>
-</div></section>
 
-<section class="sec band types"><div class="wrap">
-  <div>
-    <h3>Properties and assets we value</h3>
-    <ul class="chips"><li>Apartments</li><li>Villas &amp; townhouses</li><li>Offices &amp; retail</li><li>Land &amp; plots</li><li>Whole buildings</li><li>Warehouses &amp; industrial</li><li>Plant &amp; machinery</li><li>Businesses &amp; shares</li><li>Property portfolios</li></ul>
-  </div>
-  <div>
-    <h3>Why people ask us for a valuation</h3>
-    <ul class="chips"><li>Golden Visa</li><li>Mortgage &amp; refinancing</li><li>Gifting &amp; inheritance</li><li>Probate</li><li>Corporate tax</li><li>IFRS &amp; audit</li><li>Disputes &amp; arbitration</li><li>M&amp;A &amp; share transfers</li><li>Insurance cover</li></ul>
-  </div>
-</div></section>
 
 <section class="sec band" id="process"><div class="wrap">
   <div class="head">
@@ -351,7 +331,7 @@ footer .lg a{color:var(--muted)}
     <p>You know the scope, the documents and the delivery date before any work starts.</p>
   </div>
   <ol class="steps">
-    <li><h3>Tell us the purpose</h3><p>Share the property or business, who will read the report and your deadline.</p></li>
+    <li><h3>Tell us the purpose</h3><p>Share the property details, who will read the report and your deadline.</p></li>
     <li><h3>Scope confirmed</h3><p>Your valuer confirms the scope, document list and delivery date in writing.</p></li>
     <li><h3>Inspection and analysis</h3><p>Physical inspection or desktop valuation, verified DLD transaction data and the right method for the purpose.</p></li>
     <li><h3>Signed report</h3><p>Delivered in the format your bank, the DLD, auditor or court requires, with your valuer on hand for questions.</p></li>
@@ -384,6 +364,8 @@ footer .lg a{color:var(--muted)}
   <div class="faq" id="faqs"></div>
 </div></section>
 
+<!--LP-INSIGHTS:START--><section class="sec band lpi" aria-label="Market insights"><div class="wrap"><div class="head"><span class="eyebrow">Market insights</span><h2>Golden Visa insights</h2></div><div class="grid"><a class="lpc" href="/insights/golden-visa-family-sponsorship-dubai.html" data-track="lp_insight"><span class="tag">Article &middot; 9 November 2026</span><b>Golden Visa family sponsorship in Dubai: documents and fees</b><span class="sum">How property Golden Visa holders sponsor a spouse, children and parents through DLD: the documents, fees, timings and what to watch for at renewal.</span></a><a class="lpc" href="/insights/golden-visa-off-plan-property-dubai.html" data-track="lp_insight"><span class="tag">Article &middot; 29 September 2026</span><b>Golden Visa with off-plan property in Dubai: what counts</b><span class="sum">How off-plan units can count towards the AED 2 million Golden Visa threshold, value versus amount paid, the documents needed and common causes of delay.</span></a><a class="lpc" href="/insights/golden-visa-property-valuation-dubai.html" data-track="lp_insight"><span class="tag">Article &middot; 21 August 2026</span><b>Property valuation for Golden Visa: the AED 2 million rules</b><span class="sum">Which Dubai properties count towards the AED 2 million Golden Visa threshold, how mortgaged, off-plan and jointly owned property is treated, and the documents and fees.</span></a></div><div class="all"><a href="/insights/" data-track="lp_insights_all">All market insights &rarr;</a></div></div></section><!--LP-INSIGHTS:END-->
+
 <section class="sec band cta velvet"><div class="wrap">
   <div>
     <h2>Ready to start your Golden Visa valuation?</h2>
@@ -411,18 +393,6 @@ footer .lg a{color:var(--muted)}
 
 <script>
 {
-  const SVC=[
-    ["business-equity-ma-valuation", "Business valuation", "Enterprise value, shares, goodwill and purchase price allocation, for M&amp;A, share transfers and reporting.", "/business-valuation/", "Business owners agreeing a deal backed by a business valuation in Dubai"],
-    ["mortgage-loan-against-property-valuation", "Mortgage &amp; loan against property", "Bank-ready collateral reports for home loans, refinancing and loan-book revaluation.", "/mortgage-valuation/", "Clients reviewing a mortgage valuation report with a valuer in Dubai"],
-    ["gifting-inheritance-probate-valuation", "Gifting, inheritance &amp; probate", "Certificates for gifting, family transfers, estates and probate.", "/gifting-inheritance-valuation/", "A family passing on a property in Dubai"],
-    ["corporate-tax-ifrs-audit-valuation", "Corporate Tax, IFRS &amp; audit", "Arm’s length and fair value reports that stand up to the FTA and your auditor.", "/corporate-tax-valuation/", "Finance and audit teams reviewing a valuation in Dubai"],
-    ["litigation-dispute-support-valuation", "Litigation &amp; dispute support", "Clear, evidence-based reports for arbitration and disputes.", "/litigation-valuation/", "Lawyers and a valuer reviewing evidence for a property dispute in Dubai"],
-    ["portfolio-valuation-dubai", "Portfolio valuations", "Several properties valued together, to one standard and one deadline.", "/portfolio-valuation/", "Aerial view of Dubai towers"],
-    ["reserve-fund-study-dubai", "Reserve fund study", "Long-term repair and replacement plans that help owners’ associations set a fair reserve fund.", "/reserve-fund-study/", "Engineers inspecting rooftop plant for a reserve fund study in Dubai"],
-    ["reinstatement-valuation-study", "Reinstatement valuation study", "The cost to rebuild, for insurance cover and lender requirements.", "/reinstatement-valuation/", "Valuers on site in Downtown Dubai measuring a building for a reinstatement cost study"],
-    ["plant-machinery-valuation", "Plant &amp; machinery valuation", "Machinery, equipment and industrial plant valued for lenders, insurers, audit and sale.", "/plant-machinery-valuation/", "Valuers inspecting industrial machinery for a plant and machinery valuation in Dubai"]
-  ];
-  document.getElementById('svc').innerHTML=SVC.map(s=>`<article class="tile"><div class="ph"><img src="/svc2/${s[0]}-640.jpg" width="640" height="360" alt="${s[4]}" loading="lazy" decoding="async"></div><div class="tx"><h3>${s[1]}</h3><p>${s[2]}</p><a class="go" href="${s[3]}" data-track="lp_service_${s[3].replace(/\//g,'')}">Learn more</a></div></article>`).join('');
 
   const LOGOS=[['standard-chartered','Standard Chartered',1,371],['edelweiss-bank','Edelweiss Bank',1,622],['aditya-birla-finance','Aditya Birla Finance',1,667],['oriental-insurance','The Oriental Insurance Co. Ltd',0,137],['indian-oil','Indian Oil Corporation Ltd.',0,101],['high-court-mumbai','High Court Mumbai',0,96],['national-insurance','National Insurance Co. Ltd',0,132],['new-india-assurance','New India Assurance Co. Ltd',0,117]];
   const lg=(hide)=>LOGOS.map(l=>`<img${l[2]?' class="wide"':''} src="/logos/${l[0]}.jpg" alt="${hide?'':l[1]}"${hide?' aria-hidden="true"':''} width="${l[3]}" height="140" loading="lazy" decoding="async">`).join('');
