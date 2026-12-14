@@ -204,11 +204,21 @@ def build_index(posts):
   <div class="grid">
 {cards}
   </div>
+  <div class="vmore-wrap"><button type="button" class="vmore" hidden>View more</button></div>
 </div></main>
 <script>
-document.querySelectorAll('.filters button').forEach(function(b){{b.addEventListener('click',function(){{var f=b.getAttribute('data-f');
-document.querySelectorAll('.filters button').forEach(function(x){{x.setAttribute('aria-pressed',x===b?'true':'false');}});
-document.querySelectorAll('.grid .card').forEach(function(c){{c.hidden=!(f==='all'||c.getAttribute('data-type')===f);}});}});}});
+(function(){{
+var STEP=3, shown=STEP, f='all', more=document.querySelector('.vmore');
+var cards=[].slice.call(document.querySelectorAll('.grid .card'));
+function draw(){{var match=cards.filter(function(c){{return f==='all'||c.getAttribute('data-type')===f;}});
+cards.forEach(function(c){{c.hidden=true;}});
+match.forEach(function(c,i){{c.hidden=i>=shown;}});
+more.hidden=match.length<=shown;}}
+document.querySelectorAll('.filters button').forEach(function(b){{b.addEventListener('click',function(){{f=b.getAttribute('data-f');shown=STEP;
+document.querySelectorAll('.filters button').forEach(function(x){{x.setAttribute('aria-pressed',x===b?'true':'false');}});draw();}});}});
+more.addEventListener('click',function(){{shown+=STEP;draw();}});
+draw();
+}})();
 </script>
 """
     return out + FOOT
