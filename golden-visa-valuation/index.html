@@ -252,7 +252,7 @@ footer .lg a{color:var(--muted)}
   body{padding-bottom:58px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
-.tile{position:relative}.tile a.go::after{content:"";position:absolute;inset:0;z-index:1}.tile:has(a.go){cursor:pointer}.tile a.go:focus-visible{outline:2px solid var(--gold-l);outline-offset:3px}.lpi{background:var(--cream);border-block:1px solid var(--line)}.lpi .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.lpi .lpc{display:flex;flex-direction:column;gap:.5rem;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:6px;padding:1.1rem 1.2rem 1.3rem;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}.lpi .lpc:hover{box-shadow:0 10px 28px rgba(15,23,42,.12);transform:translateY(-2px)}.lpi .tag{font:700 .66rem/1.4 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink)}.lpi .lpc b{font:700 1.02rem/1.35 var(--f-head);color:var(--ink)}.lpi .sum{font-size:.9rem;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.lpi .all{display:flex;justify-content:center;margin-top:1.4rem}.lpi .all a{font:italic 600 .82rem/1 var(--f-body);text-transform:uppercase;letter-spacing:.06em;color:var(--maroon);text-decoration:none;border:1px solid var(--line);background:#fff;padding:.7rem 1.1rem;border-radius:4px}.lpi .all a:hover{border-color:var(--maroon)}@media(max-width:900px){.lpi .grid{grid-template-columns:1fr}}</style>
+.tile{position:relative}.tile a.go::after{content:"";position:absolute;inset:0;z-index:1}.tile:has(a.go){cursor:pointer}.tile a.go:focus-visible{outline:2px solid var(--gold-l);outline-offset:3px}.lpi{background:var(--cream);border-block:1px solid var(--line)}.lpi .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.lpi .lpc{display:flex;flex-direction:column;gap:.5rem;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:6px;padding:1.1rem 1.2rem 1.3rem;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}.lpi .lpc:hover{box-shadow:0 10px 28px rgba(15,23,42,.12);transform:translateY(-2px)}.lpi .tag{font:700 .66rem/1.4 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink)}.lpi .lpc b{font:700 1.02rem/1.35 var(--f-head);color:var(--ink)}.lpi .sum{font-size:.9rem;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.lpi .all{display:flex;justify-content:center;margin-top:1.4rem}.lpi .all a{font:italic 600 .82rem/1 var(--f-body);text-transform:uppercase;letter-spacing:.06em;color:var(--maroon);text-decoration:none;border:1px solid var(--line);background:#fff;padding:.7rem 1.1rem;border-radius:4px}.lpi .all a:hover{border-color:var(--maroon)}@media(max-width:900px){.lpi .grid{grid-template-columns:1fr}}#pu.locked,#pu:disabled{opacity:1;color:var(--ink);-webkit-text-fill-color:var(--ink);background:var(--cream);background-image:none;cursor:default;-webkit-appearance:none;appearance:none;pointer-events:none}</style>
 </head>
 <body>
 <header class="top band"><div class="wrap">
@@ -277,8 +277,8 @@ footer .lg a{color:var(--muted)}
       <label for="n">Full name *<input id="n" required autocomplete="name" maxlength="80" aria-describedby="n-err"><span class="err" id="n-err"></span></label>
       <label for="p">Phone / WhatsApp *<input id="p" type="tel" required autocomplete="tel" inputmode="tel" maxlength="20" placeholder="+971 50 123 4567" aria-describedby="p-err"><span class="err" id="p-err"></span></label>
       <label class="full" for="e">Email *<input id="e" type="email" required autocomplete="email" maxlength="120" placeholder="name@email.com" aria-describedby="e-err"><span class="err" id="e-err"></span></label>
-      <label for="pu">Purpose of valuation *<select id="pu" required aria-describedby="pu-err"><option value="">Select</option><option selected>Golden Visa</option><option>Other</option></select><span class="err" id="pu-err"></span></label>
-      <label for="t">Property / asset type *<select id="t" required aria-describedby="t-err">
+      <label for="pu">Purpose of valuation<select id="pu" class="locked" disabled aria-disabled="true" aria-describedby="pu-err"><option selected>Golden Visa</option></select><span class="err" id="pu-err"></span></label>
+      <label for="t"><span>Property / asset type <span class="opt">(optional)</span></span><select id="t" aria-describedby="t-err">
         <option value="">Select</option><option>Apartment</option><option>Villa or townhouse</option><option>Office or retail</option><option>Land or plot</option><option>Whole building</option><option>Warehouse or industrial</option><option>Several properties</option><option>Other</option>
       </select><span class="err" id="t-err"></span></label>
       <label class="full" for="d"><span><span id="d-lbl">Location and details</span> <span class="opt">(optional)</span></span><textarea id="d" maxlength="1200" placeholder="e.g. 2-bed apartment in JVC, needed by 15 January"></textarea></label>
@@ -445,7 +445,7 @@ footer .lg a{color:var(--muted)}
   const NO_DEED=['Business, equity or M&A'];
   function deedField(){const lab=document.querySelector('label.upl'),td=document.getElementById('td'),off=NO_DEED.includes(pu.value);lab.hidden=off;if(off){td.value='';document.getElementById('td-err').textContent='';td.classList.remove('bad');}
     /* business valuations: no property type, and the details box asks for business details instead */
-    document.querySelector('label[for="t"]').hidden=off;document.getElementById('t').required=!off;pu.closest('label').classList.toggle('full',off);
+    document.querySelector('label[for="t"]').hidden=off;pu.closest('label').classList.toggle('full',off);
     document.getElementById('d-lbl').textContent=off?'Additional details':'Location and details';
     document.getElementById('d').placeholder=off?'e.g. company, purpose of the valuation, needed by 15 January':'e.g. 2-bed apartment in JVC, needed by 15 January';}
   pu.addEventListener('change',deedField);
@@ -463,7 +463,7 @@ footer .lg a{color:var(--muted)}
     p:s=>{const d=s.replace(/\D/g,'');return /^\+?[\d\s()\-]+$/.test(s)&&d.length>=8&&d.length<=15?'':'Enter a valid number with country code, e.g. +971 50 123 4567.';},
     e:s=>/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(s)?'':'Enter a valid email address.',
     pu:s=>s?'':'Choose the purpose.',
-    t:s=>s||isBiz()?'':'Choose the property or asset type.'
+    t:s=>''
   };
   const touched={};
   function check(show){
@@ -516,7 +516,7 @@ footer .lg a{color:var(--muted)}
     if(file&&file.size>5*1024*1024){document.getElementById('td-err').textContent='This file is larger than 5 MB. Choose a smaller file or send it on WhatsApp after submitting.';tdEl.classList.add('bad');tdEl.focus();return;}
     document.getElementById('td-err').textContent='';tdEl.classList.remove('bad');
     btn.disabled=true;btn.textContent='Sending…';ok.hidden=true;ok.className='full';
-    const data={Name:v('n'),Phone:v('p'),Email:v('e'),Purpose:v('pu'),'Property type':isBiz()?'Not applicable (business valuation)':v('t'),Details:v('d')};
+    const data={Name:v('n'),Phone:v('p'),Email:v('e'),Purpose:v('pu'),'Property type':isBiz()?'Not applicable (business valuation)':(v('t')||'Not specified'),Details:v('d')};
     const sent=await post(data,file);
     btn.disabled=false;btn.textContent='Request a valuation';
     ok.hidden=false;
