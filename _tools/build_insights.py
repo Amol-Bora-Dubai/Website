@@ -106,12 +106,12 @@ def head(title, desc, path, og_type="website", extra=""):
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Amol Bora Market Insights" href="{SITE}/insights/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"></noscript>
 <link rel="stylesheet" href="/insights/insights.css">
 {extra}</head>
 <body>
 <nav class="band"><div class="wrap">
-  <a class="brand" href="/"><img src="/logo.png" width="587" height="180" alt="{e(ORG)}"></a>
+  <a class="brand" href="/"><img src="/logo.webp" width="587" height="180" alt="{e(ORG)}"></a>
   <div class="links"><a class="back" href="/">&larr; Website</a>{'' if path == '/insights/' else '<a class="back" href="/insights/">Market Insights</a>'}<a class="cta" href="/#contact" data-track="insights_request">Request a valuation</a></div>
 </div></nav>
 """

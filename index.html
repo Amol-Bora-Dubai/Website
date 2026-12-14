@@ -22,11 +22,11 @@
 <meta property="og:image" content="https://www.amolbora.ae/hero.jpg">
 <meta name="twitter:image" content="https://www.amolbora.ae/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="hero.jpg">
+<link rel="preload" as="image" href="hero-800.webp" media="(max-width:700px)" fetchpriority="high"><link rel="preload" as="image" href="hero.webp" media="(min-width:701px)" fetchpriority="high">
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/brands.min.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/fontawesome.min.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,400;1,500&display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,400;1,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,400;1,500&display=swap"></noscript>
 <style>
 :root{
   --paper:#fdfbf7; --cream:#faf6f0; --surface:#ffffff; --ink:#2c3540; --muted:#55606f; --line:#e7dfd0;
@@ -81,7 +81,7 @@ nav a.l.on{color:#8b1e1e;font-weight:700;border-bottom-color:#8b1e1e}
 @media(max-width:480px){.brand img{height:44px}nav .btn.sm{padding:.55rem .75rem;font-size:.78rem}}
 
 /* hero */
-.hero{color:#f8fafc;background-color:#1a2235;background-image:linear-gradient(90deg,rgba(9,14,28,.74) 0%,rgba(9,14,28,.5) 40%,rgba(9,14,28,.05) 70%),linear-gradient(0deg,rgba(9,14,28,.6) 0%,rgba(9,14,28,0) 34%),url("hero.jpg");background-size:cover;background-position:center 30%}
+.hero{color:#f8fafc;background-color:#1a2235;background-image:linear-gradient(90deg,rgba(9,14,28,.74) 0%,rgba(9,14,28,.5) 40%,rgba(9,14,28,.05) 70%),linear-gradient(0deg,rgba(9,14,28,.6) 0%,rgba(9,14,28,0) 34%),url("hero.webp");background-size:cover;background-position:center 30%}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:3rem;align-items:end;min-height:min(78vh,640px);padding-block:clamp(3.5rem,9vw,7rem) clamp(2.2rem,5vw,3.2rem)}
 .hero .wrap{position:relative}
 .hlinks{position:absolute;top:1.1rem;right:0;margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:.2rem 1.4rem;font:500 .84rem/1.2 var(--f-body)}
@@ -103,7 +103,7 @@ nav a.l.on{color:#8b1e1e;font-weight:700;border-bottom-color:#8b1e1e}
 .creds b{font:700 1.35rem/1.1 var(--f-head);color:#e9c58a;letter-spacing:.02em;font-variant-numeric:tabular-nums}
 .creds span{font-size:.82rem;color:#dbe3ee}
 @media(max-width:860px){
-  .hero{background-image:linear-gradient(0deg,rgba(9,14,28,.88) 0%,rgba(9,14,28,.5) 55%,rgba(9,14,28,.15) 100%),url("hero.jpg");background-position:48% 20%}
+  .hero{background-image:linear-gradient(0deg,rgba(9,14,28,.88) 0%,rgba(9,14,28,.5) 55%,rgba(9,14,28,.15) 100%),url("hero.webp");background-position:48% 20%}
   .hero .wrap{grid-template-columns:1fr;gap:2rem;min-height:0}
   .creds{grid-template-columns:1fr 1fr}.creds div:nth-child(odd){border-right:1px solid #ffffff26}.creds div:nth-last-child(-n+2){border-bottom:0}}
 
@@ -532,7 +532,7 @@ footer .wrap{gap:1.6rem}
 .scope .wrap::before{content:"";width:46px;height:1px;background:#c5a059;box-shadow:0 0 0 0 #c5a059}
 .scope blockquote{font:italic 500 clamp(1.2rem,2.2vw,1.6rem)/1.35 var(--f-accent)!important;max-width:44ch;color:#2c3540;letter-spacing:.005em}
 .scope blockquote em{font-style:italic;color:#8b1e1e}
-.scope p{justify-self:auto!important;text-align:center!important;max-width:none!important;font:600 .66rem/1.5 var(--f-body)!important;letter-spacing:.22em;text-transform:uppercase;color:#8a6a2c!important}
+.scope p{justify-self:auto!important;text-align:center!important;max-width:none!important;font:600 .66rem/1.5 var(--f-body)!important;letter-spacing:.22em;text-transform:uppercase;color:#88682b!important}
 
 
 /* cubes with photo backgrounds */
@@ -548,7 +548,7 @@ footer .wrap{gap:1.6rem}
 /* tile overlay tuned so photos read */
 .cube::after{background:linear-gradient(180deg,rgba(10,17,33,.04) 0%,rgba(10,17,33,.22) 34%,rgba(10,17,33,.82) 66%,rgba(10,17,33,.96) 100%)!important}
 /* About stats on a Mumbai-to-Dubai skyline */
-#about .stats{position:relative;border-radius:8px;overflow:hidden;padding:1.7rem .4rem;background:url(svc/uae-india.jpg) center/cover;box-shadow:0 18px 40px -24px rgba(9,14,28,.55);border:1px solid rgba(197,160,89,.45)}
+#about .stats{position:relative;border-radius:8px;overflow:hidden;padding:1.7rem .4rem;background:url(svc/uae-india.webp) center/cover;box-shadow:0 18px 40px -24px rgba(9,14,28,.55);border:1px solid rgba(197,160,89,.45)}
 #about .stats::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,17,33,.55) 0%,rgba(10,17,33,.82) 100%)}
 #about .stats::after{content:none;display:none;position:absolute;left:0;right:0;top:.6rem;text-align:center;font:600 .6rem/1 var(--f-body);letter-spacing:.3em;text-transform:uppercase;color:rgba(233,197,138,.85)}
 #about .stats div{position:relative;z-index:1;border-left-color:rgba(233,197,138,.55)}
@@ -741,7 +741,7 @@ footer .wrap{gap:1.6rem}
 
 
 /* FAQ: navy velvet over a client consultation, white question cards */
-#faq{position:relative;isolation:isolate;color:#f1f5f9;background:var(--vgrain) 0 0/160px 160px repeat,radial-gradient(120% 90% at 50% 0%,rgba(112,138,200,.2) 0%,rgba(112,138,200,0) 60%),linear-gradient(180deg,rgba(10,19,41,.72) 0%,rgba(8,15,34,.86) 45%,rgba(6,12,29,.94) 100%),url(svc/faq.jpg) center 30%/cover no-repeat;border-block:1px solid rgba(197,160,89,.35)}
+#faq{position:relative;isolation:isolate;color:#f1f5f9;background:var(--vgrain) 0 0/160px 160px repeat,radial-gradient(120% 90% at 50% 0%,rgba(112,138,200,.2) 0%,rgba(112,138,200,0) 60%),linear-gradient(180deg,rgba(10,19,41,.72) 0%,rgba(8,15,34,.86) 45%,rgba(6,12,29,.94) 100%),url(svc/faq.webp) center 30%/cover no-repeat;border-block:1px solid rgba(197,160,89,.35)}
 #faq .head .eyebrow{color:#e9c58a}
 #faq .head h2{color:#ffffff;text-shadow:0 2px 18px rgba(0,0,0,.45)}
 #faq .head .lead{color:#c9d2de}
@@ -1046,11 +1046,11 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
   background-position:0 0,0 0,0 0,0 0,0 0!important}
 #ptdlg .einfo{box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 18px 40px -26px rgba(9,14,28,.6)}
 #ptdlg .fbtns{display:flex}#ptf .ok-msg{grid-column:1/-1}
-</style>
+@media(max-width:700px){.hero{background-image:linear-gradient(0deg,rgba(9,14,28,.88) 0%,rgba(9,14,28,.5) 55%,rgba(9,14,28,.15) 100%),url("hero-800.webp")}}nav .soc{position:relative}nav .soc::before{content:"";position:absolute;left:0;right:0;top:50%;height:44px;transform:translateY(-50%)}</style>
 </head>
 <body>
 <nav class="band"><div class="wrap">
-  <a class="brand" href="#home"><img src="logo.png" width="587" height="180" alt="Amol Bora Real Estate Valuation Services L.L.C."></a>
+  <a class="brand" href="#home"><img src="logo.webp" width="587" height="180" alt="Amol Bora Real Estate Valuation Services L.L.C."></a>
   <a class="l" href="#services">Services</a><a class="l" href="#why">Why us</a><a class="l" href="#about">About</a><a class="l" href="#faq">FAQ</a><a class="l" href="/insights/" data-track="nav_insights">Market Insights</a>
   <a class="soc ph" href="tel:+971581143194" aria-label="Call us on +971 58 114 3194" title="Call +971 58 114 3194" data-track="nav_call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a>
   <a class="soc em" href="mailto:valuations@amolbora.ae" aria-label="Email valuations@amolbora.ae" title="valuations@amolbora.ae" data-track="nav_email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a>
@@ -1059,6 +1059,7 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
   <a class="btn sm top" href="#contact" data-track="nav_request">Request a valuation</a>
 </div>
 </nav>
+<main id="main">
 
 <header id="home" class="hero band"><div class="wrap">
   <ul class="hlinks" aria-label="Go to section"><li><a href="#services">Services</a></li><li><a href="#why">Why us</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
@@ -1083,22 +1084,22 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
 <section class="clients band" aria-label="Clients of our India practice"><div class="wrap">
   <span class="lbl">Trusted in India by banks, insurers and courts</span>
   <div class="marquee"><div class="track">
-    <img class="wide" src="logos/standard-chartered.jpg" alt="Standard Chartered" width="371" height="140" loading="lazy" decoding="async">
-    <img class="wide" src="logos/edelweiss-bank.jpg" alt="Edelweiss Bank" width="622" height="140" loading="lazy" decoding="async">
-    <img class="wide" src="logos/aditya-birla-finance.jpg" alt="Aditya Birla Finance" width="667" height="140" loading="lazy" decoding="async">
-    <img src="logos/oriental-insurance.jpg" alt="The Oriental Insurance Co. Ltd" width="137" height="140" loading="lazy" decoding="async">
-    <img src="logos/indian-oil.jpg" alt="Indian Oil Corporation Ltd." width="101" height="140" loading="lazy" decoding="async">
-    <img src="logos/high-court-mumbai.jpg" alt="High Court Mumbai" width="96" height="140" loading="lazy" decoding="async">
-    <img src="logos/national-insurance.jpg" alt="National Insurance Co. Ltd" width="132" height="140" loading="lazy" decoding="async">
-    <img src="logos/new-india-assurance.jpg" alt="New India Assurance Co. Ltd" width="117" height="140" loading="lazy" decoding="async">
-    <img class="wide" src="logos/standard-chartered.jpg" alt="" aria-hidden="true" width="371" height="140" loading="lazy" decoding="async">
-    <img class="wide" src="logos/edelweiss-bank.jpg" alt="" aria-hidden="true" width="622" height="140" loading="lazy" decoding="async">
-    <img class="wide" src="logos/aditya-birla-finance.jpg" alt="" aria-hidden="true" width="667" height="140" loading="lazy" decoding="async">
-    <img src="logos/oriental-insurance.jpg" alt="" aria-hidden="true" width="137" height="140" loading="lazy" decoding="async">
-    <img src="logos/indian-oil.jpg" alt="" aria-hidden="true" width="101" height="140" loading="lazy" decoding="async">
-    <img src="logos/high-court-mumbai.jpg" alt="" aria-hidden="true" width="96" height="140" loading="lazy" decoding="async">
-    <img src="logos/national-insurance.jpg" alt="" aria-hidden="true" width="132" height="140" loading="lazy" decoding="async">
-    <img src="logos/new-india-assurance.jpg" alt="" aria-hidden="true" width="117" height="140" loading="lazy" decoding="async">
+    <img class="wide" src="logos/standard-chartered.webp" alt="Standard Chartered" width="371" height="140" loading="lazy" decoding="async">
+    <img class="wide" src="logos/edelweiss-bank.webp" alt="Edelweiss Bank" width="622" height="140" loading="lazy" decoding="async">
+    <img class="wide" src="logos/aditya-birla-finance.webp" alt="Aditya Birla Finance" width="667" height="140" loading="lazy" decoding="async">
+    <img src="logos/oriental-insurance.webp" alt="The Oriental Insurance Co. Ltd" width="137" height="140" loading="lazy" decoding="async">
+    <img src="logos/indian-oil.webp" alt="Indian Oil Corporation Ltd." width="101" height="140" loading="lazy" decoding="async">
+    <img src="logos/high-court-mumbai.webp" alt="High Court Mumbai" width="96" height="140" loading="lazy" decoding="async">
+    <img src="logos/national-insurance.webp" alt="National Insurance Co. Ltd" width="132" height="140" loading="lazy" decoding="async">
+    <img src="logos/new-india-assurance.webp" alt="New India Assurance Co. Ltd" width="117" height="140" loading="lazy" decoding="async">
+    <img class="wide" src="logos/standard-chartered.webp" alt="" aria-hidden="true" width="371" height="140" loading="lazy" decoding="async">
+    <img class="wide" src="logos/edelweiss-bank.webp" alt="" aria-hidden="true" width="622" height="140" loading="lazy" decoding="async">
+    <img class="wide" src="logos/aditya-birla-finance.webp" alt="" aria-hidden="true" width="667" height="140" loading="lazy" decoding="async">
+    <img src="logos/oriental-insurance.webp" alt="" aria-hidden="true" width="137" height="140" loading="lazy" decoding="async">
+    <img src="logos/indian-oil.webp" alt="" aria-hidden="true" width="101" height="140" loading="lazy" decoding="async">
+    <img src="logos/high-court-mumbai.webp" alt="" aria-hidden="true" width="96" height="140" loading="lazy" decoding="async">
+    <img src="logos/national-insurance.webp" alt="" aria-hidden="true" width="132" height="140" loading="lazy" decoding="async">
+    <img src="logos/new-india-assurance.webp" alt="" aria-hidden="true" width="117" height="140" loading="lazy" decoding="async">
   </div></div>
 </div></section>
 
@@ -1139,16 +1140,16 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
 <linearGradient id="aBgW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f7f9fc"/></linearGradient>
 <linearGradient id="aNS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7486a6"/><stop offset="1" stop-color="#34466a"/></linearGradient>
 </defs></svg>
-    <article class="cube" data-m="1"><span class="cb-bg cb-ill"><img src="svc2/golden-visa-valuation-dubai-1120.jpg" srcset="svc2/golden-visa-valuation-dubai-640.jpg 640w, svc2/golden-visa-valuation-dubai-1120.jpg 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="A family holding their Golden Visa property valuation in a Dubai Marina apartment" loading="lazy" decoding="async"></span><span class="cb-n">01</span><span class="cb-n cb-nm" aria-hidden="true">01</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8 17h8"/></svg></span><h3>Golden Visa valuation</h3><p>DLD-accepted certificates, uploaded to the DLD portal within 15–20 min.</p><a class="cb-link" href="/golden-visa-valuation/" data-track="home_service_golden-visa-valuation" aria-label="Golden Visa valuation – see details and request a valuation"></a></article>
-    <article class="cube" data-m="3"><span class="cb-bg cb-ill"><img src="svc2/mortgage-loan-against-property-valuation-1120.jpg" srcset="svc2/mortgage-loan-against-property-valuation-640.jpg 640w, svc2/mortgage-loan-against-property-valuation-1120.jpg 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Clients reviewing a mortgage valuation report with a valuer in Dubai" loading="lazy" decoding="async"></span><span class="cb-n">02</span><span class="cb-n cb-nm" aria-hidden="true">03</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><circle cx="10.5" cy="14.5" r="2"/><path d="M12.4 14.5H16M14.5 14.5v1.8"/></svg></span><h3>Mortgage & loan against property</h3><p>Bank-ready collateral reports for home loans, refinancing and loan-book revaluation.</p><a class="cb-link" href="/mortgage-valuation/" data-track="home_service_mortgage-valuation" aria-label="Mortgage &amp; loan against property – see details and request a valuation"></a></article>
-    <article class="cube" data-m="2"><span class="cb-bg cb-ill"><img src="svc2/gifting-inheritance-probate-valuation-1120.jpg" srcset="svc2/gifting-inheritance-probate-valuation-640.jpg 640w, svc2/gifting-inheritance-probate-valuation-1120.jpg 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="A family passing on a property in Dubai, supported by a gifting and inheritance valuation" loading="lazy" decoding="async"></span><span class="cb-n">03</span><span class="cb-n cb-nm" aria-hidden="true">02</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="1"/><path d="M3 9h18M12 9v11"/><path d="M12 9c-1.5-3-5-3.5-5-1s5 1 5 1zm0 0c1.5-3 5-3.5 5-1s-5 1-5 1z"/></svg></span><h3>Gifting, inheritance & probate</h3><p>Certificates for gifting, family transfers, estates and probate.</p><a class="cb-link" href="/gifting-inheritance-valuation/" data-track="home_service_gifting-inheritance-valuation" aria-label="Gifting, inheritance &amp; probate – see details and request a valuation"></a></article>
-    <article class="cube" data-m="4"><span class="cb-bg cb-ill"><img src="svc2/reinstatement-valuation-study-1120.jpg" srcset="svc2/reinstatement-valuation-study-640.jpg 640w, svc2/reinstatement-valuation-study-1120.jpg 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Valuers on site in Downtown Dubai measuring a building for a reinstatement cost study" loading="lazy" decoding="async"></span><span class="cb-n">04</span><span class="cb-n cb-nm" aria-hidden="true">04</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10l8-6 8 6v10z"/><path d="M9 20v-5h6v5"/><path d="M17 3.5a4 4 0 0 1 3.5 3.5M20.5 3.5v3.5H17"/></svg></span><h3>Reinstatement valuation study</h3><p>The cost to rebuild, for insurance cover and lender requirements.</p><a class="cb-link" href="/reinstatement-valuation/" data-track="home_service_reinstatement-valuation" aria-label="Reinstatement valuation study – see details and request a valuation"></a></article>
-    <article class="cube" data-m="6"><span class="cb-bg cb-ill"><img src="svc2/corporate-tax-ifrs-audit-valuation-1120.jpg" srcset="svc2/corporate-tax-ifrs-audit-valuation-640.jpg 640w, svc2/corporate-tax-ifrs-audit-valuation-1120.jpg 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Finance and audit teams reviewing a corporate tax and IFRS valuation in Dubai" loading="lazy" decoding="async"></span><span class="cb-n">05</span><span class="cb-n cb-nm" aria-hidden="true">06</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6"/><path d="m9 16 6-6"/><circle cx="9.5" cy="11" r=".8"/><circle cx="14.5" cy="15.5" r=".8"/></svg></span><h3>Corporate Tax, IFRS & audit</h3><p>Arm's length and fair value reports that stand up to the FTA and your auditor.</p><a class="cb-link" href="/corporate-tax-valuation/" data-track="home_service_corporate-tax-valuation" aria-label="Corporate Tax, IFRS &amp; audit – see details and request a valuation"></a></article>
-    <article class="cube" data-m="7"><span class="cb-bg cb-ill"><img src="svc2/litigation-dispute-support-valuation-1120.jpg" srcset="svc2/litigation-dispute-support-valuation-640.jpg 640w, svc2/litigation-dispute-support-valuation-1120.jpg 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Lawyers and a valuer reviewing evidence for a property dispute in Dubai" loading="lazy" decoding="async"></span><span class="cb-n">06</span><span class="cb-n cb-nm" aria-hidden="true">07</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10"/><path d="M4 7h16"/><path d="M6.5 7 4 13a3 3 0 0 0 5 0L6.5 7z"/><path d="M17.5 7 15 13a3 3 0 0 0 5 0l-2.5-6z"/></svg></span><h3>Litigation & dispute support</h3><p>Clear, evidence-based reports for arbitration and disputes.</p><a class="cb-link" href="/litigation-valuation/" data-track="home_service_litigation-valuation" aria-label="Litigation &amp; dispute support – see details and request a valuation"></a></article>
-    <article class="cube" data-m="5"><span class="cb-bg cb-ill"><img src="svc2/reserve-fund-study-dubai-1120.jpg" srcset="svc2/reserve-fund-study-dubai-640.jpg 640w, svc2/reserve-fund-study-dubai-1120.jpg 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Engineers inspecting rooftop cooling plant for a reserve fund study in Dubai" loading="lazy" decoding="async"></span><span class="cb-n">07</span><span class="cb-n cb-nm" aria-hidden="true">05</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V6l6-3v17"/><path d="M10 20V9h6v11"/><circle cx="18" cy="16" r="3"/></svg></span><h3>Reserve fund study</h3><p>Long-term repair and replacement plans that help owners' associations set a fair reserve fund.</p><a class="cb-link" href="/reserve-fund-study/" data-track="home_service_reserve-fund-study" aria-label="Reserve fund study – see details and request a valuation"></a></article>
-    <article class="cube" data-m="8"><span class="cb-bg cb-ill"><img src="svc2/portfolio-valuation-dubai-1120.jpg" srcset="svc2/portfolio-valuation-dubai-640.jpg 640w, svc2/portfolio-valuation-dubai-1120.jpg 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Aerial view of Dubai towers representing a property portfolio valuation" loading="lazy" decoding="async"></span><span class="cb-n">08</span><span class="cb-n cb-nm" aria-hidden="true">08</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 20V10l7-5 7 5v10"/><path d="M12 11v6M10 13.2c0-1 1-1.2 2-1.2s2 .3 2 1.1-1 1-2 1.1-2 .3-2 1.1 1 1.2 2 1.2 2-.2 2-1.2"/></svg></span><h3>Portfolio valuations</h3><p>Several properties valued together, to one standard and one deadline.</p><a class="cb-link" href="/portfolio-valuation/" data-track="home_service_portfolio-valuation" aria-label="Portfolio valuations – see details and request a valuation"></a></article>
-    <article class="cube" data-m="10"><span class="cb-bg cb-ill"><img src="svc2/business-equity-ma-valuation-1120.jpg" srcset="svc2/business-equity-ma-valuation-640.jpg 640w, svc2/business-equity-ma-valuation-1120.jpg 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Business owners agreeing an M&A deal backed by a business valuation in Dubai" loading="lazy" decoding="async"></span><span class="cb-n">09</span><span class="cb-n cb-nm" aria-hidden="true">10</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l5-3v14"/><path d="M9 20V4l6 3v13"/><path d="M15 20v-8l5 2v6"/><path d="M3 20h18"/></svg></span><h3>Business, equity & M&A</h3><p>Enterprise value, shares, goodwill and purchase price allocation.</p><a class="cb-link" href="/business-valuation/" data-track="home_service_business-valuation" aria-label="Business, equity &amp; M&amp;A – see details and request a valuation"></a></article>
-    <article class="cube" data-m="9"><span class="cb-bg cb-ill"><img src="svc2/plant-machinery-valuation-1120.jpg" srcset="svc2/plant-machinery-valuation-640.jpg 640w, svc2/plant-machinery-valuation-1120.jpg 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Valuers inspecting industrial machinery for a plant and machinery valuation in Dubai" loading="lazy" decoding="async"></span><span class="cb-n">10</span><span class="cb-n cb-nm" aria-hidden="true">09</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V6l6-3v17"/><path d="M10 20V9h6v11"/><circle cx="18" cy="16" r="3"/></svg></span><h3>Plant &amp; machinery valuation</h3><p>Machinery, equipment and industrial plant valued for lenders, insurers, audit and sale.</p><a class="cb-link" href="/plant-machinery-valuation/" data-track="home_service_plant-machinery-valuation" aria-label="Plant &amp; machinery valuation – see details and request a valuation"></a></article>
+    <article class="cube" data-m="1"><span class="cb-bg cb-ill"><img src="svc2/golden-visa-valuation-dubai-1120.webp" srcset="svc2/golden-visa-valuation-dubai-400.webp 400w, svc2/golden-visa-valuation-dubai-640.webp 640w, svc2/golden-visa-valuation-dubai-1120.webp 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="A family holding their Golden Visa property valuation in a Dubai Marina apartment" loading="lazy" decoding="async"></span><span class="cb-n">01</span><span class="cb-n cb-nm" aria-hidden="true">01</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8 17h8"/></svg></span><h3>Golden Visa valuation</h3><p>DLD-accepted certificates, uploaded to the DLD portal within 15–20 min.</p><a class="cb-link" href="/golden-visa-valuation/" data-track="home_service_golden-visa-valuation" aria-label="Golden Visa valuation – see details and request a valuation"></a></article>
+    <article class="cube" data-m="3"><span class="cb-bg cb-ill"><img src="svc2/mortgage-loan-against-property-valuation-1120.webp" srcset="svc2/mortgage-loan-against-property-valuation-400.webp 400w, svc2/mortgage-loan-against-property-valuation-640.webp 640w, svc2/mortgage-loan-against-property-valuation-1120.webp 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Clients reviewing a mortgage valuation report with a valuer in Dubai" loading="lazy" decoding="async"></span><span class="cb-n">02</span><span class="cb-n cb-nm" aria-hidden="true">03</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><circle cx="10.5" cy="14.5" r="2"/><path d="M12.4 14.5H16M14.5 14.5v1.8"/></svg></span><h3>Mortgage & loan against property</h3><p>Bank-ready collateral reports for home loans, refinancing and loan-book revaluation.</p><a class="cb-link" href="/mortgage-valuation/" data-track="home_service_mortgage-valuation" aria-label="Mortgage &amp; loan against property – see details and request a valuation"></a></article>
+    <article class="cube" data-m="2"><span class="cb-bg cb-ill"><img src="svc2/gifting-inheritance-probate-valuation-1120.webp" srcset="svc2/gifting-inheritance-probate-valuation-400.webp 400w, svc2/gifting-inheritance-probate-valuation-640.webp 640w, svc2/gifting-inheritance-probate-valuation-1120.webp 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="A family passing on a property in Dubai, supported by a gifting and inheritance valuation" loading="lazy" decoding="async"></span><span class="cb-n">03</span><span class="cb-n cb-nm" aria-hidden="true">02</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="1"/><path d="M3 9h18M12 9v11"/><path d="M12 9c-1.5-3-5-3.5-5-1s5 1 5 1zm0 0c1.5-3 5-3.5 5-1s-5 1-5 1z"/></svg></span><h3>Gifting, inheritance & probate</h3><p>Certificates for gifting, family transfers, estates and probate.</p><a class="cb-link" href="/gifting-inheritance-valuation/" data-track="home_service_gifting-inheritance-valuation" aria-label="Gifting, inheritance &amp; probate – see details and request a valuation"></a></article>
+    <article class="cube" data-m="4"><span class="cb-bg cb-ill"><img src="svc2/reinstatement-valuation-study-1120.webp" srcset="svc2/reinstatement-valuation-study-400.webp 400w, svc2/reinstatement-valuation-study-640.webp 640w, svc2/reinstatement-valuation-study-1120.webp 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Valuers on site in Downtown Dubai measuring a building for a reinstatement cost study" loading="lazy" decoding="async"></span><span class="cb-n">04</span><span class="cb-n cb-nm" aria-hidden="true">04</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10l8-6 8 6v10z"/><path d="M9 20v-5h6v5"/><path d="M17 3.5a4 4 0 0 1 3.5 3.5M20.5 3.5v3.5H17"/></svg></span><h3>Reinstatement valuation study</h3><p>The cost to rebuild, for insurance cover and lender requirements.</p><a class="cb-link" href="/reinstatement-valuation/" data-track="home_service_reinstatement-valuation" aria-label="Reinstatement valuation study – see details and request a valuation"></a></article>
+    <article class="cube" data-m="6"><span class="cb-bg cb-ill"><img src="svc2/corporate-tax-ifrs-audit-valuation-1120.webp" srcset="svc2/corporate-tax-ifrs-audit-valuation-400.webp 400w, svc2/corporate-tax-ifrs-audit-valuation-640.webp 640w, svc2/corporate-tax-ifrs-audit-valuation-1120.webp 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Finance and audit teams reviewing a corporate tax and IFRS valuation in Dubai" loading="lazy" decoding="async"></span><span class="cb-n">05</span><span class="cb-n cb-nm" aria-hidden="true">06</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6"/><path d="m9 16 6-6"/><circle cx="9.5" cy="11" r=".8"/><circle cx="14.5" cy="15.5" r=".8"/></svg></span><h3>Corporate Tax, IFRS & audit</h3><p>Arm's length and fair value reports that stand up to the FTA and your auditor.</p><a class="cb-link" href="/corporate-tax-valuation/" data-track="home_service_corporate-tax-valuation" aria-label="Corporate Tax, IFRS &amp; audit – see details and request a valuation"></a></article>
+    <article class="cube" data-m="7"><span class="cb-bg cb-ill"><img src="svc2/litigation-dispute-support-valuation-1120.webp" srcset="svc2/litigation-dispute-support-valuation-400.webp 400w, svc2/litigation-dispute-support-valuation-640.webp 640w, svc2/litigation-dispute-support-valuation-1120.webp 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Lawyers and a valuer reviewing evidence for a property dispute in Dubai" loading="lazy" decoding="async"></span><span class="cb-n">06</span><span class="cb-n cb-nm" aria-hidden="true">07</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10"/><path d="M4 7h16"/><path d="M6.5 7 4 13a3 3 0 0 0 5 0L6.5 7z"/><path d="M17.5 7 15 13a3 3 0 0 0 5 0l-2.5-6z"/></svg></span><h3>Litigation & dispute support</h3><p>Clear, evidence-based reports for arbitration and disputes.</p><a class="cb-link" href="/litigation-valuation/" data-track="home_service_litigation-valuation" aria-label="Litigation &amp; dispute support – see details and request a valuation"></a></article>
+    <article class="cube" data-m="5"><span class="cb-bg cb-ill"><img src="svc2/reserve-fund-study-dubai-1120.webp" srcset="svc2/reserve-fund-study-dubai-400.webp 400w, svc2/reserve-fund-study-dubai-640.webp 640w, svc2/reserve-fund-study-dubai-1120.webp 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Engineers inspecting rooftop cooling plant for a reserve fund study in Dubai" loading="lazy" decoding="async"></span><span class="cb-n">07</span><span class="cb-n cb-nm" aria-hidden="true">05</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V6l6-3v17"/><path d="M10 20V9h6v11"/><circle cx="18" cy="16" r="3"/></svg></span><h3>Reserve fund study</h3><p>Long-term repair and replacement plans that help owners' associations set a fair reserve fund.</p><a class="cb-link" href="/reserve-fund-study/" data-track="home_service_reserve-fund-study" aria-label="Reserve fund study – see details and request a valuation"></a></article>
+    <article class="cube" data-m="8"><span class="cb-bg cb-ill"><img src="svc2/portfolio-valuation-dubai-1120.webp" srcset="svc2/portfolio-valuation-dubai-400.webp 400w, svc2/portfolio-valuation-dubai-640.webp 640w, svc2/portfolio-valuation-dubai-1120.webp 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Aerial view of Dubai towers representing a property portfolio valuation" loading="lazy" decoding="async"></span><span class="cb-n">08</span><span class="cb-n cb-nm" aria-hidden="true">08</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 20V10l7-5 7 5v10"/><path d="M12 11v6M10 13.2c0-1 1-1.2 2-1.2s2 .3 2 1.1-1 1-2 1.1-2 .3-2 1.1 1 1.2 2 1.2 2-.2 2-1.2"/></svg></span><h3>Portfolio valuations</h3><p>Several properties valued together, to one standard and one deadline.</p><a class="cb-link" href="/portfolio-valuation/" data-track="home_service_portfolio-valuation" aria-label="Portfolio valuations – see details and request a valuation"></a></article>
+    <article class="cube" data-m="10"><span class="cb-bg cb-ill"><img src="svc2/business-equity-ma-valuation-1120.webp" srcset="svc2/business-equity-ma-valuation-400.webp 400w, svc2/business-equity-ma-valuation-640.webp 640w, svc2/business-equity-ma-valuation-1120.webp 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Business owners agreeing an M&A deal backed by a business valuation in Dubai" loading="lazy" decoding="async"></span><span class="cb-n">09</span><span class="cb-n cb-nm" aria-hidden="true">10</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l5-3v14"/><path d="M9 20V4l6 3v13"/><path d="M15 20v-8l5 2v6"/><path d="M3 20h18"/></svg></span><h3>Business, equity & M&A</h3><p>Enterprise value, shares, goodwill and purchase price allocation.</p><a class="cb-link" href="/business-valuation/" data-track="home_service_business-valuation" aria-label="Business, equity &amp; M&amp;A – see details and request a valuation"></a></article>
+    <article class="cube" data-m="9"><span class="cb-bg cb-ill"><img src="svc2/plant-machinery-valuation-1120.webp" srcset="svc2/plant-machinery-valuation-400.webp 400w, svc2/plant-machinery-valuation-640.webp 640w, svc2/plant-machinery-valuation-1120.webp 1120w" sizes="(max-width:700px) 50vw, 400px" width="1120" height="630" alt="Valuers inspecting industrial machinery for a plant and machinery valuation in Dubai" loading="lazy" decoding="async"></span><span class="cb-n">10</span><span class="cb-n cb-nm" aria-hidden="true">09</span><span class="cb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V6l6-3v17"/><path d="M10 20V9h6v11"/><circle cx="18" cy="16" r="3"/></svg></span><h3>Plant &amp; machinery valuation</h3><p>Machinery, equipment and industrial plant valued for lenders, insurers, audit and sale.</p><a class="cb-link" href="/plant-machinery-valuation/" data-track="home_service_plant-machinery-valuation" aria-label="Plant &amp; machinery valuation – see details and request a valuation"></a></article>
   </div>
 </div></section>
 
@@ -1209,7 +1210,7 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
   </div>
   <div class="lead2">
   <div class="lead-card">
-    <img class="av" src="team/amol.jpg" width="320" height="320" alt="Dr. Amol Bora" loading="lazy">
+    <img class="av" src="team/amol.webp" width="320" height="320" alt="Dr. Amol Bora" loading="lazy">
     <div>
       <h3>Dr. Amol Bora, Ph.D., MRICS</h3>
       <p class="role">Founder and Chairman</p>
@@ -1218,7 +1219,7 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
     </div>
   </div>
   <div class="lead-card">
-    <img class="av" src="team/pranav.jpg" width="320" height="320" alt="Pranav Bora" loading="lazy">
+    <img class="av" src="team/pranav.webp" width="320" height="320" alt="Pranav Bora" loading="lazy">
     <div>
       <h3>Pranav Bora, MRICS</h3>
       <p class="role">CEO &amp; Managing Director</p>
@@ -1229,7 +1230,7 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
   </div>
   <div class="team">
     <div class="lead-card">
-      <img class="av" src="team/nidhi.jpg" width="320" height="320" alt="Nidhi Surana Bora" loading="lazy">
+      <img class="av" src="team/nidhi.webp" width="320" height="320" alt="Nidhi Surana Bora" loading="lazy">
       <div>
         <h3>Nidhi Surana Bora</h3>
         <p class="role">Chief Operating Officer <a class="li-ic" href="https://www.linkedin.com/in/nidhi-surana-bora-726279157/" target="_blank" rel="noopener" aria-label="Nidhi Surana Bora on LinkedIn" title="Nidhi Surana Bora on LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></p>
@@ -1237,7 +1238,7 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
       </div>
     </div>
     <div class="lead-card">
-      <img class="av" src="team/advait.jpg" width="320" height="320" alt="Advait Hisaria" loading="lazy">
+      <img class="av" src="team/advait.webp" width="320" height="320" alt="Advait Hisaria" loading="lazy">
       <div>
         <h3>Advait Hisaria</h3>
         <p class="role">Partner (Valuations) <a class="li-ic" href="https://www.linkedin.com/in/advait-hisaria-966880139/" target="_blank" rel="noopener" aria-label="Advait Hisaria on LinkedIn" title="Advait Hisaria on LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></p>
@@ -1245,7 +1246,7 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
       </div>
     </div>
     <div class="lead-card">
-      <img class="av" src="team/parag.jpg" width="320" height="320" alt="Parag Kulkarni" loading="lazy">
+      <img class="av" src="team/parag.webp" width="320" height="320" alt="Parag Kulkarni" loading="lazy">
       <div>
         <h3>Parag Kulkarni, MRICS</h3>
         <p class="role">Consultant (Business Valuations)</p>
@@ -1388,7 +1389,7 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
 <dialog id="pdlg" aria-labelledby="pdlg-t">
   <form id="pf" novalidate><input type="checkbox" name="botcheck" class="hpf" tabindex="-1" autocomplete="off" aria-hidden="true">
     <button class="x" type="button" aria-label="Close">&times;</button>
-    <img src="logo.png" width="587" height="180" alt="Amol Bora Real Estate Valuation Services L.L.C." loading="lazy">
+    <img src="logo.webp" width="587" height="180" alt="Amol Bora Real Estate Valuation Services L.L.C." loading="lazy">
     <h2 id="pdlg-t">Download our company profile</h2>
     <p class="sub">Our services, credentials and leadership in one PDF. Enter your details and the download starts straight away.</p>
     <label for="pn">Full name *<input id="pn" autocomplete="name" maxlength="80" required></label>
@@ -1424,9 +1425,10 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
     <span class="v-tag"><b>Tamani Arts Tower</b><span>Business Bay, Dubai</span><em>View on Google Maps</em></span>
   </a>
 </div></section>
+</main>
 <footer class="band"><div class="wrap">
   <div class="fgrid">
-    <div class="fbrand"><img src="logo.png" width="587" height="180" loading="lazy" alt="Amol Bora Real Estate Valuation Services L.L.C."></div>
+    <div class="fbrand"><img src="logo.webp" width="587" height="180" loading="lazy" alt="Amol Bora Real Estate Valuation Services L.L.C."></div>
     <div class="fcol">
       <h3>Services</h3>
       <ul><li><a href="#services">Valuation certificates</a></li><li><a href="#services">Mortgage &amp; collateral</a></li><li><a href="#services">Reserve fund studies</a></li><li><a href="#services">Tax, audit &amp; litigation</a></li><li><a href="#services">Business &amp; equity</a></li>
