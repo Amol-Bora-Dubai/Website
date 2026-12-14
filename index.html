@@ -875,23 +875,19 @@ header.hero .led{font-size:clamp(.96rem,1.25vw,1.1rem)!important}
 @media(max-width:360px){header.hero .hlinks{gap:.3rem!important}header.hero .hlinks a{padding:.32rem .42rem!important;font-size:.64rem!important;letter-spacing:.03em}}
 
 /* floating "request a valuation" launcher, bottom right */
-.abq{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:flex-end;gap:.7rem;pointer-events:none}
+.abq{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:16px;z-index:40;display:flex;pointer-events:none;transition:opacity .2s,transform .2s}
 .abq>*{pointer-events:auto}
-.abq-btn{position:relative;flex:none;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;text-decoration:none;color:#fff;background:radial-gradient(circle at 30% 25%,#a52a2a 0%,#8b1e1e 55%,#6d1414 100%);border:2px solid #c5a059;box-shadow:0 10px 26px -8px rgba(9,14,28,.55),0 0 0 4px rgba(197,160,89,.18);transition:transform .2s,box-shadow .2s}
-.abq-btn:hover,.abq-btn:focus-visible{transform:translateY(-2px) scale(1.04);box-shadow:0 14px 30px -8px rgba(9,14,28,.6),0 0 0 6px rgba(197,160,89,.25)}
-.abq-btn svg{width:28px;height:28px}
+.abq.abq-hide{opacity:0;transform:translateY(10px)}
+.abq.abq-hide>*{pointer-events:none}
+.abq.abq-hide:focus-within{opacity:1;transform:none}
+.abq.abq-hide:focus-within>*{pointer-events:auto}
+.abq-btn{position:relative;flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;text-decoration:none;color:#fff;background:radial-gradient(circle at 30% 25%,#a52a2a 0%,#8b1e1e 55%,#6d1414 100%);border:2px solid #c5a059;box-shadow:0 8px 20px -8px rgba(9,14,28,.55),0 0 0 3px rgba(197,160,89,.18);transition:transform .2s,box-shadow .2s}
+.abq-btn:hover,.abq-btn:focus-visible{transform:translateY(-2px) scale(1.04);box-shadow:0 12px 24px -8px rgba(9,14,28,.6),0 0 0 5px rgba(197,160,89,.25)}
+.abq-btn svg{width:21px;height:21px}
 .abq-btn::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid #c5a059;opacity:0;animation:fabPulse 3.2s ease-out infinite}
 @keyframes fabPulse{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(1.45);opacity:0}}
-.abq-tip{position:relative;max-width:250px;margin-bottom:6px;padding:.85rem 2.2rem .9rem 1rem;background:#fff;color:#2c3540;border:1px solid #e7dfd0;border-top:3px solid #c5a059;border-radius:8px;box-shadow:0 16px 36px -14px rgba(9,14,28,.45);font:400 .84rem/1.45 var(--f-body);opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s;visibility:hidden}
-.abq-tip.show{opacity:1;transform:none;visibility:visible}
-.abq-tip b{display:block;font:700 .92rem/1.25 var(--f-head);letter-spacing:.03em;color:#2c3540;margin-bottom:.2rem}
-.abq-tip a{display:inline-block;margin-top:.45rem;font:italic 600 .98rem/1.2 var(--f-accent);color:#8b1e1e;text-decoration:none;border-bottom:1px solid #c5a059}
-.abq-tip a:hover{color:#6d1414}
-.abq-tip::after{content:"";position:absolute;right:-7px;bottom:20px;width:12px;height:12px;background:#fff;border-right:1px solid #e7dfd0;border-top:1px solid #e7dfd0;transform:rotate(45deg)}
-.abq-x{position:absolute;top:.35rem;right:.35rem;width:28px;height:28px;border:0;background:transparent;color:#8a94a3;font-size:1.2rem;line-height:1;cursor:pointer;border-radius:4px}
-.abq-x:hover{background:#f4efe6;color:#2c3540}
-@media(max-width:600px){.abq{right:calc(12px + env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));gap:.5rem}.abq-btn{width:54px;height:54px}.abq-btn svg{width:24px;height:24px}.abq-tip{max-width:200px;font-size:.78rem;padding:.7rem 2rem .75rem .85rem}.abq-tip b{font-size:.84rem}}
-@media(prefers-reduced-motion:reduce){.abq-btn::after{animation:none;display:none}.abq-tip{transition:none}}
+@media(max-width:600px){.abq{right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px))}}
+@media(prefers-reduced-motion:reduce){.abq,.abq-btn{transition:none}.abq-btn::after{animation:none;display:none}}
 @media print{.abq{display:none}}
 
 /* leadership: three team cards in one row on laptops; on tablets two, with the third centred below */
@@ -1683,26 +1679,38 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
 
 
 <div class="abq" aria-label="Request a valuation">
-  <div class="abq-tip" id="fabTip" role="status">
-    <button class="abq-x" type="button" aria-label="Close message">&times;</button>
-    <b>Need a valuation?</b>
-    Tell us the property and purpose. Your valuer replies with a fixed quote.
-    <br><a href="#contact" data-title="Request a valuation" data-track="fab_tip_request">Request a valuation</a>
-  </div>
   <a class="abq-btn" href="#contact" data-title="Request a valuation" data-track="fab_request" aria-label="Request a valuation" title="Request a valuation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12.2a7.8 7.8 0 0 1-11.6 6.8L4 20l1.1-4.2A7.8 7.8 0 1 1 20 12.2z"/><path d="M8.6 12.2h.01M12.2 12.2h.01M15.8 12.2h.01" stroke-width="2.4"/></svg></a>
 </div>
-<script>
+<script id="abq-js">
+/* floating button: stays out of the way (scrolling down, top of page, footer or form on screen) */
 (function(){
-  var tip=document.getElementById('fabTip'); if(!tip) return;
-  var seen=false; try{seen=sessionStorage.getItem('abFabTip')==='1';}catch(e){}
-  function hide(){tip.classList.remove('show');try{sessionStorage.setItem('abFabTip','1');}catch(e){}}
-  tip.querySelector('.abq-x').addEventListener('click',hide);
-  tip.querySelector('a').addEventListener('click',hide);
-  document.querySelector('.abq-btn').addEventListener('click',hide);
-  if(!seen) setTimeout(function(){tip.classList.add('show');},4000);
+  var w=document.querySelector('.abq'); if(!w) return;
+  var down=false,foot=false,form=false,lastY=window.pageYOffset,timer=0;
+  function dlgOpen(){return !!document.querySelector('dialog[open]');}
+  function update(){
+    var top=window.pageYOffset<window.innerHeight*0.9;
+    w.classList.toggle('abq-hide',down||top||foot||form||dlgOpen());
+  }
+  window.addEventListener('scroll',function(){
+    var y=window.pageYOffset;
+    if(y>lastY+4) down=true; else if(y<lastY-4) down=false;
+    lastY=y; clearTimeout(timer);
+    timer=setTimeout(function(){down=false;update();},1200);
+    update();
+  },{passive:true});
+  window.addEventListener('resize',update,{passive:true});
+  if('IntersectionObserver' in window){
+    var f=document.querySelector('footer');
+    if(f) new IntersectionObserver(function(e){foot=e[0].isIntersecting;update();}).observe(f);
+    var vis=new Set();
+    var fo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)vis.add(e.target);else vis.delete(e.target);});form=vis.size>0;update();});
+    document.querySelectorAll('#contact,.contact,#request,section form,main form').forEach(function(el){if(!el.closest('dialog'))fo.observe(el);});
+  }
+  document.querySelectorAll('dialog').forEach(function(d){d.addEventListener('close',update);});
+  new MutationObserver(update).observe(document.body,{subtree:true,attributes:true,attributeFilter:['open']});
+  update();
 })();
 </script>
-
 <script>
 /* partnership enquiry pop-up */
 (function(){
