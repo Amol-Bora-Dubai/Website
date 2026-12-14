@@ -1,5 +1,53 @@
 [
   {
+    "slug": "dubai-property-market-brief-14-december-2026",
+    "title": "Dubai property prices edge up as court voids unregistered sale",
+    "type": "News",
+    "date": "2026-12-14",
+    "summary": "REIDIN shows Dubai property prices up 0.55% in November as rents dip, a court voids an off-plan sale missing from the register, and EIBOR rises after the rate hike.",
+    "description": "Dubai property prices rose 0.55% in November on REIDIN's index as rents dipped; a court voids an unregistered off-plan sale; EIBOR rises after the rate hike.",
+    "keyword": "dubai property prices",
+    "service": "News",
+    "sources": [
+      {
+        "title": "Gulf News – Dubai court orders developer to refund Dh416,466 over unregistered villa sale (12 December 2026)",
+        "url": "https://gulfnews.com/uae/dubai/dubai-court-orders-developer-to-refund-dh416466-over-unregistered-villa-sale-1.500780874"
+      },
+      {
+        "title": "Gulf Today – Dubai Court orders off-plan villa sale contract to be void (11 December 2026)",
+        "url": "https://www.gulftoday.ae/news/2026/12/11/dubai-court-orders-off-plan-villa-sale-contract-to-be-void"
+      },
+      {
+        "title": "Khaleej Times – Dubai off-plan property buyers protected by Oqood registration, SPA safeguards",
+        "url": "https://www.khaleejtimes.com/uae/legal/dubai-off-plan-property-buyers-protected-by-oqood-registration-spa"
+      },
+      {
+        "title": "REIDIN – UAE Residential Property Price Report, November 2026 (Edition 216)",
+        "url": "https://reidin.com/uae-residential-property-price-report-november-2026-results-edition-216/"
+      },
+      {
+        "title": "Central Bank of the UAE – key interest rates",
+        "url": "https://centralbank.ae/umbraco/Surface/InterestRate/GetKeyInterestRate"
+      },
+      {
+        "title": "MortgageCompare – EIBOR rates",
+        "url": "https://mortgagecompare.ae/eibor.html"
+      },
+      {
+        "title": "FCMB – EIBOR rates today",
+        "url": "https://fcmb.ae/eibor-rate-today"
+      },
+      {
+        "title": "Gulf News – Dubai population nears 4.85 million after adding nearly 267,000 residents in 2026",
+        "url": "https://gulfnews.com/uae/dubai-population-nears-485-million-after-adding-nearly-267000-residents-in-2026-1.500767766"
+      },
+      {
+        "title": "Gulf Today – Dubai's population reaches 4.85 million in November 2026",
+        "url": "https://www.gulftoday.ae/news/2026/12/01/dubais-population-reaches-485-million-in-november-2026"
+      }
+    ]
+  },
+  {
     "slug": "business-valuation-dubai-guide",
     "title": "Business valuation in Dubai: methods, uses and the report",
     "type": "Article",

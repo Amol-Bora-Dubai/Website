@@ -1,5 +1,5 @@
 {
-  "note": "Target keywords for www.amolbora.ae. Volumes from Google Keyword Planner, United Arab Emirates, Dec 2025 - Nov 2026 (ranges, as shown for accounts without active ad spend). News keywords are used by the Mon/Wed/Fri briefs; the rest are Article keywords. 'done' lists slugs already written for each.",
+  "note": "Target keywords for www.amolbora.ae. Volumes from Google Keyword Planner, United Arab Emirates, Dec 2025 - Nov 2026 (ranges, as shown for accounts without active ad spend). News keywords are used by the Mon/Wed/Fri briefs; the rest are Article keywords. 'done' lists slugs already written for each. Last weekly keyword refresh: 2026-12-14.",
   "keywords": [
     {
       "keyword": "dubai real estate news",
@@ -35,6 +35,7 @@
       "priority": 2,
       "article": "News briefs about monthly sales and prices: use in title/description when the brief covers prices. Also suitable for one Article: 'Dubai property prices: how to read the numbers and what they mean for your property's value'.",
       "done": [
+        "dubai-property-market-brief-14-december-2026",
         "dubai-property-market-brief-15-august-2026",
         "dubai-property-market-brief-17-october-2026"
       ]
@@ -264,6 +265,56 @@
       "done": [
         "reinstatement-cost-valuation-dubai"
       ]
+    },
+    {
+      "keyword": "golden visa 2 million property dubai",
+      "monthly_searches_uae": "not checked (web research 2026-12-14)",
+      "competition": "unknown",
+      "intent": "informational",
+      "service": "Golden Visa",
+      "priority": 3,
+      "article": "Explain the AED 2 million property threshold for the 10-year Golden Visa: which value counts, joint ownership, multiple properties, and the valuation/title deed evidence; also covers 'golden visa property requirements'.",
+      "done": []
+    },
+    {
+      "keyword": "golden visa mortgaged property dubai",
+      "monthly_searches_uae": "not checked (web research 2026-12-14)",
+      "competition": "unknown",
+      "intent": "informational",
+      "service": "Golden Visa",
+      "priority": 3,
+      "article": "Whether mortgaged and off-plan property can qualify for the Golden Visa, what the bank NOC and paid amount must show, and how valuation fits in.",
+      "done": []
+    },
+    {
+      "keyword": "bank valuation lower than purchase price dubai",
+      "monthly_searches_uae": "not checked (web research 2026-12-14)",
+      "competition": "unknown",
+      "intent": "informational",
+      "service": "Mortgage",
+      "priority": 3,
+      "article": "What happens when the bank's valuation comes in below the agreed price (down-valuation): loan-to-value impact, options for buyers, and DLD vs bank valuation; also covers 'dld valuation vs bank valuation'.",
+      "done": []
+    },
+    {
+      "keyword": "share valuation uae",
+      "monthly_searches_uae": "not checked (web research 2026-12-14)",
+      "competition": "unknown",
+      "intent": "service",
+      "service": "Business valuation",
+      "priority": 3,
+      "article": "Valuing shares for a partner or shareholder exit in a UAE company: methods, discounts, what the MoA and Commercial Companies Law say, and when an independent valuer is needed; also covers 'shareholder exit valuation uae'.",
+      "done": []
+    },
+    {
+      "keyword": "owners association dubai",
+      "monthly_searches_uae": "not checked (web research 2026-12-14)",
+      "competition": "unknown",
+      "intent": "informational",
+      "service": "Legal insights",
+      "priority": 3,
+      "article": "How owners' associations work under Dubai's jointly owned property law (Law No. 6 of 2019): roles, service charges, general assembly, disputes, and reserve funds.",
+      "done": []
     }
   ]
 }
