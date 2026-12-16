@@ -306,7 +306,9 @@
       "service": "Business valuation",
       "priority": 3,
       "article": "Valuing shares for a partner or shareholder exit in a UAE company: methods, discounts, what the MoA and Commercial Companies Law say, and when an independent valuer is needed; also covers 'shareholder exit valuation uae'.",
-      "done": []
+      "done": [
+        "share-valuation-uae-shareholder-exit"
+      ]
     },
     {
       "keyword": "owners association dubai",

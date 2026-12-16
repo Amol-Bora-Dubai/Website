@@ -1,5 +1,53 @@
 [
   {
+    "slug": "share-valuation-uae-shareholder-exit",
+    "title": "Share valuation in the UAE: valuing shares for a shareholder exit",
+    "type": "Article",
+    "date": "2026-12-16",
+    "summary": "How shares are valued when a partner leaves a UAE company: the shareholders' agreement, market vs equitable value, minority discounts, the 2025 company law changes and property-owning companies.",
+    "description": "Share valuation in the UAE for a shareholder exit: price clauses, market vs equitable value, minority discounts and the 2025 company law changes.",
+    "keyword": "share valuation uae",
+    "sources": [
+      {
+        "title": "IVSC – International Valuation Standards, effective 31 January 2025 (IVS 102 Bases of Value; IVS 200 Businesses and Business Interests)",
+        "url": "https://cbvinstitute.com/wp-content/uploads/2024/02/IVS-effective-31-January-2025-English.pdf"
+      },
+      {
+        "title": "IVSC – Standards glossary (equitable value)",
+        "url": "https://ivsc.org/standards-glossary/"
+      },
+      {
+        "title": "National Law Review (Bracewell) – Federal Decree-Law No. 20 of 2025 amending the Commercial Companies Law",
+        "url": "https://natlawreview.com/article/new-uae-corporate-law-update-federal-decree-law-no-20-2025-amending-federal-decree"
+      },
+      {
+        "title": "Mondaq (BLK Partners) – Federal Decree-Law 20 of 2025: making UAE mainland companies more investor ready",
+        "url": "https://www.mondaq.com/saudiarabia/shareholders/1713482/federal-decree-law-20-of-2025-making-uae-mainland-companies-more-investor-ready"
+      },
+      {
+        "title": "Almenhali Advocates – When one shareholder wants out: the 2025 Companies Law amendments",
+        "url": "https://almenhali-advocates.ae/en/articles/uae-company-law-shareholder-exit-control-2025-amendments"
+      },
+      {
+        "title": "Kayrouz & Associates – UAE partner exit disputes: buyouts, valuation and deadlock in 2026",
+        "url": "https://www.kayrouzandassociates.com/insights/uae-partner-exit-disputes-buyouts-valuation-and-deadlock-in-2026"
+      },
+      {
+        "title": "Muhami – Shareholder disputes in UAE companies: exit, deadlock and minority protection",
+        "url": "https://muhami.ae/articles/shareholder-disputes-in-uae-companies-exit-deadlock-and-minority-protection/"
+      },
+      {
+        "title": "Meydan Free Zone – Share valuation methods for a UAE private company",
+        "url": "https://www.meydanfz.ae/blog/share-valuation-methods-uae-private-company"
+      },
+      {
+        "title": "Assetica – Selling a minority stake in a UAE business",
+        "url": "https://assetica.net/blog/sell-minority-stake-business-uae/"
+      }
+    ],
+    "service": "Business valuation"
+  },
+  {
     "slug": "golden-visa-2-million-property-dubai-joint-owners",
     "title": "Golden Visa 2 million property rule: joint owners and couples",
     "type": "Article",
