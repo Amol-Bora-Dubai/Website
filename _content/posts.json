@@ -1,5 +1,49 @@
 [
   {
+    "slug": "dubai-property-market-brief-17-december-2026",
+    "title": "Dubai real estate news: Aldar's AED 30bn launch and Emaar buyout",
+    "type": "News",
+    "date": "2026-12-17",
+    "summary": "Aldar launches The Grounds, Emaar nears full ownership of Emaar Development, Anarock reports record average prices for January–October, and Ras Al Khaimah's off-plan default rules.",
+    "description": "Dubai real estate news, 17 December 2026: Aldar's AED 30bn The Grounds, Emaar Development buyout, Anarock price data and RAK's new off-plan law.",
+    "keyword": "dubai real estate news",
+    "service": "News",
+    "sources": [
+      {
+        "title": "Zawya (Aldar press release) – Aldar launches The Grounds, marking its largest Dubai masterplan",
+        "url": "https://www.zawya.com/en/press-release/companies-news/aldar-launches-the-grounds-marking-its-largest-dubai-masterplan-2941745"
+      },
+      {
+        "title": "Gulf News (WAM) – Aldar unveils Dh30b Dubai project with 12,000 homes",
+        "url": "https://gulfnews.com/business/property/aldar-launches-the-grounds-marking-its-largest-dubai-masterplan-1.500783390"
+      },
+      {
+        "title": "Enterprise AM – Emaar Properties clears 97% ownership in Emaar Development as buyout nears completion",
+        "url": "https://enterpriseam.com/uae/2026/12/14/emaar-properties-clears-97-ownership-in-emaar-development-as-buyout-nears-completion/"
+      },
+      {
+        "title": "Billionaires.Africa – Emaar wins 97% of Emaar Development, plans delisting",
+        "url": "https://www.billionaires.africa/2026/12/11/emirati-billionaire-mohamed-alabbars-emaar-wins-97-of-emaar-development-plans-delisting/"
+      },
+      {
+        "title": "Khaleej Times – Dubai property prices hit record high in first 10 months (Anarock)",
+        "url": "https://www.khaleejtimes.com/business/dubai-property-prices-hit-record-high-as-sales-slow-from-2025-peak"
+      },
+      {
+        "title": "The Realty Today – Dubai home prices hit record AED 1,967/sq ft (Anarock)",
+        "url": "https://therealtytoday.com/news/international/dubai-home-prices-hit-record-aed-1967sq-ft-2026-sales-value-pegged-at-aed-378-billion-anarock"
+      },
+      {
+        "title": "Al Tamimi & Company – Ras Al Khaimah's new real estate development law",
+        "url": "https://www.tamimi.com/news/ras-al-khaimahs-new-real-estate-development-law-what-developers-need-to-know/"
+      },
+      {
+        "title": "Khaleej Times via MENAFN – RAK new property law: buyer defaulting on off-plan home could lose up to 40% of price",
+        "url": "https://menafn.com/1112122538/RAK-New-Property-Law-Buyer-Defaulting-On-Off-Plan-Home-Could-Lose-Up-To-40-Of-Price"
+      }
+    ]
+  },
+  {
     "slug": "share-valuation-uae-shareholder-exit",
     "title": "Share valuation in the UAE: valuing shares for a shareholder exit",
     "type": "Article",
