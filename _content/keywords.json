@@ -319,7 +319,9 @@
       "service": "Legal insights",
       "priority": 3,
       "article": "How owners' associations work under Dubai's jointly owned property law (Law No. 6 of 2019): roles, service charges, general assembly, disputes, and reserve funds.",
-      "done": []
+      "done": [
+        "owners-association-dubai-guide"
+      ]
     }
   ]
 }
