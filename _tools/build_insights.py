@@ -28,6 +28,10 @@ STATIC_PAGES = [("/", "monthly", "1.0"), ("/insights/", "daily", "0.9"),
                 ("/business-valuation/", "monthly", "0.8"),
                 ("/mortgage-valuation/", "monthly", "0.8"), ("/reinstatement-valuation/", "monthly", "0.8"),
                 ("/litigation-valuation/", "monthly", "0.8"), ("/plant-machinery-valuation/", "monthly", "0.8"),
+                ("/dld-valuation-certificate/", "monthly", "0.8"), ("/apartment-valuation/", "monthly", "0.8"),
+                ("/villa-valuation/", "monthly", "0.8"), ("/land-valuation/", "monthly", "0.8"),
+                ("/commercial-property-valuation/", "monthly", "0.8"), ("/hotel-valuation/", "monthly", "0.8"),
+                ("/off-plan-valuation/", "monthly", "0.8"), ("/rental-valuation/", "monthly", "0.8"),
                 ("/company-profile.pdf", "yearly", "0.6"),
                 ("/privacy.html", "yearly", "0.3"), ("/terms.html", "yearly", "0.3")]
 
@@ -166,7 +170,7 @@ def build_post(p, posts):
   <span class="eyebrow">{e(p['type'])} &middot; Market Insights</span>
   <h1>{e(p['title'])}</h1>
   <p>{e(p['summary'])}</p>
-  <div class="meta"><span>By {e(AUTHOR)}</span><time datetime="{p['date']}">{nice_date(p['date'])}</time>{(f'<span>Updated <time datetime="{p["updated"]}">{nice_date(p["updated"])}</time></span>' if p.get("updated") and p["updated"] != p["date"] else "")}<span>{p['read_min']} min read</span></div>
+  <div class="meta"><span>By {e(AUTHOR)}</span><time datetime="{p['date']}">{nice_date(p['date'])}</time><span>{p['read_min']} min read</span></div>
 </div></header>
 <main class="post band"><div class="wrap">
   <article>
@@ -229,7 +233,7 @@ def build_sitemap(posts):
     today = posts[0]["date"] if posts else date.today().isoformat()
     rows = []
     for path, freq, pri in STATIC_PAGES:
-        lm = today if path in ("/", "/insights/") else "2026-12-11"
+        lm = today if path in ("/", "/insights/") else ("2026-12-11" if path in ("/company-profile.pdf", "/privacy.html", "/terms.html") else "2026-12-20")
         rows.append(f"  <url>\n    <loc>{SITE}{path}</loc>\n    <lastmod>{lm}</lastmod>\n    <changefreq>{freq}</changefreq>\n    <priority>{pri}</priority>\n  </url>")
     for p in posts:
         rows.append(f"  <url>\n    <loc>{SITE}/insights/{p['slug']}.html</loc>\n    <lastmod>{p.get('updated', p['date'])}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>")
@@ -263,6 +267,8 @@ def update_home(posts):
         for p in posts[:3])
     i, j = s.index(a) + len(a), s.index(b)
     s = s[:i] + cards + s[j:]
+    # the home insights strip has no "View more" link (owner's request); drop it if it ever comes back
+    s = re.sub(r'\n?\s*<div class="ins-vmore">.*?</div>', '', s, flags=re.S)
     with open(path, "w", encoding="utf-8") as f:
         f.write(s)
 
@@ -278,19 +284,28 @@ def write(rel, text):
 LANDING = {"golden-visa-valuation": "golden-visa", "business-valuation": "business",
            "gifting-inheritance-valuation": "gifting", "mortgage-valuation": "mortgage", "corporate-tax-valuation": "corporate-tax",
            "portfolio-valuation": "portfolio", "litigation-valuation": "legal", "reserve-fund-study": "reserve-fund",
-           "reinstatement-valuation": "reinstatement", "plant-machinery-valuation": "plant-machinery"}
+           "reinstatement-valuation": "reinstatement", "plant-machinery-valuation": "plant-machinery",
+           "dld-valuation-certificate": "dld-certificate", "apartment-valuation": "apartment", "villa-valuation": "villa",
+           "land-valuation": "land", "commercial-property-valuation": "commercial", "hotel-valuation": "hotel",
+           "off-plan-valuation": "off-plan", "rental-valuation": "rental"}
 LANDING_TITLES = {"market": "Dubai property market news", "golden-visa": "Golden Visa insights", "business": "Business valuation insights",
                   "gifting": "Gifting and inheritance insights", "mortgage": "Mortgage valuation insights",
                   "corporate-tax": "Corporate tax and IFRS insights", "portfolio": "Portfolio valuation insights",
                   "legal": "Property law and dispute insights", "reserve-fund": "Reserve fund insights",
-                  "reinstatement": "Reinstatement and insurance insights", "plant-machinery": "Plant and machinery insights"}
+                  "reinstatement": "Reinstatement and insurance insights", "plant-machinery": "Plant and machinery insights",
+                  "dld-certificate": "DLD valuation certificate insights", "apartment": "Apartment valuation insights",
+                  "villa": "Villa and townhouse insights", "land": "Land and plot insights", "commercial": "Commercial property insights",
+                  "hotel": "Hotel valuation insights", "off-plan": "Off-plan property insights", "rental": "Rental valuation insights"}
 
 
 SLOT_KEYS = {"golden visa": "golden-visa", "business valuation": "business", "legal insights": "legal", "legal": "legal",
              "gifting & inheritance": "gifting", "gifting and inheritance": "gifting", "mortgage": "mortgage",
              "corporate tax / ifrs": "corporate-tax", "corporate tax": "corporate-tax", "portfolio": "portfolio",
              "reserve fund": "reserve-fund", "reinstatement": "reinstatement", "plant & machinery": "plant-machinery",
-             "plant and machinery": "plant-machinery"}
+             "plant and machinery": "plant-machinery", "dld valuation certificate": "dld-certificate", "dld certificate": "dld-certificate",
+             "apartment": "apartment", "villa": "villa", "villa & townhouse": "villa", "land": "land", "land & plots": "land",
+             "commercial": "commercial", "commercial property": "commercial", "hotel": "hotel", "off-plan": "off-plan", "rental": "rental",
+             "rental valuation": "rental"}
 
 
 def post_service(p):
@@ -311,7 +326,7 @@ def update_landing_pages(posts):
             s = f.read()
         if a not in s or b not in s:
             continue
-        mine = [p for p in posts if post_service(p) == svc][:3]
+        mine = [p for p in posts if post_service(p) == svc or svc in [SLOT_KEYS.get(x.strip().lower(), x.strip().lower()) for x in p.get("also", [])]][:3]
         block = ""
         if mine:
             cards = "".join(
