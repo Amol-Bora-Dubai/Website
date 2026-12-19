@@ -522,7 +522,7 @@ footer .lg a{color:var(--muted)}
       if(sent==='nofile'){ok.innerHTML='Thank you, '+data.Name.split(' ')[0].replace(/[<>&]/g,'')+'. Your request has reached our valuation team. We could not attach your title deed here, so please <a href="https://wa.me/message/PJZUCC4JEBPLK1" target="_blank" rel="noopener">send it to us on WhatsApp</a>.';}
       else ok.textContent='Thank you, '+data.Name.split(' ')[0]+'. Your request has reached our valuation team, and a valuer will contact you shortly.';
       track('generate_lead',{purpose:data.Purpose,type:data['Property type'],source:'landing_page',page:'mortgage-valuation'});
-      f.querySelectorAll('input,select,textarea').forEach(x=>{if(x.id==='hp')x.checked=false;else x.value='';});
+      f.querySelectorAll('input,select,textarea').forEach(x=>{if(x.id==='hp')x.checked=false;else if(x.type!=='hidden'&&!x.disabled)x.value='';});
       for(const k in touched)delete touched[k];deedField();check(false);
     }else{
       ok.classList.add('warn');

@@ -276,10 +276,8 @@ footer .lg a{color:var(--muted)}
       <label for="n">Full name *<input id="n" required autocomplete="name" maxlength="80" aria-describedby="n-err"><span class="err" id="n-err"></span></label>
       <label for="p">Phone / WhatsApp *<input id="p" type="tel" required autocomplete="tel" inputmode="tel" maxlength="20" placeholder="+971 50 123 4567" aria-describedby="p-err"><span class="err" id="p-err"></span></label>
       <label class="full" for="e">Email *<input id="e" type="email" required autocomplete="email" maxlength="120" placeholder="name@email.com" aria-describedby="e-err"><span class="err" id="e-err"></span></label>
-      <label for="pu">Purpose of valuation<select id="pu" class="locked" disabled aria-disabled="true" aria-describedby="pu-err"><option selected>Villa or townhouse valuation</option></select><span class="err" id="pu-err"></span></label>
-      <label for="t"><span>Property / asset type <span class="opt">(optional)</span></span><select id="t" aria-describedby="t-err">
-        <option value="">Select</option><option>Apartment</option><option selected>Villa or townhouse</option><option>Office or retail</option><option>Land or plot</option><option>Whole building</option><option>Warehouse or industrial</option><option>Several properties</option><option>Other</option>
-      </select><span class="err" id="t-err"></span></label>
+      <label class="full" for="pu">Purpose of valuation<select id="pu" class="locked" disabled aria-disabled="true" aria-describedby="pu-err"><option selected>Villa or townhouse valuation</option></select><span class="err" id="pu-err"></span></label>
+      <input type="hidden" id="t" value="Villa or townhouse">
       <label class="full" for="d"><span><span id="d-lbl">Location and details</span> <span class="opt">(optional)</span></span><textarea id="d" maxlength="1200" placeholder="e.g. 4-bed villa in Arabian Ranches, needed by 15 January"></textarea></label>
       <label class="full upl" for="td"><span>Title deed <span class="opt">(optional · PDF or photo, max 5 MB)</span></span><input id="td" type="file" accept=".pdf,.jpg,.jpeg,.png,.heic,application/pdf,image/*" aria-describedby="td-err"><span class="err" id="td-err"></span></label>
       <input type="checkbox" id="hp" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
@@ -445,7 +443,7 @@ footer .lg a{color:var(--muted)}
   const NO_DEED=['Business, equity or M&A'];
   function deedField(){const lab=document.querySelector('label.upl'),td=document.getElementById('td'),off=NO_DEED.includes(pu.value);lab.hidden=off;if(off){td.value='';document.getElementById('td-err').textContent='';td.classList.remove('bad');}
     /* business valuations: no property type, and the details box asks for business details instead */
-    document.querySelector('label[for="t"]').hidden=off;pu.closest('label').classList.toggle('full',off);
+    
     document.getElementById('d-lbl').textContent=off?'Additional details':'Location and details';
     document.getElementById('d').placeholder=off?'e.g. company, purpose of the valuation, needed by 15 January':'e.g. 4-bed villa in Arabian Ranches, needed by 15 January';}
   pu.addEventListener('change',deedField);
@@ -462,8 +460,7 @@ footer .lg a{color:var(--muted)}
     n:s=>/^[\p{L}][\p{L} .'\-]{1,79}$/u.test(s)?'':'Enter your full name.',
     p:s=>{const d=s.replace(/\D/g,'');return /^\+?[\d\s()\-]+$/.test(s)&&d.length>=8&&d.length<=15?'':'Enter a valid number with country code, e.g. +971 50 123 4567.';},
     e:s=>/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(s)?'':'Enter a valid email address.',
-    pu:s=>s?'':'Choose the purpose.',
-    t:s=>''
+    pu:s=>s?'':'Choose the purpose.'
   };
   const touched={};
   function check(show){
@@ -524,7 +521,7 @@ footer .lg a{color:var(--muted)}
       if(sent==='nofile'){ok.innerHTML='Thank you, '+data.Name.split(' ')[0].replace(/[<>&]/g,'')+'. Your request has reached our valuation team. We could not attach your title deed here, so please <a href="https://wa.me/message/PJZUCC4JEBPLK1" target="_blank" rel="noopener">send it to us on WhatsApp</a>.';}
       else ok.textContent='Thank you, '+data.Name.split(' ')[0]+'. Your request has reached our valuation team, and a valuer will contact you shortly.';
       track('generate_lead',{purpose:data.Purpose,type:data['Property type'],source:'landing_page',page:'villa-valuation'});
-      f.querySelectorAll('input,select,textarea').forEach(x=>{if(x.id==='hp')x.checked=false;else x.value='';});
+      f.querySelectorAll('input,select,textarea').forEach(x=>{if(x.id==='hp')x.checked=false;else if(x.type!=='hidden'&&!x.disabled)x.value='';});
       for(const k in touched)delete touched[k];deedField();check(false);
     }else{
       ok.classList.add('warn');
