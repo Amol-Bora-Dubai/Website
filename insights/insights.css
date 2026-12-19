@@ -81,3 +81,10 @@ footer a{color:#64748b}
 
 [hidden]{display:none!important}
 .vmore-wrap{display:flex;justify-content:center;padding-bottom:clamp(2.4rem,6vw,4rem);margin-top:-1rem}.vmore{font:italic 600 .82rem/1 var(--f-body);text-transform:uppercase;letter-spacing:.06em;color:var(--maroon);background:#fff;border:1px solid var(--line);padding:.8rem 1.4rem;border-radius:4px;cursor:pointer}.vmore:hover{border-color:var(--maroon)}
+
+footer .fcol{flex:1 1 100%;border-bottom:1px solid #e7dfd0;padding-bottom:1.1rem;margin-bottom:.4rem}
+footer .fcol h3{font:700 .68rem/1 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#8b1e1e;margin:0 0 .8rem}
+footer .fcol ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem 1.5rem;font-size:.85rem}
+footer .fcol a{text-decoration:none}
+footer .fcol a:hover,footer .fcol a:focus-visible{color:#8b1e1e;text-decoration:underline}
+@media(max-width:760px){footer .fcol ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem 1rem}}
