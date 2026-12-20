@@ -297,7 +297,9 @@
       "service": "Mortgage",
       "priority": 3,
       "article": "What happens when the bank's valuation comes in below the agreed price (down-valuation): loan-to-value impact, options for buyers, and DLD vs bank valuation; also covers 'dld valuation vs bank valuation'.",
-      "done": []
+      "done": [
+        "bank-valuation-lower-than-purchase-price-dubai"
+      ]
     },
     {
       "keyword": "share valuation uae",
