@@ -1532,6 +1532,7 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
   var ed=document.getElementById('edlg'), edT=document.getElementById('edlg-t');
   function openEnq(title){edT.textContent=title||'Request a valuation';f.setAttribute('data-title',edT.textContent);ok.hidden=true;if(ed.showModal)ed.showModal();else ed.setAttribute('open','');ed.scrollTop=0;setTimeout(function(){var n=document.getElementById('n');if(n)n.focus();},30);track('enquiry_open',{title:edT.textContent});}
   function closeEnq(){if(ed.close)ed.close();else ed.removeAttribute('open');}
+  (window.__abDlgOpen=window.__abDlgOpen||{}).edlg=function(){openEnq('Request a valuation');};
   if(location.hash==='#contact'){setTimeout(function(){openEnq('Request a valuation');history.replaceState(null,'',location.pathname);},400);}
   document.addEventListener('click',function(e){
     var a=e.target.closest('a[href="#contact"]'); if(!a) return;
@@ -1642,6 +1643,7 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
   var dlg=document.getElementById('pdlg');
   function openProfile(){pok.hidden=true;if(dlg.showModal){dlg.showModal();}else{dlg.setAttribute('open','');}setTimeout(function(){document.getElementById('pn').focus();},30);track('profile_open');}
   function closeProfile(){if(dlg.close)dlg.close();else dlg.removeAttribute('open');}
+  (window.__abDlgOpen=window.__abDlgOpen||{}).pdlg=openProfile;
   document.querySelectorAll('.open-profile').forEach(function(b){b.addEventListener('click',openProfile);});
   dlg.querySelector('.x').addEventListener('click',closeProfile);
   dlg.addEventListener('click',function(e){if(e.target===dlg)closeProfile();});
@@ -1670,13 +1672,14 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
   /* keep the address bar in step with the section being read (no new history entries) */
   var scrolled=false,shown=location.hash.slice(1);
   function setHash(id){
-    if(!scrolled)return;
+    if(!scrolled||document.querySelector('#edlg[open],#pdlg[open],#ptdlg[open]'))return;
     if(id==='home')id='';
     if(id===shown)return;
     shown=id;
     try{history.replaceState(history.state,'',location.pathname+location.search+(id?'#'+id:''));}catch(e){}
   }
   addEventListener('scroll',function(){scrolled=true;},{passive:true,once:true});
+  window.__abSectionHash=function(){var line=window.innerHeight*0.3,cur='';secs.forEach(function(s){if(s.getBoundingClientRect().top<=line)cur=s.id;});if(cur==='home')cur='';shown=cur;try{history.replaceState(null,'',location.pathname+location.search+(cur?'#'+cur:''));}catch(e){}};
   function spy(){
     var line=window.innerHeight*0.3,cur='';
     secs.forEach(function(s){if(s.getBoundingClientRect().top<=line)cur=s.id;});
@@ -1746,6 +1749,7 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
   Object.keys(rules).forEach(function(id){var el=document.getElementById(id);el.addEventListener('blur',function(){touched[id]=true;check(false);});el.addEventListener('input',function(){if(touched[id])check(false);});el.addEventListener('change',function(){touched[id]=true;check(false);});});
   function open(){ok.hidden=true;if(d.showModal)d.showModal();else d.setAttribute('open','');d.scrollTop=0;setTimeout(function(){document.getElementById('ptn').focus();},30);track('partner_form_open');}
   function close(){if(d.close)d.close();else d.removeAttribute('open');}
+  (window.__abDlgOpen=window.__abDlgOpen||{}).ptdlg=open;
   document.addEventListener('click',function(e){var a=e.target.closest('a[href="#partnership"],.open-partner');if(!a)return;e.preventDefault();open();});
   if(location.hash==='#partnership'){setTimeout(function(){open();history.replaceState(null,'',location.pathname);},400);}
   d.querySelector('.x').addEventListener('click',close);
@@ -1767,6 +1771,38 @@ form#ptf{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;background:var(--s
     if(sent){track('generate_lead',{source:'partnership',organisation:data['Organisation type'],partnership:data['Partnership type']});say('Thank you, your partnership enquiry has been received. A partner will get back to you shortly.');f.reset();touched={};}
     else say('Sorry, we could not send your enquiry. Please try again, call +971 58 114 3194 or email valuations@amolbora.ae.');
   });
+})();
+</script>
+
+<script>
+/* pop-ups get their own links: #request-a-valuation, #company-profile, #partner-with-us */
+(function(){
+  var H={edlg:'request-a-valuation',pdlg:'company-profile',ptdlg:'partner-with-us'}, byHash={};
+  Object.keys(H).forEach(function(id){byHash[H[id]]=id;});
+  var O=window.__abDlgOpen||{};
+  function el(id){return document.getElementById(id);}
+  function here(){return location.pathname+location.search;}
+  function section(){if(window.__abSectionHash)window.__abSectionHash();else try{history.replaceState(null,'',here());}catch(e){}}
+  Object.keys(H).forEach(function(id){
+    var d=el(id); if(!d) return;
+    new MutationObserver(function(){
+      if(d.hasAttribute('open')&&location.hash!=='#'+H[id]){try{history.pushState({abDlg:id},'',here()+'#'+H[id]);}catch(e){}}
+    }).observe(d,{attributes:true,attributeFilter:['open']});
+    d.addEventListener('close',function(){
+      if(location.hash==='#'+H[id]){
+        if(history.state&&history.state.abDlg===id)history.back(); else section();
+      }
+    });
+  });
+  function sync(){
+    var id=byHash[location.hash.slice(1)];
+    Object.keys(H).forEach(function(k){var d=el(k);if(d&&k!==id&&d.hasAttribute('open')){if(d.close)d.close();else d.removeAttribute('open');}});
+    if(id){var d=el(id);if(d&&!d.hasAttribute('open')&&O[id]){history.replaceState({abDlg:id},'',location.href);O[id]();}}
+  }
+  addEventListener('popstate',function(){sync();if(!byHash[location.hash.slice(1)])section();});
+  addEventListener('hashchange',function(){if(byHash[location.hash.slice(1)])sync();});
+  var first=byHash[location.hash.slice(1)];
+  if(first&&O[first]){try{history.replaceState(null,'',here());}catch(e){}O[first]();}
 })();
 </script>
 </body></html>
