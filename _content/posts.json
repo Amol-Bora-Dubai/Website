@@ -1,5 +1,33 @@
 [
   {
+    "slug": "dubai-property-market-brief-21-december-2026",
+    "title": "Dubai property market: values hold as off-plan sales slow",
+    "type": "News",
+    "date": "2026-12-21",
+    "summary": "ValuStrat's November index rises for a second month but sales are far below last year, and JLL figures show completions rising and buyers moving to resale homes.",
+    "description": "Dubai property market brief, 21 December 2026: ValuStrat's November index edges up but sales fall on 2025, and JLL data shows more homes completed.",
+    "keyword": "dubai property market",
+    "service": "News",
+    "sources": [
+      {
+        "title": "Khaleej Times – Dubai property prices stabilize for fourth consecutive month despite 6.8% annual decline (ValuStrat)",
+        "url": "https://www.khaleejtimes.com/business/dubai-property-prices-stabilize-for-fourth-consecutive-month-despite-68-annual-decline"
+      },
+      {
+        "title": "Dubai Chronicle – Dubai property prices are holding, but sales have not recovered",
+        "url": "https://www.dubaichronicle.com/2026/12/19/dubai-property-prices-november/"
+      },
+      {
+        "title": "Khaleej Times – Dubai tenants are on the move as falling rents give renters the upper hand (JLL)",
+        "url": "https://www.khaleejtimes.com/business/dubai-tenants-are-on-the-move-as-falling-rents-give-renters-the-upper-hand"
+      },
+      {
+        "title": "Gulf News – Strong market fundamentals sustain UAE property demand",
+        "url": "https://gulfnews.com/gn-focus/strong-market-fundamentals-sustainuae-property-demand-1.500786245"
+      }
+    ]
+  },
+  {
     "slug": "bank-valuation-lower-than-purchase-price-dubai",
     "title": "Bank valuation lower than purchase price in Dubai: your deposit",
     "type": "Article",

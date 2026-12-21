@@ -1,5 +1,5 @@
 {
-  "note": "Target keywords for www.amolbora.ae. Volumes from Google Keyword Planner, United Arab Emirates, Dec 2025 - Nov 2026 (ranges, as shown for accounts without active ad spend). News keywords are used by the Mon/Wed/Fri briefs; the rest are Article keywords. 'done' lists slugs already written for each. Last weekly keyword refresh: 2026-12-14.",
+  "note": "Target keywords for www.amolbora.ae. Volumes from Google Keyword Planner, United Arab Emirates, Dec 2025 - Nov 2026 (ranges, as shown for accounts without active ad spend). News keywords are used by the Mon/Wed/Fri briefs; the rest are Article keywords. 'done' lists slugs already written for each. Last weekly keyword refresh: 2026-12-21.",
   "keywords": [
     {
       "keyword": "dubai real estate news",
@@ -23,6 +23,7 @@
       "priority": 1,
       "article": "News briefs: use naturally in the lead paragraph and description of market briefs.",
       "done": [
+        "dubai-property-market-brief-21-december-2026",
         "dubai-property-market-brief-11-december-2026",
         "dubai-property-market-brief-19-september-2026",
         "dubai-property-market-brief-4-november-2026"
@@ -336,6 +337,56 @@
       "done": [
         "gift-property-to-children-dubai"
       ]
+    },
+    {
+      "keyword": "purchase price allocation uae",
+      "monthly_searches_uae": "not checked (web research 2026-12-21)",
+      "competition": "unknown",
+      "intent": "service",
+      "service": "Business valuation",
+      "priority": 3,
+      "article": "Purchase price allocation (PPA) under IFRS 3 after a UAE acquisition: identifying intangibles, goodwill and the valuer's role (also covers ppa valuation dubai, goodwill valuation uae)",
+      "done": []
+    },
+    {
+      "keyword": "mortgage refinance dubai",
+      "monthly_searches_uae": "not checked (web research 2026-12-21)",
+      "competition": "unknown",
+      "intent": "informational",
+      "service": "Mortgage",
+      "priority": 3,
+      "article": "Refinancing or buying out a Dubai mortgage: new bank valuation, loan-to-value limits, costs and equity release (also covers mortgage buyout dubai, equity release uae)",
+      "done": []
+    },
+    {
+      "keyword": "difc wills dubai property",
+      "monthly_searches_uae": "not checked (web research 2026-12-21)",
+      "competition": "unknown",
+      "intent": "informational",
+      "service": "Gifting & inheritance",
+      "priority": 3,
+      "article": "Wills for Dubai property owners: DIFC and Dubai Courts wills, probate, and how a valuation supports estate distribution (also covers will registration dubai)",
+      "done": []
+    },
+    {
+      "keyword": "ias 40 investment property valuation uae",
+      "monthly_searches_uae": "not checked (web research 2026-12-21)",
+      "competition": "unknown",
+      "intent": "informational",
+      "service": "Corporate tax / IFRS",
+      "priority": 3,
+      "article": "Fair value of investment property under IAS 40 and IFRS 13 for UAE companies, and how it interacts with corporate tax (also covers ifrs 13 fair value uae)",
+      "done": []
+    },
+    {
+      "keyword": "plant and machinery valuation dubai",
+      "monthly_searches_uae": "not checked (web research 2026-12-21)",
+      "competition": "unknown",
+      "intent": "service",
+      "service": "Plant & machinery",
+      "priority": 3,
+      "article": "Valuing plant, machinery and equipment in the UAE for bank loans, insurance, accounts and sales: methods and what lenders need (also covers machinery valuation uae)",
+      "done": []
     }
   ]
 }
