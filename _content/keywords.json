@@ -1,5 +1,5 @@
 {
-  "note": "Target keywords for www.amolbora.ae. Volumes from Google Keyword Planner, United Arab Emirates, Dec 2025 - Nov 2026 (ranges, as shown for accounts without active ad spend). News keywords are used by the Mon/Wed/Fri briefs; the rest are Article keywords. 'done' lists slugs already written for each. Last weekly keyword refresh: 2026-12-21.",
+  "note": "Target keywords for www.amolbora.ae. Volumes from Google Keyword Planner, United Arab Emirates, Dec 2025 - Nov 2026 (ranges, as shown for accounts without active ad spend). News keywords are used by the Mon/Wed/Fri briefs; the rest are Article keywords. 'done' lists slugs already written for each. Last weekly keyword refresh: 2026-12-21. Keywords from the Amol Bora & Co ad account (discovery search) added 2026-12-21.",
   "keywords": [
     {
       "keyword": "dubai real estate news",
@@ -35,7 +35,7 @@
       "competition": "Medium",
       "intent": "news",
       "priority": 2,
-      "article": "News briefs about monthly sales and prices: use in title/description when the brief covers prices. Also suitable for one Article: 'Dubai property prices: how to read the numbers and what they mean for your property's value'.",
+      "article": "News briefs about monthly sales and prices: use in title/description when the brief covers prices. Also suitable for one Article: 'Dubai property prices: how to read the numbers and what they mean for your property's value'. Also covers 'dubai house prices' (100-1K, Medium) and 'dubai property market report' (10-100, Low) for the monthly data report.",
       "done": [
         "dubai-property-market-brief-14-december-2026",
         "dubai-property-market-brief-15-august-2026",
@@ -386,6 +386,69 @@
       "service": "Plant & machinery",
       "priority": 3,
       "article": "Valuing plant, machinery and equipment in the UAE for bank loans, insurance, accounts and sales: methods and what lenders need (also covers machinery valuation uae)",
+      "done": []
+    },
+    {
+      "keyword": "dubai real estate market",
+      "monthly_searches_uae": "1K-10K",
+      "competition": "Medium",
+      "intent": "news",
+      "priority": 1,
+      "article": "News briefs: alternate with 'dubai property market' in titles, lead paragraphs and descriptions of market briefs.",
+      "done": []
+    },
+    {
+      "keyword": "dubai real estate",
+      "monthly_searches_uae": "1K-10K",
+      "competition": "Medium",
+      "intent": "news",
+      "priority": 1,
+      "article": "News briefs and the monthly data report: use naturally in the lead paragraph and description.",
+      "done": []
+    },
+    {
+      "keyword": "dubai rent",
+      "monthly_searches_uae": "1K-10K",
+      "competition": "Medium",
+      "intent": "informational",
+      "priority": 1,
+      "article": "Dubai rents explained for owners and tenants: what is moving rents, the RERA rental index, and how rental value feeds into a property valuation (also covers 'rental valuation dubai', 'property for rent in dubai')",
+      "done": []
+    },
+    {
+      "keyword": "off plan dubai",
+      "monthly_searches_uae": "1K-10K (down ~90% over 3 months and YoY)",
+      "competition": "Medium",
+      "intent": "informational",
+      "priority": 1,
+      "article": "Valuing off-plan property in Dubai: how valuers treat off-plan units, paid amount vs market value, and what to check before buying or reselling (also covers 'off plan property dubai', 'off plan projects in dubai'). Searches are falling, so keep to one article.",
+      "done": []
+    },
+    {
+      "keyword": "buy property in dubai",
+      "monthly_searches_uae": "1K-10K (down ~90% over 3 months and YoY)",
+      "competition": "Medium",
+      "intent": "informational",
+      "priority": 1,
+      "article": "Buying property in Dubai: the steps from offer to title deed, DLD transfer, and why an independent valuation before you sign matters (also covers 'buy house dubai', 'buy home in dubai', 'property to buy in dubai')",
+      "done": []
+    },
+    {
+      "keyword": "dubai property investment",
+      "monthly_searches_uae": "100-1K",
+      "competition": "Medium",
+      "intent": "informational",
+      "priority": 1,
+      "article": "Monthly comparison post: Dubai property as an investment vs Abu Dhabi and other markets, using yields and price trends (also covers 'dubai real estate investment')",
+      "done": []
+    },
+    {
+      "keyword": "property valuation abu dhabi",
+      "monthly_searches_uae": "10-100",
+      "competition": "Medium",
+      "intent": "commercial",
+      "priority": 3,
+      "article": "Use in the monthly Abu Dhabi vs Dubai comparison post. Do not present Abu Dhabi as a valuation service area unless the firm's coverage changes.",
       "done": []
     }
   ]
