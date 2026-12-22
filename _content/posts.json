@@ -1,5 +1,37 @@
 [
   {
+    "slug": "related-party-property-transfer-uae-corporate-tax",
+    "title": "Related party property transfers in the UAE: market value rules",
+    "type": "Article",
+    "date": "2026-12-22",
+    "summary": "How UAE corporate tax treats property moved between owners, family and group companies: arm's length rules, Qualifying Group relief, the two-year clawback and why a dated valuation matters.",
+    "description": "Related party property transfer in the UAE? How arm's length rules, Qualifying Group relief and the 2-year clawback use market value under corporate tax.",
+    "keyword": "related party property transfer uae",
+    "service": "Corporate tax / IFRS",
+    "sources": [
+      {
+        "title": "Ministry of Finance – Federal Decree-Law No. 47 of 2022 on the Taxation of Corporations and Businesses (as amended)",
+        "url": "https://mof.gov.ae/wp-content/uploads/2026/01/Federal-Decree-Law-No.-47-of-2022-and-its-amendments-en-v13.1.26.pdf"
+      },
+      {
+        "title": "Ministry of Finance – Decision on transfer pricing documentation requirements (Ministerial Decision No. 97 of 2023)",
+        "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-decision-on-transfer-pricing-documentation-requirements-for-corporate-tax-purposes/"
+      },
+      {
+        "title": "PwC Worldwide Tax Summaries – United Arab Emirates: group taxation and transfer pricing",
+        "url": "https://taxsummaries.pwc.com/united-arab-emirates/corporate/group-taxation"
+      },
+      {
+        "title": "Cosmos – Restructuring a group in the UAE: transfers, mergers and the corporate tax reliefs",
+        "url": "https://www.cosmos.global/insights/restructuring-a-group-in-the-uae-corporate-tax-reliefs"
+      },
+      {
+        "title": "LEXAI – Related party transactions in the UAE",
+        "url": "https://lexaidxb.com/en/blog/related-party-transactions-uae"
+      }
+    ]
+  },
+  {
     "slug": "dubai-property-market-brief-21-december-2026",
     "title": "Dubai property market: values hold as off-plan sales slow",
     "type": "News",

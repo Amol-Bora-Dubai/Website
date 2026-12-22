@@ -450,6 +450,18 @@
       "priority": 3,
       "article": "Use in the monthly Abu Dhabi vs Dubai comparison post. Do not present Abu Dhabi as a valuation service area unless the firm's coverage changes.",
       "done": []
+    },
+    {
+      "keyword": "related party property transfer uae",
+      "monthly_searches_uae": "not checked (web research 2026-12-22)",
+      "competition": "unknown",
+      "intent": "informational",
+      "service": "Corporate tax / IFRS",
+      "priority": 3,
+      "article": "Property transfers between owners, family and group companies under UAE corporate tax: arm's length rules, connected persons, Qualifying Group and restructuring relief, clawback at market value (also covers transfer property to company uae corporate tax, arm's length property valuation uae)",
+      "done": [
+        "related-party-property-transfer-uae-corporate-tax"
+      ]
     }
   ]
 }
