@@ -288,7 +288,9 @@
       "service": "Golden Visa",
       "priority": 3,
       "article": "Whether mortgaged and off-plan property can qualify for the Golden Visa, what the bank NOC and paid amount must show, and how valuation fits in.",
-      "done": []
+      "done": [
+        "golden-visa-mortgaged-property-dubai"
+      ]
     },
     {
       "keyword": "bank valuation lower than purchase price dubai",
