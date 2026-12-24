@@ -397,7 +397,9 @@
       "intent": "news",
       "priority": 1,
       "article": "News briefs: alternate with 'dubai property market' in titles, lead paragraphs and descriptions of market briefs.",
-      "done": []
+      "done": [
+        "dubai-property-market-brief-24-december-2026"
+      ]
     },
     {
       "keyword": "dubai real estate",
