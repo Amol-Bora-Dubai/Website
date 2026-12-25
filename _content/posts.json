@@ -1,5 +1,45 @@
 [
   {
+    "slug": "service-charge-index-dubai-reserve-fund",
+    "title": "Service charge index Dubai: reading the reserve fund line",
+    "type": "Article",
+    "date": "2026-12-25",
+    "summary": "How to look up the DLD Service Charge Index, how the general and reserve funds are set and approved, and what the reserve fund figure tells owners and buyers.",
+    "description": "Service charge index Dubai: how to check DLD's approved rate, what the reserve fund line pays for, how RERA approves budgets and what buyers should look for.",
+    "keyword": "service charge index dubai",
+    "service": "Reserve fund",
+    "sources": [
+      {
+        "title": "Dubai Land Department – Service Charge Index",
+        "url": "https://backoffice.dubailand.gov.ae/en/eservices/service-charge-index-overview/service-charge-index"
+      },
+      {
+        "title": "Dubai Land Department – Service Charge Index guide (Dubai REST app)",
+        "url": "https://dubailand.gov.ae/media/vkcojy4z/service_charge_index_en.pdf"
+      },
+      {
+        "title": "Mollak – sample service charge invoice",
+        "url": "https://mollakservices.dubailand.gov.ae/uploads/SERVICE_CHARGE_INVOICES/2021/October/cc8343cc-72d8-4545-9e48-bf9a0a6c5ffe.pdf"
+      },
+      {
+        "title": "Dubai Legislation Portal – Law No. (6) of 2019 on jointly owned real property",
+        "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20(6)%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.pdf"
+      },
+      {
+        "title": "Gulf News – Managing reserve funds in jointly owned properties",
+        "url": "https://gulfnews.com/business/property/managing-reserve-funds-in-jointly-owned-properties-1.2005222"
+      },
+      {
+        "title": "Archers – RERA JOP compliance and property observer services",
+        "url": "https://www.archersmena.com/en/blog/rera-jop-compliance-property-observer-services-dubai"
+      },
+      {
+        "title": "CAIME – Why jointly owned properties in Dubai need a reserve fund",
+        "url": "https://caime.org/why-do-jointly-owned-properties-in-dubai-need-reserve-fund/"
+      }
+    ]
+  },
+  {
     "slug": "dubai-property-market-brief-24-december-2026",
     "title": "Dubai real estate market: 60,000 new homes expected in 2027",
     "type": "News",
