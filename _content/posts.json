@@ -1,5 +1,57 @@
 [
   {
+    "slug": "purchase-price-allocation-uae-goodwill",
+    "title": "Purchase price allocation in the UAE: goodwill and intangibles",
+    "type": "Article",
+    "date": "2026-12-26",
+    "summary": "How a purchase price allocation works after a UAE acquisition under IFRS 3: goodwill, identifiable intangibles, valuation methods, property assets and the measurement period.",
+    "description": "Purchase price allocation in the UAE under IFRS 3: how goodwill is calculated, which intangibles are identified, how they are valued and the one-year window.",
+    "keyword": "purchase price allocation uae",
+    "service": "Business valuation",
+    "sources": [
+      {
+        "title": "IFRS Foundation – IFRS 3 Business Combinations",
+        "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-3-business-combinations.html"
+      },
+      {
+        "title": "IFRS Foundation – IFRS 3 Business Combinations (standard text)",
+        "url": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs3.html"
+      },
+      {
+        "title": "IFRS Foundation – IAS 36 Impairment of Assets",
+        "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets.html"
+      },
+      {
+        "title": "UAE Ministry of Finance – Ministerial decisions relating to Corporate Tax (Decision No. 114 of 2023)",
+        "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-three-new-ministerial-decisions-relating-to-corporate-tax/"
+      },
+      {
+        "title": "DLA Piper – Ministerial Decision No. 114 of 2023 on applicable accounting standards",
+        "url": "https://www.dlapiper.com/insights/publications/gulf-tax-insights/gulf-tax-insights---may-2023/ministerial-decision-no-114-of-2023-provides-clarity-on-applicable-accounting-standards"
+      },
+      {
+        "title": "IVSC – IVS 210 Intangible Assets",
+        "url": "https://www.ivsc.org/wp-content/uploads/2021/10/IVS210IntangibleAssets.pdf"
+      },
+      {
+        "title": "BDO – Business combinations under IFRS 3",
+        "url": "https://www.bdo.com.au/en-au/accounting-news/accounting-news-october-2021/business-combinations"
+      },
+      {
+        "title": "Grant Thornton – Intangible assets in a business combination",
+        "url": "https://www.grantthornton.co.nz/globalassets/1.-member-firms/new-zealand/pdfs/ifrs-guides/intangible-assets-in-a-business-combination-nov-2013.pdf"
+      },
+      {
+        "title": "PwC – Purchase price allocations: not just an accounting hassle",
+        "url": "https://www.pwc.com/mu/en/publications/purchase-price-allocations.html"
+      },
+      {
+        "title": "ACCA – IFRS 3 Business Combinations",
+        "url": "https://accaglobal.com/gb/en/student/exam-support-resources/dipifr-study-resources/technical-articles/ifrs3.html"
+      }
+    ]
+  },
+  {
     "slug": "service-charge-index-dubai-reserve-fund",
     "title": "Service charge index Dubai: reading the reserve fund line",
     "type": "Article",
