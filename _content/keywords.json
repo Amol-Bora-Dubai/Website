@@ -480,6 +480,18 @@
       "done": [
         "service-charge-index-dubai-reserve-fund"
       ]
+    },
+    {
+      "keyword": "property revaluation dubai",
+      "monthly_searches_uae": "not checked (web research 2026-12-27)",
+      "competition": "unknown",
+      "intent": "informational",
+      "service": "Portfolio",
+      "priority": 3,
+      "article": "Property revaluation for Dubai landlords: how often, revaluation without re-inspection (RICS VPS 4), what to prepare, IAS 40 fair value and corporate tax realisation basis (also covers revaluation of investment property uae, portfolio revaluation dubai)",
+      "done": [
+        "property-revaluation-dubai-landlords"
+      ]
     }
   ]
 }

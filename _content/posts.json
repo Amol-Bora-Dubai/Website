@@ -1,5 +1,49 @@
 [
   {
+    "slug": "property-revaluation-dubai-landlords",
+    "title": "Property revaluation in Dubai: a guide for landlords",
+    "type": "Article",
+    "date": "2026-12-27",
+    "summary": "When Dubai landlords should revalue their properties, how often, what the valuer needs, when RICS allows revaluation without re-inspection, and how IAS 40 and corporate tax apply.",
+    "description": "Property revaluation in Dubai for landlords: when and how often to revalue, RICS rules on re-inspection, what to prepare, and IAS 40 and corporate tax.",
+    "keyword": "property revaluation dubai",
+    "service": "Portfolio",
+    "sources": [
+      {
+        "title": "RICS Valuation – Global Standards (Red Book), effective 31 January 2025",
+        "url": "https://rics.org/content/dam/ricsglobal/documents/standards/Red-Book-Global-Standards-incorporating-IVS.pdf"
+      },
+      {
+        "title": "RICS Knowledgebase – Expiry of a valuation",
+        "url": "https://community.rics.org/viewdocument/expiry-of-a-valuation"
+      },
+      {
+        "title": "IFRS Foundation – IAS 40 Investment Property",
+        "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-40-investment-property/"
+      },
+      {
+        "title": "IFRS Foundation – IAS 40 Investment Property (standard text)",
+        "url": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias40.html"
+      },
+      {
+        "title": "UAE Ministry of Finance – Ministerial Decision on depreciation adjustments for investment properties held at fair value",
+        "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-ministerial-decision-on-depreciation-adjustments-for-investment-properties-held-at-fair-value-for-the-purposes-of-corporate-tax-law/"
+      },
+      {
+        "title": "KPMG – Ministerial Decision No. 173 of 2025 on depreciation adjustments for investment properties",
+        "url": "https://kpmg.com/ae/en/insights/tax-insights/uae-fair-value-depreciation.html"
+      },
+      {
+        "title": "PwC Worldwide Tax Summaries – UAE corporate income determination",
+        "url": "https://taxsummaries.pwc.com/united-arab-emirates/corporate/income-determination"
+      },
+      {
+        "title": "UAE Ministry of Finance – Cabinet Decision No. 49 of 2023 on natural persons",
+        "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-issuance-of-uae-cabinet-decision-on-treatment-of-natural-persons-undertaking-a-business-or-business-activity/"
+      }
+    ]
+  },
+  {
     "slug": "purchase-price-allocation-uae-goodwill",
     "title": "Purchase price allocation in the UAE: goodwill and intangibles",
     "type": "Article",
