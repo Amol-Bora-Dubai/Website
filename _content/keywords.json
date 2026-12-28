@@ -1,5 +1,5 @@
 {
-  "note": "Target keywords for www.amolbora.ae. Volumes from Google Keyword Planner, United Arab Emirates, Dec 2025 - Nov 2026 (ranges, as shown for accounts without active ad spend). News keywords are used by the Mon/Wed/Fri briefs; the rest are Article keywords. 'done' lists slugs already written for each. Last weekly keyword refresh: 2026-12-21. Keywords from the Amol Bora & Co ad account (discovery search) added 2026-12-21.",
+  "note": "Target keywords for www.amolbora.ae. Volumes from Google Keyword Planner, United Arab Emirates, Dec 2025 - Nov 2026 (ranges, as shown for accounts without active ad spend). News keywords are used by the Mon/Wed/Fri briefs; the rest are Article keywords. 'done' lists slugs already written for each. Last weekly keyword refresh: 2026-12-28. Keywords from the Amol Bora & Co ad account (discovery search) added 2026-12-21.",
   "keywords": [
     {
       "keyword": "dubai real estate news",
@@ -410,7 +410,9 @@
       "intent": "news",
       "priority": 1,
       "article": "News briefs and the monthly data report: use naturally in the lead paragraph and description.",
-      "done": []
+      "done": [
+        "dubai-property-market-brief-28-december-2026"
+      ]
     },
     {
       "keyword": "dubai rent",
@@ -492,6 +494,56 @@
       "done": [
         "property-revaluation-dubai-landlords"
       ]
+    },
+    {
+      "keyword": "dubai eviction notice",
+      "monthly_searches_uae": "not checked (web research 2026-12-28)",
+      "competition": "unknown",
+      "intent": "informational",
+      "service": "Legal insights",
+      "priority": 2,
+      "article": "Eviction notice in Dubai under Law No. 31 of 2026: three-month minimum, permitted grounds, how to serve notice, urgent evictions (also covers dubai new rental law 2026, 12 month eviction notice dubai)",
+      "done": []
+    },
+    {
+      "keyword": "tenancy contract registration dubai",
+      "monthly_searches_uae": "not checked (web research 2026-12-28)",
+      "competition": "unknown",
+      "intent": "informational",
+      "service": "Legal insights",
+      "priority": 3,
+      "article": "Registering tenancy contracts with the DLD (Ejari): new requirement that claims need a registered lease, deadline for existing leases (also covers ejari registration, unregistered tenancy contract dubai)",
+      "done": []
+    },
+    {
+      "keyword": "rental dispute centre dubai",
+      "monthly_searches_uae": "not checked (web research 2026-12-28)",
+      "competition": "unknown",
+      "intent": "informational",
+      "service": "Legal insights",
+      "priority": 3,
+      "article": "How the judge-led Rental Disputes Centre works from 2027 under Law No. 25 of 2026: thresholds, appeals, mediation, fees, role of valuation evidence (also covers rdc dubai case, rental dispute dubai)",
+      "done": []
+    },
+    {
+      "keyword": "equity release dubai",
+      "monthly_searches_uae": "not checked (web research 2026-12-28)",
+      "competition": "unknown",
+      "intent": "informational",
+      "service": "Mortgage",
+      "priority": 3,
+      "article": "Equity release and cash-out refinancing on Dubai property: how banks value, loan-to-value limits, costs (also covers cash out refinance dubai)",
+      "done": []
+    },
+    {
+      "keyword": "eibor mortgage rate",
+      "monthly_searches_uae": "not checked (web research 2026-12-28)",
+      "competition": "unknown",
+      "intent": "informational",
+      "service": "World & comparison",
+      "priority": 3,
+      "article": "How the dirham's dollar peg links US Federal Reserve decisions, the UAE Central Bank Base Rate, EIBOR and Dubai mortgage costs (also covers uae interest rate mortgage)",
+      "done": []
     }
   ]
 }
