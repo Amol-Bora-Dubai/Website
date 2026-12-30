@@ -543,7 +543,9 @@
       "service": "World & comparison",
       "priority": 3,
       "article": "How the dirham's dollar peg links US Federal Reserve decisions, the UAE Central Bank Base Rate, EIBOR and Dubai mortgage costs (also covers uae interest rate mortgage)",
-      "done": []
+      "done": [
+        "eibor-mortgage-rate-dollar-peg-dubai"
+      ]
     },
     {
       "keyword": "security deposit dubai",

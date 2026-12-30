@@ -1,5 +1,77 @@
 [
   {
+    "slug": "eibor-mortgage-rate-dollar-peg-dubai",
+    "title": "EIBOR mortgage rate: how the Fed and the dollar peg reach Dubai",
+    "type": "Article",
+    "date": "2026-12-30",
+    "summary": "How the dirham's dollar peg links US Federal Reserve decisions to the UAE Base Rate, EIBOR and Dubai mortgage payments, and how that compares with the Bank of England.",
+    "description": "EIBOR mortgage rate explained: how the dirham's dollar peg ties the UAE Base Rate to the US Fed, what 2026's rises mean for Dubai borrowers and valuations.",
+    "keyword": "eibor mortgage rate",
+    "service": "World & comparison",
+    "sources": [
+      {
+        "title": "Central Bank of the UAE – How the monetary system works",
+        "url": "https://centralbank.ae/en/our-operations/monetary-policy-and-domestic-markets/how-the-monetary-system-works/"
+      },
+      {
+        "title": "Central Bank of the UAE – About the monetary policy framework",
+        "url": "https://centralbank.ae/en/our-operations/monetary-policy-and-domestic-markets/about-the-framework/"
+      },
+      {
+        "title": "Central Bank of the UAE – FOREX and EIBOR",
+        "url": "https://centralbank.ae/en/forex-eibor/"
+      },
+      {
+        "title": "Central Bank of the UAE Rulebook – Regulations Regarding Mortgage Loans",
+        "url": "https://rulebook.centralbank.ae/node/2850"
+      },
+      {
+        "title": "Central Bank of the UAE Rulebook – Mortgage Loans: Important Ratios",
+        "url": "https://rulebook.centralbank.ae/node/2856"
+      },
+      {
+        "title": "Gulf News – UAE Central Bank raises Base Rate to 4.15% after US Fed hike",
+        "url": "https://gulfnews.com/uae/government/uae-central-bank-raises-base-rate-to-415-after-us-fed-hike-1.500777679"
+      },
+      {
+        "title": "Gulf Business – UAE Central Bank raises interest rates by 25 basis points following US Fed decision",
+        "url": "https://gulfbusiness.com/en/2026/uae/uae-central-bank-raises-interest-rates-by-25-basis-points-following-us-fed-decision/"
+      },
+      {
+        "title": "Bank of England – Interest rates and Bank Rate",
+        "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+      },
+      {
+        "title": "MTA – Monetary Policy Committee interest rate decision, December 2026",
+        "url": "https://www.mta.org.uk/resources/monetary-policy-committee-interest-rate-decision-december-2026/"
+      },
+      {
+        "title": "Generation Money – Bank of England holds rates at 4% in December 2026",
+        "url": "https://generationmoney.co.uk/news/bank-rate-decision-december-2026/"
+      },
+      {
+        "title": "The National – When the UAE pegged its dirham to the US dollar",
+        "url": "https://www.thenationalnews.com/lifestyle/2024/11/22/uae-dirham-dollar-peg/"
+      },
+      {
+        "title": "Gulf News – Creation, history and evolution of the UAE dirham",
+        "url": "https://gulfnews.com/amp/story/uae/year-of-the-50th/creation-history-and-evolution-of-the-uae-dirham-1.1621767243152"
+      },
+      {
+        "title": "FCMB – EIBOR rates today",
+        "url": "https://fcmb.ae/eibor-rate-today"
+      },
+      {
+        "title": "MortgageCompare – EIBOR rates",
+        "url": "https://mortgagecompare.ae/eibor.html"
+      },
+      {
+        "title": "Dubai Unpacked – UAE Central Bank rate hike December 2026: Dubai mortgage cost",
+        "url": "https://dubaiunpacked.com/articles/uae-central-bank-rate-hike-december-2026"
+      }
+    ]
+  },
+  {
     "slug": "security-deposit-dubai-guide",
     "title": "Security deposit in Dubai: rules, deductions and refunds",
     "type": "Article",
